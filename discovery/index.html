@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="referrer" content="no-referrer">
+<title>Partnership discovery · StrategyAI</title>
+<link rel="icon" type="image/png" href="favicon-32.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gloock&family=Hanken+Grotesk:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#0F1B2D;--navy-lift:#1B2F4D;--deep:#0A1320;--ink:#16283D;--body:#2B3A4B;--soft:#5E6E7E;
+  --on-navy:#C7D0DC;--on-navy-muted:#9FB0C4;--lav:#C9B6F2;--purple:#7A5CA8;--green:#1D9E75;--red:#B4442F;
+  --hair:rgba(15,27,45,0.10);--tint:#F7F5FB;--off:#F6F8FA;
+  --grad:linear-gradient(90deg,#7A4FA0,#3E6491,#1D9E75);
+  --display:'Gloock',Georgia,'Times New Roman',serif;--text:'Hanken Grotesk',Arial,Helvetica,sans-serif;
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{font-family:var(--text);color:var(--body);background:#fff;-webkit-font-smoothing:antialiased;min-height:100vh;display:flex;flex-direction:column}
+h1,h2,.display{font-family:var(--display);font-weight:400;font-synthesis:none;margin:0}
+em.acc{font-style:normal;font-synthesis:none}
+button{font-family:var(--text)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* top bar */
+.bar{background:var(--navy);color:#fff;position:sticky;top:0;z-index:5}
+.bar-in{max-width:1040px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px clamp(18px,4vw,32px)}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:#fff}
+.brand img{width:30px;height:30px;border-radius:7px;display:block}
+.brand span{font-family:var(--display);font-size:19px;letter-spacing:0.01em}
+.prep{font-size:11px;font-weight:700;letter-spacing:0.18em;text-transform:uppercase;color:var(--lav);text-align:right}
+.prep b{font-weight:700;color:#fff}
+.track{height:3px;background:rgba(255,255,255,0.10)}
+.fill{height:3px;width:0;background:var(--grad);transition:width .45s ease}
+
+/* welcome + done (navy) */
+.hero{flex:1;background:radial-gradient(ellipse at 80% 0%,var(--navy-lift) 0%,var(--navy) 55%);color:var(--on-navy);display:flex;align-items:center}
+.hero-in{max-width:1040px;margin:0 auto;width:100%;padding:clamp(48px,9vw,110px) clamp(20px,4vw,32px)}
+.kicker{font-size:11px;font-weight:700;letter-spacing:0.2em;text-transform:uppercase;color:var(--lav);margin-bottom:18px}
+.hero h1{color:#fff;font-size:clamp(38px,6vw,68px);line-height:1.04;max-width:17ch;text-wrap:balance}
+.hero h1 em{color:var(--lav)}
+.lede{font-size:clamp(16px,1.6vw,18px);line-height:1.7;max-width:62ch;margin:22px 0 0;color:var(--on-navy)}
+.lede strong{color:#fff;font-weight:600}
+.figs{display:flex;flex-wrap:wrap;gap:0;margin:34px 0 36px;border-top:1px solid rgba(255,255,255,0.12);border-bottom:1px solid rgba(255,255,255,0.12);max-width:720px}
+.fig{flex:1 1 150px;padding:16px 20px 16px 0}
+.fig .n{font-family:var(--display);font-size:30px;color:#fff;line-height:1}
+.fig .n i{font-style:normal;color:var(--lav);font-family:var(--text);font-size:22px;margin-left:4px}
+.fig .c{font-size:12.5px;color:var(--on-navy-muted);margin-top:6px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border-radius:8px;padding:14px 20px;font-size:12.5px;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;cursor:pointer;border:1px solid transparent;text-decoration:none;transition:background .15s,border-color .15s,transform .15s,opacity .15s}
+.btn-white{background:#fff;color:var(--navy)}
+.btn-white:hover{background:#EEF1F5}
+.btn-ghost-d{background:transparent;color:#fff;border-color:rgba(255,255,255,0.35)}
+.btn-ghost-d:hover{border-color:#fff}
+.btn-navy{background:var(--navy);color:#fff}
+.btn-navy:hover{background:var(--navy-lift)}
+.btn-navy[disabled]{opacity:.35;cursor:not-allowed}
+.btn-ghost{background:#fff;color:var(--ink);border-color:var(--hair)}
+.btn-ghost:hover{border-color:var(--purple);color:var(--purple)}
+.btn:focus-visible,.opt input:focus-visible+.box{outline:2px solid var(--purple);outline-offset:2px}
+.note{font-size:13px;color:var(--on-navy-muted);margin-top:18px}
+
+/* question screen */
+.stage{flex:1;background:#fff}
+.q-in{max-width:720px;margin:0 auto;padding:clamp(30px,6vw,64px) clamp(20px,4vw,32px) 140px}
+.meta{display:flex;justify-content:space-between;gap:12px;font-size:11px;font-weight:700;letter-spacing:0.18em;text-transform:uppercase;color:var(--purple);margin-bottom:16px}
+.meta .count{color:var(--soft);letter-spacing:0.12em;white-space:nowrap}
+.qtitle{font-size:clamp(26px,3.6vw,38px);line-height:1.15;color:var(--ink);text-wrap:balance}
+.help{font-size:15.5px;line-height:1.65;color:var(--soft);margin:12px 0 0;max-width:60ch}
+fieldset{border:0;margin:26px 0 0;padding:0;min-width:0}
+.opts{display:grid;gap:10px}
+.opts.two{grid-template-columns:1fr 1fr}
+@media (max-width:620px){.opts.two{grid-template-columns:1fr}}
+.opt{position:relative;display:block;cursor:pointer}
+.opt input{position:absolute;opacity:0;width:1px;height:1px}
+.opt .box{display:flex;align-items:center;gap:14px;border:1px solid var(--hair);border-radius:12px;padding:15px 16px;background:#fff;color:var(--ink);font-size:15.5px;line-height:1.4;transition:border-color .15s,background .15s,box-shadow .15s,transform .15s}
+.opt:hover .box{border-color:var(--purple);transform:translateY(-1px);box-shadow:0 8px 20px rgba(15,27,45,0.07)}
+.opt .mark{flex:none;width:22px;height:22px;border:1.5px solid rgba(15,27,45,0.28);display:flex;align-items:center;justify-content:center;background:#fff;transition:all .15s}
+.opt input[type=radio]+.box .mark{border-radius:50%}
+.opt input[type=checkbox]+.box .mark{border-radius:6px}
+.opt .mark svg{width:13px;height:13px;opacity:0;transition:opacity .12s}
+.opt input:checked+.box{border-color:var(--navy);background:var(--tint);box-shadow:inset 0 0 0 1px var(--navy)}
+.opt input:checked+.box .mark{background:var(--navy);border-color:var(--navy)}
+.opt input:checked+.box .mark svg{opacity:1}
+.other-wrap{margin-top:10px;display:none}
+.other-wrap.on{display:block}
+.inp,textarea{width:100%;font-family:var(--text);font-size:15.5px;color:var(--ink);border:1px solid var(--hair);border-radius:10px;padding:13px 14px;background:#fff;transition:border-color .15s,box-shadow .15s}
+textarea{min-height:170px;line-height:1.6;resize:vertical}
+.inp:focus,textarea:focus{outline:none;border-color:var(--purple);box-shadow:0 0 0 3px rgba(122,92,168,0.18)}
+.hint{font-size:13px;color:var(--soft);margin-top:10px}
+.err{font-size:13.5px;color:var(--red);margin-top:14px;min-height:1em}
+
+.nav{position:fixed;left:0;right:0;bottom:0;background:rgba(255,255,255,0.96);backdrop-filter:blur(6px);border-top:1px solid var(--hair);z-index:4}
+.nav-in{max-width:720px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px clamp(20px,4vw,32px) calc(14px + env(safe-area-inset-bottom))}
+.saved{font-size:12.5px;color:var(--soft);display:flex;align-items:center;gap:7px;min-width:0}
+.saved .dot{width:7px;height:7px;border-radius:50%;background:var(--green);flex:none}
+.saved.off .dot{background:#C3CAD3}
+.nav-r{display:flex;gap:10px}
+@media (max-width:480px){.saved span.long{display:none}.btn{padding:13px 16px}}
+
+.fade{animation:fade .35s ease both}
+@keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.fade{animation:none}.fill{transition:none}}
+.foot{background:var(--deep);color:var(--on-navy-muted);font-size:12px;text-align:center;padding:14px 20px}
+.foot a{color:var(--on-navy-muted)}
+</style>
+</head>
+<body>
+<header class="bar">
+  <div class="bar-in">
+    <div class="brand"><img src="sai-icon.png" alt=""><span>StrategyAI</span></div>
+    <div class="prep" id="prep">Partnership discovery</div>
+  </div>
+  <div class="track" role="progressbar" aria-label="Progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="track"><div class="fill" id="fill"></div></div>
+</header>
+<main id="app" style="flex:1;display:flex;flex-direction:column"></main>
+<div class="foot" id="foot">StrategyAI · strategyai.co.uk · Your answers are seen only by the StrategyAI team.</div>
+
+<script>
+(function(){
+'use strict';
+var API = 'https://gvdfeqzhizlzpybdibca.supabase.co/functions/v1/partner-discovery';
+var SECTIONS = ['Partnership ambitions','Users and network','Data and intelligence','Technology','Commercial outcomes','Ideal partnership'];
+
+var Q = [
+  {id:'ambitions', s:0, type:'multi', q:'Which areas of a partnership interest you?', help:'Choose as many as apply.', other:true, opts:[
+    'Platform access for our team','Intelligence and opportunity identification','Predictive mandate origination',
+    'Analysis of our historical data','Workflow automation','CRM / ATS integration','API access',
+    'Engaging our interim network','A broader strategic partnership']},
+  {id:'recruiters', s:1, type:'single', q:'How many recruiters would use the platform?', opts:['1 to 10','11 to 25','26 to 50','50+'], cols:2},
+  {id:'interim_network', s:1, type:'single', q:'Roughly how large is your interim network?', help:'Interim executives you can call on today.', opts:['Under 250','250 to 1,000','1,000 to 5,000','5,000+','Not sure'], cols:2},
+  {id:'geography', s:1, type:'multi', q:'Where do you place candidates and win mandates?', help:'Choose as many as apply.', other:true, opts:['UK and Ireland','Continental Europe','Middle East','Africa','North America','Asia-Pacific'], cols:2},
+  {id:'record_volume', s:2, type:'single', q:'How many historical records do you hold?', help:'Companies, contacts and candidates together. A rough figure is fine.', opts:['Under 50k','50k to 250k','250k to 1m','1m+','Not sure'], cols:2},
+  {id:'data_types', s:2, type:'multi', q:'Which types of data do you hold?', help:'Choose as many as apply.', other:true, opts:['Companies','Contacts','Candidates','Placements','CVs','Assignments','Requirements and briefs','Documents'], cols:2},
+  {id:'crm', s:3, type:'single', q:'Which CRM or ATS do you use today?', other:true, otherLabel:'Something else', opts:['Bullhorn','Vincere','Salesforce'], cols:2},
+  {id:'integrations', s:3, type:'multi', q:'Which systems would you want StrategyAI to connect with?', help:'Choose as many as apply.', other:true, opts:['Our CRM / ATS','Email and calendar','LinkedIn Recruiter','Data warehouse or BI tools','Finance, timesheets or billing','None for now']},
+  {id:'data_sync', s:3, type:'single', q:'How should your data come across?', opts:['A one-off load of our historical data','An ongoing sync','Both: a one-off load, then an ongoing sync','Not sure yet']},
+  {id:'api', s:3, type:'single', q:'Would you need API access?', opts:['Yes, to bring StrategyAI intelligence into our own systems','Yes, two-way, including sending our data in','No, the platform itself would be enough','Not sure yet']},
+  {id:'success', s:4, type:'multi', q:'What would success look like for {org}?', orgQ:true, help:'Choose as many as apply.', other:true, opts:['More mandates won','More first meetings with decision-makers','More efficient business development','Better access to candidates','More interim engagements']},
+  {id:'measures', s:4, type:'multi', q:'How would you measure it?', help:'Choose as many as apply.', other:true, opts:['Fee income from new mandates','Number of new mandates or assignments','Meetings booked with decision-makers','Time saved on business development','Interim placements or days billed','Quality of the candidate pipeline']},
+  {id:'go_live', s:4, type:'single', q:'When would you ideally like to be up and running?', opts:['As soon as possible','Within 3 months','3 to 6 months','6 to 12 months','Not decided yet'], cols:2},
+  {id:'ideal', s:5, type:'text', q:'If pricing wasn’t a factor, what would the ideal partnership look like?', help:'In your own words. A few lines is plenty.', ph:'For example: what you would want from us, how your team would use it, what it would change for your clients…'},
+  {id:'anything_else', s:5, type:'text', q:'Is there anything else we should know?', help:'Optional.', ph:'Anything at all, including questions for us.', last:true}
+];
+
+var token = (new URLSearchParams(location.search).get('t') || '').trim().toLowerCase();
+var KEY = 'sai-discovery:' + token;
+var state = {org:'', contact:'', answers:{}, step:-1, submitted:false, linkOk:true, online:true};
+var app = document.getElementById('app');
+var saveTimer = null, lastSavedStep = null;
+
+function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
+function orgName(){return state.org || 'your firm';}
+function qText(q){return q.orgQ ? q.q.replace('{org}', orgName()) : q.q;}
+function loadLocal(){try{var d=JSON.parse(localStorage.getItem(KEY)||'null');return d&&typeof d==='object'?d:null;}catch(e){return null;}}
+function saveLocal(){try{localStorage.setItem(KEY, JSON.stringify({answers:state.answers, step:state.step, at:Date.now()}));}catch(e){}}
+
+function post(action, extra){
+  var body = Object.assign({action:action, t:token, auto: navigator.webdriver === true}, extra||{});
+  return fetch(API, {method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify(body), keepalive: action!=='open'})
+    .then(function(r){return r.json().then(function(j){j._status=r.status;return j;});});
+}
+function serverSave(){
+  if(!state.linkOk) return;
+  clearTimeout(saveTimer);
+  saveTimer = setTimeout(function(){
+    post('save', {answers:state.answers, step:Math.max(state.step,0)+1, total:Q.length})
+      .then(function(j){setSaved(!!j.ok);}).catch(function(){setSaved(false);});
+  }, 900);
+}
+function setSaved(ok){
+  var el=document.getElementById('saved'); if(!el) return;
+  el.className='saved'+(ok?'':' off');
+  el.innerHTML='<span class="dot"></span>'+(ok?'Draft saved <span class="long">&nbsp;· you can close this and come back</span>':'Saved on this device');
+}
+function progress(){
+  var pct = state.step < 0 ? 0 : state.submitted && state.step >= Q.length ? 100 : Math.round((state.step) / Q.length * 100);
+  document.getElementById('fill').style.width = pct + '%';
+  document.getElementById('track').setAttribute('aria-valuenow', pct);
+}
+function setPrep(){
+  document.getElementById('prep').innerHTML = state.org ? 'Prepared for <b>' + esc(state.org) + '</b>' : 'Partnership discovery';
+}
+
+function answered(q){
+  var v = state.answers[q.id];
+  if(q.type==='text') return true;
+  if(q.type==='multi') {
+    if(!Array.isArray(v) || !v.length) return false;
+    if(v.indexOf('Other')>-1 && !(state.answers[q.id+'_other']||'').trim()) return v.length>1;
+    return true;
+  }
+  if(!v) return false;
+  if(v==='Other') return !!(state.answers[q.id+'_other']||'').trim();
+  return true;
+}
+
+/* screens */
+function welcome(){
+  state.step=-1; progress(); window.scrollTo(0,0);
+  var first = state.contact ? state.contact.split(/\s+/)[0] : '';
+  var started = Object.keys(state.answers).length>0;
+  app.innerHTML =
+    '<section class="hero"><div class="hero-in fade">'+
+      '<div class="kicker">&#9670; Partnership discovery'+(state.org?' &middot; Prepared for '+esc(state.org):'')+'</div>'+
+      '<h1>'+(first?esc(first)+', what would the right partnership ':'What would the right partnership ')+'<em class="acc">look like?</em></h1>'+
+      '<p class="lede">A few short questions to help us understand your ambitions'+(state.org?' for <strong>'+esc(state.org)+'</strong>':'')+
+      ', so we can come back with commercial options built around them. Most answers are a single tap.</p>'+
+      '<div class="figs">'+
+        '<div class="fig"><div class="n">6<i>›</i></div><div class="c">short sections</div></div>'+
+        '<div class="fig"><div class="n">'+Q.length+'<i>›</i></div><div class="c">questions, mostly multiple choice</div></div>'+
+        '<div class="fig"><div class="n">3&ndash;5<i>›</i></div><div class="c">minutes</div></div>'+
+        '<div class="fig"><div class="n">Saves<i>›</i></div><div class="c">as you go, so you can stop and come back</div></div>'+
+      '</div>'+
+      '<button class="btn btn-white" id="go">'+(started?'Continue where you left off':'Begin')+' &rarr;</button>'+
+      (state.linkOk?'':'<p class="note">We couldn’t confirm this link, so your answers will be kept on this device. If it persists, please reply to Chris’s email.</p>')+
+    '</div></section>';
+  document.getElementById('go').onclick=function(){
+    var resume = 0;
+    for(var i=0;i<Q.length;i++){ if(!answered(Q[i]) || state.answers[Q[i].id]===undefined){ resume=i; break; } resume=i; }
+    show(started?resume:0);
+  };
+}
+
+function check(){return '<svg viewBox="0 0 14 14" aria-hidden="true"><path d="M2.5 7.5l3 3 6-7" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>';}
+
+function show(i){
+  state.step=i; progress(); saveLocal(); window.scrollTo(0,0);
+  var q=Q[i];
+  var html='<section class="stage"><div class="q-in fade">'+
+    '<div class="meta"><span>Section '+(q.s+1)+' of 6 &middot; '+SECTIONS[q.s]+'</span><span class="count">'+(i+1)+' / '+Q.length+'</span></div>'+
+    '<h2 class="qtitle" id="qt">'+esc(qText(q))+'</h2>'+(q.help?'<p class="help">'+esc(q.help)+'</p>':'');
+  if(q.type==='text'){
+    html+='<fieldset><label class="sr" for="ta">'+esc(qText(q))+'</label><textarea id="ta" maxlength="4000" placeholder="'+esc(q.ph||'')+'">'+esc(state.answers[q.id]||'')+'</textarea></fieldset>';
+  } else {
+    var multi=q.type==='multi', cur=state.answers[q.id];
+    var opts=q.opts.slice(); if(q.other) opts.push('Other');
+    html+='<fieldset aria-labelledby="qt"><legend class="sr">'+esc(qText(q))+'</legend><div class="opts'+(q.cols===2?' two':'')+'">';
+    opts.forEach(function(o,k){
+      var on = multi ? (Array.isArray(cur)&&cur.indexOf(o)>-1) : cur===o;
+      var label = o==='Other' ? (q.otherLabel||'Other') : o;
+      html+='<label class="opt"><input type="'+(multi?'checkbox':'radio')+'" name="o" value="'+esc(o)+'"'+(on?' checked':'')+'><span class="box"><span class="mark">'+check()+'</span><span>'+esc(label)+'</span></span></label>';
+    });
+    html+='</div>';
+    if(q.other){
+      var oOn = multi ? (Array.isArray(cur)&&cur.indexOf('Other')>-1) : cur==='Other';
+      html+='<div class="other-wrap'+(oOn?' on':'')+'" id="ow"><label class="sr" for="oi">Please specify</label><input class="inp" id="oi" maxlength="300" placeholder="Please specify" value="'+esc(state.answers[q.id+'_other']||'')+'"></div>';
+    }
+    html+='</fieldset>';
+  }
+  html+='<div class="err" id="err" role="alert"></div></div></section>'+
+    '<nav class="nav"><div class="nav-in"><div class="saved'+(state.linkOk?'':' off')+'" id="saved"><span class="dot"></span>'+(state.linkOk?'Saves as you go <span class="long">&nbsp;· you can close this and come back</span>':'Saved on this device')+'</div>'+
+    '<div class="nav-r"><button class="btn btn-ghost" id="back">&larr; Back</button>'+
+    '<button class="btn btn-navy" id="next">'+(q.last?'Submit':'Continue')+(q.last?'':' &rarr;')+'</button></div></div></nav>';
+  app.innerHTML=html;
+
+  var next=document.getElementById('next');
+  function refresh(){ next.disabled=!answered(q); }
+  if(q.type==='text'){
+    var ta=document.getElementById('ta');
+    ta.addEventListener('input',function(){state.answers[q.id]=ta.value; saveLocal(); serverSave();});
+    if(window.innerWidth>700) ta.focus();
+  } else {
+    var inputs=app.querySelectorAll('input[name=o]'), ow=document.getElementById('ow'), oi=document.getElementById('oi');
+    Array.prototype.forEach.call(inputs,function(inp){
+      inp.addEventListener('change',function(){
+        if(q.type==='multi'){
+          state.answers[q.id]=Array.prototype.filter.call(inputs,function(x){return x.checked;}).map(function(x){return x.value;});
+        } else state.answers[q.id]=inp.value;
+        var otherOn = q.type==='multi' ? state.answers[q.id].indexOf('Other')>-1 : state.answers[q.id]==='Other';
+        if(ow){ ow.className='other-wrap'+(otherOn?' on':''); if(otherOn) oi.focus(); }
+        if(!otherOn) delete state.answers[q.id+'_other'];
+        refresh(); saveLocal(); serverSave();
+        // single choice without "Other": move on after a short pause
+        if(q.type==='single' && !otherOn) setTimeout(function(){ if(state.step===i) go(1); }, 320);
+      });
+    });
+    if(oi) oi.addEventListener('input',function(){state.answers[q.id+'_other']=oi.value; refresh(); saveLocal(); serverSave();});
+    if(oi) oi.addEventListener('keydown',function(e){ if(e.key==='Enter' && !next.disabled) go(1); });
+  }
+  refresh();
+  document.getElementById('back').onclick=function(){ i===0 ? welcome() : show(i-1); };
+  next.onclick=function(){ q.last ? submit() : go(1); };
+  function go(d){ if(d>0 && !answered(q)) return; show(i+d); }
+}
+
+function submit(){
+  var next=document.getElementById('next'), err=document.getElementById('err');
+  next.disabled=true; next.textContent='Sending…'; err.textContent='';
+  clearTimeout(saveTimer);
+  post('submit',{answers:state.answers, step:Q.length, total:Q.length})
+    .then(function(j){
+      if(!j.ok) throw new Error(j.error||'failed');
+      state.submitted=true; state.step=Q.length; saveLocal(); done();
+    })
+    .catch(function(){
+      next.disabled=false; next.textContent='Submit';
+      err.textContent='We couldn’t send your answers just now. They are saved on this device; please try again in a moment.';
+    });
+}
+function done(){
+  state.step=Q.length; progress(); window.scrollTo(0,0);
+  var first = state.contact ? state.contact.split(/\s+/)[0] : '';
+  app.innerHTML='<section class="hero"><div class="hero-in fade">'+
+    '<div class="kicker">&#9670; Received</div>'+
+    '<h1>Thank you'+(first?', '+esc(first):'')+'. <em class="acc">We’ll take it from here.</em></h1>'+
+    '<p class="lede">Your answers are with Chris and the team. We’ll use them to shape commercial options around '+esc(orgName())+'’s ambitions and walk you through them in our next conversation.</p>'+
+    '<div style="margin-top:34px;display:flex;gap:12px;flex-wrap:wrap"><button class="btn btn-ghost-d" id="edit">Review or change my answers</button></div>'+
+  '</div></section>';
+  document.getElementById('edit').onclick=function(){ show(0); };
+}
+
+function start(){
+  var local=loadLocal();
+  if(local&&local.answers) state.answers=local.answers;
+  if(!/^[0-9a-f]{32}$/.test(token)){
+    app.innerHTML='<section class="hero"><div class="hero-in fade"><div class="kicker">&#9670; Partnership discovery</div><h1>This link looks <em class="acc">incomplete.</em></h1><p class="lede">Please open the full link from Chris’s email, or reply to it and we’ll send a fresh one.</p></div></section>';
+    return;
+  }
+  app.innerHTML='<section class="hero"><div class="hero-in"><div class="kicker">&#9670; Partnership discovery</div></div></section>';
+  post('open',{ref: document.referrer || ''})
+    .then(function(j){
+      if(j._status===404){ state.linkOk=false;
+        app.innerHTML='<section class="hero"><div class="hero-in fade"><div class="kicker">&#9670; Partnership discovery</div><h1>This link isn’t <em class="acc">recognised.</em></h1><p class="lede">Please open the full link from Chris’s email, or reply to it and we’ll send a fresh one.</p></div></section>';
+        return; }
+      if(!j.ok) throw new Error('open failed');
+      state.org=j.org||''; state.contact=j.contact||'';
+      if((!local||!local.answers||!Object.keys(local.answers).length) && j.answers) state.answers=j.answers;
+      state.submitted=!!j.submitted_at;
+      setPrep();
+      document.title='Partnership discovery · Prepared for '+state.org+' · StrategyAI';
+      state.submitted ? done() : welcome();
+    })
+    .catch(function(){ state.linkOk=false; welcome(); });
+}
+// Link scanners often load pages in the background; only record the open once the page is actually visible.
+if(document.visibilityState==='visible') start();
+else document.addEventListener('visibilitychange', function once(){ if(document.visibilityState==='visible'){ document.removeEventListener('visibilitychange', once); start(); } });
+})();
+</script>
+</body>
+</html>
