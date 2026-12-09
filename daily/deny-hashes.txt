@@ -1,0 +1,7 @@
+# Git blob hashes (git hash-object) of lower-case names that must never appear in a daily piece.
+# Add one: printf '%s' 'company name' | git hash-object --stdin >> daily/deny-hashes.txt
+# Names are normalised: lower case, accents removed, anything not a-z/0-9 becomes one space.
+c8a7852c4f39607201d60a50b16b4778c10fc5fc
+27166efb84a6210e690e56ac8144d9d7502f51f2
+d8e1992a4191b7f30f5152d4f16b97614a5ad264
+5492514de0220b09db6324471b2a66cbd50457a7

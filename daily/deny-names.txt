@@ -1,0 +1,57 @@
+# Public names of funds, banks and advisers that must never appear in a daily piece (one per line, any case).
+# Company names from a signal go in deny-hashes.txt instead, so this public repo never stores them.
+# Private equity and investors
+EQT
+KKR
+Blackstone
+Apollo Global
+Carlyle
+CVC Capital
+Permira
+Cinven
+Bridgepoint
+Ardian
+PAI Partners
+Bain Capital
+Advent International
+Warburg Pincus
+TPG Capital
+Hellman & Friedman
+Triton Partners
+Nordic Capital
+IK Partners
+Inflexion
+Mutares
+H.I.G. Capital
+Platinum Equity
+Stonepeak
+Brookfield
+Mubadala
+ADQ
+Public Investment Fund
+# Banks, advisers and consultancies
+Goldman Sachs
+Morgan Stanley
+JPMorgan
+J.P. Morgan
+Rothschild
+Lazard
+Evercore
+Houlihan Lokey
+Moelis
+PJT Partners
+McKinsey
+Boston Consulting Group
+Bain & Company
+Deloitte
+PwC
+PricewaterhouseCoopers
+KPMG
+Ernst & Young
+Accenture
+Oliver Wyman
+Roland Berger
+Alvarez & Marsal
+AlixPartners
+FTI Consulting
+Kearney

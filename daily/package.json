@@ -1,0 +1,8 @@
+{
+  "name": "strategyai-daily-desk",
+  "private": true,
+  "type": "module",
+  "description": "Builds the daily research desk (articles, covers, monthly report) from daily/specs. See daily/README.md.",
+  "scripts": { "build": "node build.mjs", "check": "node build.mjs --check" },
+  "dependencies": { "playwright-core": "1.63.0" }
+}

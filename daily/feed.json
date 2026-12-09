@@ -1,0 +1,54 @@
+{
+ "updated": "2026-12-09T12:32:55.275Z",
+ "articles": [
+  {
+   "slug": "2026-12-09-market-half-overdue-to-raise",
+   "date": "2026-12-09",
+   "track": "market",
+   "trackLabel": "Market",
+   "title": "Half of Europe's proptech, financial services and industrials companies are now overdue to raise",
+   "dek": "More money is going into European growth companies, but it is going into fewer of them. In four sectors, around half of the companies we track have now gone longer without a round than their peers usually do.",
+   "sectors": [
+    "Proptech",
+    "Financial Services",
+    "Industrials",
+    "Energy & Utilities"
+   ],
+   "readMin": 3,
+   "url": "https://strategyai.co.uk/research/2026-12-09-market-half-overdue-to-raise",
+   "share": "https://research.strategyai.co.uk/daily/2026-12-09-market-half-overdue-to-raise/",
+   "cover": "https://research.strategyai.co.uk/daily/2026-12-09-market-half-overdue-to-raise/cover.png"
+  },
+  {
+   "slug": "2026-12-09-intel-healthcare-exit-readiness",
+   "date": "2026-12-09",
+   "track": "intel",
+   "trackLabel": "Intel",
+   "title": "In healthcare, exit readiness, not capital pressure, is setting the agenda",
+   "dek": "Most European sectors carry both a pipeline of exit-ready companies and a heavy load of companies overdue to raise. Healthcare has the better balance of the two, and that changes the kind of work it will need.",
+   "sectors": [
+    "Healthcare"
+   ],
+   "readMin": 3,
+   "url": "https://strategyai.co.uk/research/2026-12-09-intel-healthcare-exit-readiness",
+   "share": "https://research.strategyai.co.uk/daily/2026-12-09-intel-healthcare-exit-readiness/",
+   "cover": "https://research.strategyai.co.uk/daily/2026-12-09-intel-healthcare-exit-readiness/cover.png"
+  },
+  {
+   "slug": "2026-12-09-signal-four-moves-one-quarter",
+   "date": "2026-12-09",
+   "track": "signal",
+   "trackLabel": "Signal",
+   "title": "Restructure, profit warning, acquisition, new CFO: four moves in one quarter at a FTSE 250 technology business",
+   "dek": "Any one of these events on its own is ordinary. Four of them in a single quarter, in this order, is a pattern, and it usually means the hardest decisions are still to come.",
+   "sectors": [
+    "Technology (TMT)"
+   ],
+   "readMin": 3,
+   "url": "https://strategyai.co.uk/research/2026-12-09-signal-four-moves-one-quarter",
+   "share": "https://research.strategyai.co.uk/daily/2026-12-09-signal-four-moves-one-quarter/",
+   "cover": "https://research.strategyai.co.uk/daily/2026-12-09-signal-four-moves-one-quarter/cover.png"
+  }
+ ],
+ "monthly": []
+}

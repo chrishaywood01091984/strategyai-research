@@ -83,7 +83,7 @@ function initShare(){
   const title=encodeURIComponent(document.title);
   document.querySelectorAll('[data-share]').forEach(a=>{
     const k=a.dataset.share;
-    if(k==='linkedin') a.href='https://www.linkedin.com/company/strategyaiintelligenceuk/';
+    if(k==='linkedin') a.href=`https://www.linkedin.com/sharing/share-offsite/?url=${url}`; // shares this article (Dec 2026); was the company page
     if(k==='x') a.href=`https://twitter.com/intent/tweet?url=${url}&text=${title}`;
     if(k!=='copy') a.target='_blank';
     if(k==='copy') a.addEventListener('click',e=>{e.preventDefault();
@@ -136,10 +136,11 @@ function articleLayout(){
   const body=document.createElement('div'); body.className='a-body';
   const main=document.createElement('div'); main.className='a-main';
   let n=by.nextElementSibling; while(n){const nx=n.nextElementSibling; main.appendChild(n); n=nx;}
-  const slug=location.pathname.split('/').filter(Boolean)[0]||'';
+  const segs=location.pathname.split('/').filter(Boolean); const slug=(segs[0]==='daily'?segs[segs.length-1]:segs[0])||'';
   const hs=[...main.querySelectorAll(':scope > h2, .upd > h2')].filter(h=>!h.closest('.cta-band'));
   hs.forEach((h,i)=>{if(!h.id)h.id='s'+(i+1);});
-  const more=PIECES.filter(p=>p[0]!==slug).slice(0,4);
+  let more=PIECES.filter(p=>p[0]!==slug).slice(0,4);
+  try{const dm=JSON.parse(document.body.dataset.more||'null'); if(Array.isArray(dm)&&dm.length) more=dm.concat(PIECES).filter(p=>p[0]!==slug).slice(0,4);}catch(e){} // daily desk pieces list their own
   const rail=document.createElement('aside'); rail.className='a-rail';
   rail.innerHTML=(hs.length?'<div class="rb toc-box"><div class="rl">In this piece</div><nav class="toc">'+hs.map(h=>'<a href="#'+h.id+'" data-id="'+h.id+'">'+esc(h.textContent)+'</a>').join('')+'</nav></div>':'')
     +'<div class="rb rcta"><div class="rl">◆ StrategyAI</div><p>The mandates forming in your sectors, ranked, with the evidence, the people and the route in.</p><p>One mandate pays for it many times over. <a href="https://strategyai.co.uk/client-access#the-maths" target="_top" style="display:inline;padding:0;background:none;color:#C9B6F2;font:inherit;letter-spacing:0;text-transform:none;text-decoration:none;font-weight:600">Run the maths ›</a></p><a href="https://strategyai.co.uk/client-access" target="_top">Get access</a></div>'
