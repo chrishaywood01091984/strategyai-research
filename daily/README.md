@@ -1,0 +1,50 @@
+# The daily desk
+
+Three short articles every weekday on research.strategyai.co.uk (market, intel, signal), each with a branded cover
+for LinkedIn, plus a monthly report that gathers them. Started 9 Dec 2026 on Chris's instruction.
+
+## How it runs
+1. 08:40 weekdays, laptop routine `linkedin-daily-options`: emails Chris three options and saves them to
+   `~/.claude/scheduled-tasks/linkedin-daily-options/options/YYYY-MM-DD.json`.
+2. 09:30 weekdays, laptop routine `research-daily-articles`: turns the options into three articles, writes
+   `daily/specs/YYYY-MM-DD.json`, commits and pushes to main.
+3. GitHub Actions `build-daily.yml` (on push of a spec): checks the spec, builds the pages, covers, archive, feed and
+   sitemap with `daily/build.mjs`, commits them and asks GitHub Pages to publish.
+4. 10:00 on the 1st, laptop routine `research-monthly-report`: writes `daily/specs/monthly-YYYY-MM.json` for the
+   previous month; the same workflow builds the report page, cover and `report.pdf`.
+
+Routine prompts: `claude-setup/routines/research-daily-articles/` and `claude-setup/routines/research-monthly-report/`.
+
+## Where things appear
+- Article: `https://strategyai.co.uk/research/<slug>` (the site frames `research.strategyai.co.uk/<slug>`; `404.html`
+  forwards daily slugs to `/daily/<slug>/`). Share URL and canonical: `https://research.strategyai.co.uk/daily/<slug>/`.
+- Archive: `/daily/`. Feed for the Research page: `/daily/feed.json` (newest first, plus `monthly`).
+
+## Spec format (copy `specs/2026-12-09.json`)
+Day file: `{ "date": "YYYY-MM-DD", "articles": [ article, article, article ] }`, one article per track.
+
+Article fields: `track` (market | intel | signal), `slug` (`YYYY-MM-DD-<track>-short-words`), `title`, `accent`
+(a phrase of the title shown in purple), `dek`, `description` (optional, for search and link previews), `sectors` (chips),
+`region`, `cover`, `tldr` (3 to 4 bullets), `body` (blocks), `cta` (optional closing line).
+
+Cover: `headline`, `accent`, `sub`, `alt`, `visual`, one of
+`{type:"bars", title, unit, line:{value,label}, rows:[{label,value,hi}]}` (keep labels short, max 5 rows),
+`{type:"split", cells:[{value,label},{value,label}]}`, `{type:"timeline", title, steps:[{when,what}]}` (max 4),
+`{type:"big", value, label}`.
+
+Body blocks: `{p}`, `{h2}`, `{pull}`, `{ul:[...]}`, `{kpis:[{value,label}]}`, `{callout:{title, items:[...]}}`,
+`{chart:{type:"bars"|"area"|"donut", title, sub, data, source}}` (bars data `{unit, rows:[{label,value,hi}]}`, area
+`{values, labels, peak}`), `{timeline:{title, sub, steps:[{when, what, note}], source}}`, `{table:{head, rows, source}}`.
+Text may use `<strong>`, `<em>`, `<b>`; everything else is escaped.
+
+Monthly file: `{ month:"YYYY-MM", title, accent, dek, summary:[4 bullets], intro:[paras], sections:{market:{title,
+paras}, intel:{...}, signal:{...}}, outlook:{title, paras} }`. The month's articles are added automatically.
+
+## The rules the build enforces (it stops and publishes nothing)
+- No company, fund or adviser names: legal suffixes (plc, Ltd, GmbH, "Name AG"...), `deny-names.txt`, and
+  `deny-hashes.txt`. Before writing a signal piece, add the company's names as hashes:
+  `printf '%s' 'company name' | git hash-object --stdin >> daily/deny-hashes.txt` (lower case, letters and digits,
+  single spaces). The names themselves never go in this public repo.
+- No em dashes, no spaced en dashes. Required fields present. Slugs well formed and unique.
+
+Run locally: `cd daily && npm install && cd .. && node daily/build.mjs --channel msedge` (`--check` lints only).
