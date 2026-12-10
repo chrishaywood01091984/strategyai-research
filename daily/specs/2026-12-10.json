@@ -1,0 +1,170 @@
+{
+  "date": "2026-12-10",
+  "articles": [
+    {
+      "track": "market",
+      "slug": "2026-12-10-market-healthcare-overtakes-industrials",
+      "title": "Healthcare has overtaken Industrials for growth capital in Europe",
+      "accent": "overtaken Industrials",
+      "dek": "Two quarters ago Industrials drew far more growth capital than Healthcare. Now the order has flipped, and the reasons on each side point to very different advisory work.",
+      "description": "European healthcare drew 4.34bn euros of growth capital in the last two quarters against 4.14bn for industrials, reversing the order of the two quarters before. What the crossover means for advisers.",
+      "sectors": ["Healthcare", "Industrials"],
+      "region": "Europe",
+      "cover": {
+        "headline": "The crossover",
+        "accent": "crossover",
+        "sub": "Growth capital into European healthcare and industrials, last two quarters against the two before.",
+        "alt": "Bar chart of growth capital in euros: healthcare now 4.34bn, industrials now 4.14bn, healthcare before 3.55bn, with a line marking industrials before at 6.05bn.",
+        "visual": {
+          "type": "bars", "title": "Growth capital, EUR bn", "unit": "",
+          "line": { "value": 6.05, "label": "Industrials before 6.05" },
+          "rows": [
+            { "label": "Healthcare now", "value": 4.34, "hi": true },
+            { "label": "Industrials now", "value": 4.14 },
+            { "label": "Healthcare before", "value": 3.55 }
+          ]
+        }
+      },
+      "tldr": [
+        "Over the last two quarters, <strong>healthcare drew 4.34bn euros against 4.14bn for industrials</strong>. In the two quarters before, industrials led by <strong>6.05bn to 3.55bn</strong>.",
+        "Healthcare capital is <strong>up 22% on fewer rounds (178 against 204)</strong>. The average round grew from about 17m euros to about 24m.",
+        "Industrials capital is <strong>down 32%, with rounds down from 84 to 73</strong>, and <strong>48% of its companies are overdue to raise</strong>, against 31% in healthcare.",
+        "Industrials has dropped from second to fourth among European sectors for growth capital. Healthcare has moved up from fourth to third."
+      ],
+      "body": [
+        { "p": "Over the last two quarters, European healthcare companies raised more growth capital than European industrials companies. That sounds like a small change in a league table. It is not. In the two quarters before, industrials raised 6.05bn euros against healthcare's 3.55bn, a lead of 70%. Six months later healthcare is ahead, with 4.34bn against 4.14bn. One sector added 0.79bn, the other lost 1.91bn, and they passed each other on the way." },
+        { "table": { "head": ["Sector", "Capital before (EUR bn)", "Capital now (EUR bn)", "Change", "Rounds before", "Rounds now"], "rows": [
+          ["Healthcare", "3.55", "4.34", "+22%", "204", "178"],
+          ["Industrials", "6.05", "4.14", "-32%", "84", "73"],
+          ["Business services", "5.69", "5.30", "-7%", "496", "450"],
+          ["Financial services", "2.49", "3.57", "+43%", "157", "140"],
+          ["Energy & utilities", "2.58", "3.47", "+34%", "182", "126"],
+          ["Space", "1.08", "1.92", "+78%", "28", "31"],
+          ["Consumer & retail", "1.75", "1.11", "-37%", "83", "80"]
+        ], "source": "Source: StrategyAI market view. Before is the fourth quarter of 2025 and first quarter of 2026; now is the second and third quarters of 2026. TMT, the largest sector, is covered separately in today's intel piece." } },
+        { "h2": "Two different stories behind one crossing" },
+        { "p": "The two lines crossed for opposite reasons. In healthcare, more money went into fewer companies. Rounds fell from 204 to 178 while capital rose 22%, so the average round grew from about 17m euros to about 24m. That is concentration: investors are backing fewer healthcare businesses, and backing them harder." },
+        { "p": "In industrials, both the money and the number of deals fell. Capital dropped 32% and rounds fell from 84 to 73. Industrials rounds are still large, averaging about 57m euros against about 72m before, which tells you this is a sector of capital-heavy businesses that now find each cheque harder to raise. Industrials has dropped from second place among European sectors for growth capital to fourth, behind TMT, business services and healthcare." },
+        { "p": "Healthcare is not alone in pulling ahead. Financial services capital rose 43% and energy and utilities 34%, both on fewer rounds, the same concentrating pattern. Space rose 78% from a small base. On the other side, consumer and retail fell 37% and business services 7%. Read together, the table shows growth money moving towards sectors with a clear long-term story, regulated demand or strategic backing, and away from those most exposed to consumer spending and to the industrial cycle. Industrials is the largest sector on the losing side, which is why its fall moved the ranking so sharply." },
+        { "chart": { "type": "bars", "title": "Share of active companies overdue to raise", "sub": "HEALTHCARE AND INDUSTRIALS AGAINST EUROPE, TODAY", "data": { "unit": "%", "rows": [ { "label": "Industrials (300 of 620)", "value": 48, "hi": true }, { "label": "Europe (4,586 of 11,395)", "value": 40 }, { "label": "Healthcare (424 of 1,374)", "value": 31 } ] }, "source": "Source: StrategyAI market view. Overdue to raise means longer since the last round than the usual gap for companies at the same stage." } },
+        { "p": "The pressure figures follow. A company is overdue to raise when the time since its last round is longer than the usual gap for companies at the same stage. Across Europe that is 40% of active companies. In industrials it is 48%, with 300 of 620 companies past their window. In healthcare it is 31%, well below the European figure." },
+        { "pull": "Healthcare and industrials passed each other for opposite reasons: one is concentrating capital, the other is losing it." },
+        { "h2": "What a Partner should take from it" },
+        { "p": "For an adviser with industrials clients, the message is that fresh equity is scarcer and slower than it was six months ago. Companies that planned on a raise in the first half of next year should be testing the alternative now: a longer runway through cost, a debt solution, a partner or a sale. StrategyAI's market view still counts 83 industrials companies in the top 10% for exit readiness, so the sector is not short of saleable businesses, but exits fell from 11 to 7 over the same comparison." },
+        { "p": "For healthcare, the money is real but narrow. The companies that took the larger rounds now have to show that the capital buys growth, which is operating-model and scale-up work. The companies that missed out are a smaller share than elsewhere, but 424 overdue businesses is still a sizeable pool. With 167 healthcare companies in the top 10% for exit readiness, buyers have plenty to look at." },
+        { "callout": { "title": "Where the work forms", "items": [
+          "<strong>Industrials: cost and runway.</strong> Cost and operating-model programmes at capital-heavy companies whose next raise is slipping.",
+          "<strong>Industrials: refinancing and options.</strong> Debt, recapitalisation and sale processes where equity is no longer the obvious route.",
+          "<strong>Healthcare: scale-up.</strong> Growth, organisation and finance build-out at the companies that took the larger rounds.",
+          "<strong>Healthcare: buy-side.</strong> Acquirers and sponsors looking at well-funded leaders and at the overdue tail for bolt-ons."
+        ] } },
+        { "p": "The crossover will not hold forever, and one large industrials round could reverse it next quarter. The useful point is the direction on each side. Capital is concentrating in healthcare and thinning in industrials, and the advisory work in each will follow that shape well before the league table settles." }
+      ],
+      "cta": "See which healthcare and industrials companies in your patch are past their window."
+    },
+    {
+      "track": "intel",
+      "slug": "2026-12-10-intel-take-out-tmt",
+      "title": "Take TMT out and European growth capital went backwards",
+      "accent": "went backwards",
+      "dek": "European growth funding is up 20% on the two quarters before. All of that rise, and a little more, came from one sector. Outside it, capital fell, rounds fell further and exits dropped sharply.",
+      "description": "European growth capital rose 20% in the last two quarters, but TMT accounts for all of it. Outside TMT, capital fell 3%, rounds fell 16% and exits fell 40%.",
+      "sectors": ["TMT", "Europe"],
+      "region": "Europe",
+      "cover": {
+        "headline": "The 20% is one sector",
+        "accent": "one sector",
+        "sub": "European growth capital, last two quarters against the two before.",
+        "alt": "Two panels: TMT capital up 51%; capital into everything outside TMT down 3%.",
+        "visual": { "type": "split", "cells": [ { "value": "+51%", "label": "capital into TMT companies" }, { "value": "-3%", "label": "capital into everything outside TMT" } ] }
+      },
+      "tldr": [
+        "European growth capital rose <strong>20%, from 32.59bn to 39.09bn euros</strong>, comparing the last two quarters with the two before.",
+        "TMT went from <strong>14.10bn to 21.22bn, up 51%</strong>, on almost the same number of rounds (807 against 812).",
+        "Everything outside TMT <strong>fell from 18.49bn to 17.86bn (down 3%)</strong>, and its rounds fell 16%, from 869 to 731.",
+        "Outside TMT, <strong>46% of companies are overdue to raise</strong>, against 33% inside it, and <strong>exits fell 40%</strong> while TMT exits rose."
+      ],
+      "body": [
+        { "p": "The headline number for European growth funding is a good one. Over the second and third quarters of 2026, companies raised 39.09bn euros, 20% more than the 32.59bn they raised in the fourth quarter of 2025 and the first quarter of 2026. Read that and you would expect a broad recovery. Split it by sector and the recovery turns out to belong to one part of the market." },
+        { "chart": { "type": "bars", "title": "Where the rise came from", "sub": "GROWTH CAPITAL, EUR BN, TWO QUARTERS BEFORE AND TWO QUARTERS NOW", "data": { "rows": [ { "label": "TMT, before", "value": 14.10 }, { "label": "TMT, now", "value": 21.22, "hi": true }, { "label": "Outside TMT, before", "value": 18.49 }, { "label": "Outside TMT, now", "value": 17.86 } ] }, "source": "Source: StrategyAI market view. Outside TMT is the European total less capital into companies classed as TMT." } },
+        { "p": "TMT capital rose from 14.10bn to 21.22bn euros, an increase of 7.12bn. The European total rose by 6.50bn. Everything outside TMT, taken together, went the other way: from 18.49bn to 17.86bn, down 3%. TMT now takes 54% of all European growth capital, up from 43%." },
+        { "h2": "Bigger cheques in TMT, fewer deals elsewhere" },
+        { "p": "The round counts make the split sharper. TMT completed 807 rounds against 812 before, essentially flat, so its 51% rise in capital came almost entirely from larger cheques: the average TMT round grew from about 17m euros to about 26m. Outside TMT, rounds fell from 869 to 731, a drop of 16%. Fewer companies outside TMT are raising at all." },
+        { "p": "That matters because the two halves of the market are now moving in different directions on every measure that counts. In TMT the number of deals held steady and each one got bigger, which is what a confident market looks like. Outside TMT the deals themselves are disappearing, and the average round has grown only modestly, from about 21m euros to about 24m, because the money that remains is following the stronger companies. Anyone using the 20% headline to judge demand for growth, hiring or expansion work outside TMT would be reading a number that does not describe their market." },
+        { "table": { "head": ["Measure", "TMT", "Outside TMT", "Europe"], "rows": [
+          ["Capital, before (EUR bn)", "14.10", "18.49", "32.59"],
+          ["Capital, now (EUR bn)", "21.22", "17.86", "39.09"],
+          ["Change in capital", "+51%", "-3%", "+20%"],
+          ["Rounds, before to now", "812 to 807", "869 to 731", "1,681 to 1,538"],
+          ["Overdue to raise", "33%", "46%", "40%"],
+          ["Exits, before to now", "49 to 73", "271 to 163", "320 to 236"]
+        ], "source": "Source: StrategyAI market view. Outside TMT is Europe less TMT. Overdue to raise means longer since the last round than the usual gap for companies at the same stage." } },
+        { "p": "Some individual sectors outside TMT did raise more, among them financial services, energy and healthcare. Sector figures overlap, because a company can sit in more than one sector, so the clean test is Europe less TMT. On that test the rest of the market raised less money across fewer deals." },
+        { "pull": "Strip out one sector and Europe's funding recovery becomes a slow decline: less money, 16% fewer rounds and 40% fewer exits." },
+        { "h2": "The pressure and the exits tell the same story" },
+        { "p": "Capital pressure follows the money. Of the 4,919 active TMT companies we track, 1,638 (33%) are overdue to raise. Outside TMT it is 2,948 of 6,476, or 46%. Nearly half of Europe's non-TMT growth companies have gone longer without a round than their peers usually do." },
+        { "p": "Exits split the same way. TMT exits rose from 49 to 73 over the comparison. Outside TMT they fell from 271 to 163, down 40%. So the part of the market that is short of new money is also finding it harder to sell." },
+        { "h2": "What it means for advisers" },
+        { "p": "A Partner whose clients sit outside TMT should not plan next year around a growth-funding tailwind. The European figure describes a market that, for most sectors, does not exist. The safer assumption is that equity stays tight, that more companies slip past their raise window, and that the work comes from the consequences." },
+        { "callout": { "title": "Where the work forms outside TMT", "items": [
+          "<strong>Cost and runway.</strong> Operating-model and cost programmes at companies stretching cash with no round in sight.",
+          "<strong>Refinancing.</strong> Debt, bridge and recapitalisation work as equity gets harder to find.",
+          "<strong>Strategic options.</strong> Mergers, partial sales and carve-outs where an exit through the usual routes has stalled.",
+          "<strong>Inside TMT.</strong> Scale-up and finance build-out at the companies that took the larger cheques."
+        ] } },
+        { "p": "The question to ask about any client outside TMT is simple: when did it last raise, and when does it need to raise again? If the answer to the second is in the next two quarters, the conversation about alternatives is worth starting now." }
+      ],
+      "cta": "See the overdue companies in your sectors, outside TMT and in."
+    },
+    {
+      "track": "signal",
+      "slug": "2026-12-10-signal-contested-board-loses-chair",
+      "title": "A contested London-listed business has just lost its chair. That is when the board needs outside help.",
+      "accent": "lost its chair",
+      "dek": "After years of hostile takeover pressure from a listed rival, a small London-listed business has seen its chair step down. What happens in the next few months will decide whether it sets a new course or prepares a defence.",
+      "description": "A small London-listed business that has faced years of hostile takeover pressure has lost its chair. Why the first months of a new chair are the advisory window.",
+      "sectors": ["Business Services"],
+      "region": "UK",
+      "cover": {
+        "headline": "The empty chair",
+        "accent": "empty chair",
+        "sub": "A contested London-listed business, and what usually follows a chair's exit.",
+        "alt": "Timeline: prior years of hostile takeover pressure, the chair stepping down in early December, then the typical next steps of a new chair and a strategy or defence review.",
+        "visual": { "type": "timeline", "title": "The sequence", "steps": [ { "when": "Prior years", "what": "Hostile bid pressure" }, { "when": "Early December", "what": "Chair steps down" }, { "when": "Typically next", "what": "New chair" }, { "when": "First months", "what": "Strategy or defence review" } ] }
+      },
+      "tldr": [
+        "A <strong>small London-listed business services company</strong> has faced <strong>years of hostile takeover pressure</strong> from a listed rival.",
+        "In <strong>early December its chair stepped down</strong>.",
+        "A new chair at a contested company has two broad paths: <strong>set a fresh strategy, or prepare a stronger defence</strong> against renewed interest. Often both.",
+        "Either path needs outside help, and the decisions about who provides it are made in the <strong>first weeks of the new chair</strong>."
+      ],
+      "body": [
+        { "p": "Most changes of chair are quiet. A long-serving chair retires, a successor is lined up, the strategy carries on. This one is different, because of what came before it. The company, a small London-listed business services company, has spent years under hostile takeover pressure from a listed rival. A chair who has led a board through that kind of pressure leaves a gap that is about more than succession." },
+        { "timeline": { "title": "The sequence so far, and what usually follows", "sub": "THE FIRST TWO STEPS HAVE HAPPENED; THE LAST TWO ARE THE TYPICAL PATTERN", "steps": [
+          { "when": "Prior years", "what": "Hostile takeover pressure", "note": "A listed rival has kept up hostile takeover pressure on the company for years." },
+          { "when": "Early December", "what": "Chair steps down", "note": "The board loses the person who has led it through the contest." },
+          { "when": "Typically next", "what": "A new chair", "note": "Either an internal appointment or an outside candidate with a fresh mandate." },
+          { "when": "First months", "what": "Strategy or defence review", "note": "The new chair's first job is usually to decide which way the company faces." }
+        ], "source": "Source: StrategyAI judged signal, built from public announcements. The company is not named. The last two steps describe the typical pattern, not announced events." } },
+        { "h2": "Why a contested company is different" },
+        { "p": "At an ordinary company, a new chair inherits a strategy and a board. At a contested one, they also inherit a standing question from the market: is this business worth more on its own, or as part of someone else's? Shareholders who have watched years of approaches will want an answer, and a change at the top is the natural moment to ask for one." },
+        { "p": "That leaves the board with two broad paths. The first is to set a fresh course: a strategy review, a clearer equity story and a plan that persuades shareholders the company is worth more independent. The second is to prepare for renewed interest: a defence plan, a view on value and a decision about what price, if any, the board would recommend. In practice a careful board does both at once, because the best defence is a credible plan." },
+        { "p": "Shareholders will shape which path dominates. Investors who have held through years of approaches usually want one of two things: evidence that independence will deliver more than a bid would have, or a clear process if it will not. A board that offers neither risks a shareholder base that starts to argue the case for it. That is why the first public signals from a new chair, on strategy, capital allocation and openness to offers, tend to be scrutinised closely, and why they are rarely written without outside input on valuation, investor sentiment and the likely response of the rival." },
+        { "pull": "A new chair at a contested company does not just inherit a board. They inherit a question the market has been asking for years." },
+        { "h2": "Why the timing matters" },
+        { "p": "Leadership changes at contested companies are often when bidders look again. A board in transition can look less settled, and a rival that has been rebuffed before may judge that the moment has improved. That makes the first months of a new chair a period when the board needs to be ready, whether or not anyone moves." },
+        { "p": "It is also the period when advisers are chosen. A new chair typically wants their own view of the strategy and the company's position, and commissions it early. By the time the outcome is announced, whether a new plan or a response to an approach, the advisers who shaped it are already in place." },
+        { "h2": "What it means for advisers" },
+        { "callout": { "title": "Where the work forms after a chair leaves a contested board", "items": [
+          "<strong>Strategy review.</strong> An independent view of the business, its markets and its value on a standalone basis, for the new chair.",
+          "<strong>Shareholder communication.</strong> A clearer equity story and engagement with the investors who have watched the contest.",
+          "<strong>Bid-defence readiness.</strong> Valuation work, a response plan and board preparation in case interest returns.",
+          "<strong>Board and governance.</strong> Chair search support, board effectiveness and the balance of independent directors."
+        ] } },
+        { "p": "The practical step is to watch the appointment itself. An outside chair with transaction experience points one way; an internal or continuity appointment points another. Either way, the first weeks after the name is announced are when the brief is written." },
+        { "p": "This is why StrategyAI reads events in sequence. A chair stepping down is common. A chair stepping down from a board that has spent years under hostile pressure is a company telling the market that its next decisions are close." }
+      ],
+      "cta": "See the leadership changes at contested companies in your sectors."
+    }
+  ]
+}
