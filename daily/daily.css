@@ -49,3 +49,8 @@
   .dl-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
   .dl-card{box-shadow:none}
 }
+.daily .a-hero.dl-photo{min-height:clamp(260px,38vw,480px)}
+.daily .dl-credit{margin:-20px 0 22px;font-size:12px;color:#5E6E7E}
+.daily .dl-credit a{color:#5E6E7E;text-decoration:underline}
+.daily .dl-fig{margin:28px 0;border-radius:14px;overflow:hidden;box-shadow:0 24px 60px -24px rgba(15,27,45,.45)}
+.daily .dl-fig img{display:block;width:100%;height:auto}

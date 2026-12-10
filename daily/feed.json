@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T09:35:18.361Z",
+ "updated": "2026-12-10T10:52:41.999Z",
  "articles": [
   {
    "slug": "2026-12-10-market-healthcare-overtakes-industrials",
@@ -12,6 +12,12 @@
     "Healthcare",
     "Industrials"
    ],
+   "region": "Europe",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1647427060118-4911c9821b82?w=1400&q=80&auto=format&fit=crop",
+    "credit": "Simon Kadula",
+    "link": "https://unsplash.com/photos/a-factory-filled-with-lots-of-orange-machines-8gr6bObQLOI"
+   },
    "readMin": 4,
    "url": "https://strategyai.co.uk/research/2026-12-10-market-healthcare-overtakes-industrials",
    "share": "https://research.strategyai.co.uk/daily/2026-12-10-market-healthcare-overtakes-industrials/",
@@ -25,9 +31,14 @@
    "title": "Take TMT out and European growth capital went backwards",
    "dek": "European growth funding is up 20% on the two quarters before. All of that rise, and a little more, came from one sector. Outside it, capital fell, rounds fell further and exits dropped sharply.",
    "sectors": [
-    "TMT",
-    "Europe"
+    "TMT"
    ],
+   "region": "Europe",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1782094673136-5198a372980c?w=1400&q=80&auto=format&fit=crop",
+    "credit": "Winston Chen",
+    "link": "https://unsplash.com/photos/close-up-of-server-cooling-fans-in-a-vibrant-data-center-iZe21DzHnUg"
+   },
    "readMin": 4,
    "url": "https://strategyai.co.uk/research/2026-12-10-intel-take-out-tmt",
    "share": "https://research.strategyai.co.uk/daily/2026-12-10-intel-take-out-tmt/",
@@ -43,6 +54,12 @@
    "sectors": [
     "Business Services"
    ],
+   "region": "UK",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1431540015161-0bf868a2d407?w=1400&q=80&auto=format&fit=crop",
+    "credit": "Benjamin Child",
+    "link": "https://unsplash.com/photos/oval-brown-wooden-conference-table-and-chairs-inside-conference-room-GWe0dlVD9e0"
+   },
    "readMin": 4,
    "url": "https://strategyai.co.uk/research/2026-12-10-signal-contested-board-loses-chair",
    "share": "https://research.strategyai.co.uk/daily/2026-12-10-signal-contested-board-loses-chair/",
@@ -61,6 +78,12 @@
     "Industrials",
     "Energy & Utilities"
    ],
+   "region": "Europe",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1702549245122-2700421f8b77?w=1400&q=80&auto=format&fit=crop",
+    "credit": "Anastasia Yaroshenko",
+    "link": "https://unsplash.com/photos/a-very-tall-building-with-lots-of-windows-CMV9FKN9cJI"
+   },
    "readMin": 3,
    "url": "https://strategyai.co.uk/research/2026-12-09-market-half-overdue-to-raise",
    "share": "https://research.strategyai.co.uk/daily/2026-12-09-market-half-overdue-to-raise/",
@@ -76,6 +99,12 @@
    "sectors": [
     "Healthcare"
    ],
+   "region": "Europe",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1614935151651-0bea6508db6b?w=1400&q=80&auto=format&fit=crop",
+    "credit": "Julia Koblitz",
+    "link": "https://unsplash.com/photos/scientist-using-pipette-with-test-tubes-in-lab-RlOAwXt2fEA"
+   },
    "readMin": 3,
    "url": "https://strategyai.co.uk/research/2026-12-09-intel-healthcare-exit-readiness",
    "share": "https://research.strategyai.co.uk/daily/2026-12-09-intel-healthcare-exit-readiness/",
@@ -91,6 +120,12 @@
    "sectors": [
     "Technology (TMT)"
    ],
+   "region": "UK",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1594915440248-1e419eba6611?w=1400&q=80&auto=format&fit=crop",
+    "credit": "Kirill Sh",
+    "link": "https://unsplash.com/photos/fiber-optic-cables-in-network-switch-eVWWr6nmDf8"
+   },
    "readMin": 3,
    "url": "https://strategyai.co.uk/research/2026-12-09-signal-four-moves-one-quarter",
    "share": "https://research.strategyai.co.uk/daily/2026-12-09-signal-four-moves-one-quarter/",

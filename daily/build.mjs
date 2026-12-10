@@ -50,6 +50,7 @@ const esc = (s) => String(s == null ? '' : s).replace(/[&<>"]/g, (c) => ({ '&': 
 // Inline markup allowed in spec text: <strong>, <em>, <b>. Everything else is escaped.
 const rich = (s) => esc(s).replace(/&lt;(\/?)(strong|em|b)&gt;/g, '<$1$2>');
 const plain = (s) => String(s == null ? '' : s).replace(/<\/?(strong|em|b)>/g, '');
+const photoSrc = (p, w) => `${p.url}?w=${w}&q=80&auto=format&fit=crop`;
 const attr = (o) => esc(JSON.stringify(o)).replace(/&quot;/g, '&quot;');
 
 /* ---------------- lint ---------------- */
@@ -103,7 +104,12 @@ for (const f of files) {
       if (!new RegExp(`^${j.date}-(market|intel|signal)-[a-z0-9]+(-[a-z0-9]+)*$`).test(a.slug || '')) problems.push(`${w}: slug must look like ${j.date}-${a.track}-short-words`);
       if (a.slug && a.slug.length > 90) problems.push(`${w}: slug too long`);
       a.date = j.date;
-      lint(w, a);
+      // Optional real photo (free Unsplash photos only, hotlinked as Unsplash asks) and cover layout.
+      if (a.photo && (!/^https:\/\/images\.unsplash\.com\/photo-[\w-]+$/.test(a.photo.url || '') || !a.photo.credit || !/^https:\/\/unsplash\.com\//.test(a.photo.link || ''))) problems.push(`${w}: photo needs url (https://images.unsplash.com/photo-..., no query), credit and link (https://unsplash.com/...)`);
+      const lay = a.cover && a.cover.layout;
+      if (lay && !['panel', 'photo', 'split'].includes(lay)) problems.push(`${w}: cover.layout must be panel, photo or split`);
+      if ((lay === 'photo' || lay === 'split') && !a.photo) problems.push(`${w}: cover.layout ${lay} needs a photo`);
+      lint(w, { ...a, photo: undefined });
     });
     days.push(j);
   } else if (/^monthly-\d{4}-\d{2}\.json$/.test(f)) {
@@ -167,7 +173,7 @@ function head({ title, desc, url, image, imageAlt, date, type = 'article' }) {
 <script>if(new URLSearchParams(location.search).has('embed')||window.self!==window.top){document.documentElement.classList.add('embed')}</script>
 <script>/*linkedin-landing: readers land on the website article; crawlers read this page's tags*/(function(){try{var p=new URLSearchParams(location.search);if(window.self===window.top&&!p.has("embed")&&!p.has("raw")){var s=location.pathname.replace(/\\/+$/,"").split("/").pop();location.replace("${APP}"+(s&&s!=="daily"?"/"+s:"/daily"));}}catch(e){}})();</script>
 <link rel="stylesheet" href="/assets/style.css?v=10">
-<link rel="stylesheet" href="/daily/daily.css?v=1">
+<link rel="stylesheet" href="/daily/daily.css?v=2">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Gloock&family=Hanken+Grotesk:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
 </head>`;
 }
@@ -216,7 +222,9 @@ function articlePage(a, day) {
 <body data-more='${esc(JSON.stringify(more))}' data-track="${a.track}">
 
 <article class="article daily">
-  <div class="a-hero dl-cover"><img src="cover.png" alt="${esc(a.cover.alt || a.title)}" width="1200" height="627"></div>
+  ${a.photo
+    ? `<div class="a-hero dl-photo"><img src="${photoSrc(a.photo, 1600)}" alt="" loading="eager"></div>\n  <p class="dl-credit">Photo: <a href="${esc(a.photo.link)}?utm_source=strategyai&utm_medium=referral" target="_blank" rel="noopener">${esc(a.photo.credit)}</a> on Unsplash</p>`
+    : `<div class="a-hero dl-cover"><img src="cover.png" alt="${esc(a.cover.alt || a.title)}" width="1200" height="627"></div>`}
   <div class="chips">
     <span class="chip-tag solid dl-${a.track}">${esc(T.label)}</span>
     <span class="chip-tag">Daily desk</span>
@@ -238,6 +246,8 @@ function articlePage(a, day) {
       ${a.tldr.map((t) => `<li>${rich(t)}</li>`).join('\n      ')}
     </ul>
   </div>
+
+  ${a.photo ? `<figure class="dl-fig"><img src="cover.png" alt="${esc(a.cover.alt || a.title)}" width="1200" height="627" loading="lazy"></figure>` : ''}
 
   ${a.body.map(block).join('\n\n  ')}
 
@@ -366,7 +376,9 @@ function coverVisual(v, T) {
   if (v.type === 'month') return `<div class="split m3">${v.cells.map((c, i) => `<div class="cell${i === 0 ? ' a' : ''}"><div class="big">${esc(c.value)}</div><div class="cl">${esc(c.label)}</div></div>`).join('')}</div>`;
   return '';
 }
-function coverHtml({ kicker, pill, pillColour, headline, accentPhrase, sub, visual, dateLabel }) {
+function coverHtml({ kicker, pill, pillColour, headline, accentPhrase, sub, visual, dateLabel, layout, photo }) {
+  const lay = photo && (layout === 'photo' || layout === 'split') ? layout : 'panel';
+  const ph = photo ? photoSrc(photo, 1400) : '';
   return `<!doctype html><html><head><meta charset="utf-8">
 <link href="https://fonts.googleapis.com/css2?family=Gloock&family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
@@ -414,7 +426,15 @@ h1 em{font-style:normal;color:#C9B6F2}
 .dot{width:20px;height:20px;border-radius:50%;border:3px solid #C9B6F2;background:#0F1B2D;margin-top:2px}.dot.last{background:#1D9E75;border-color:#1D9E75}
 .w{font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#9FB0C4}
 .x{font-family:'Gloock',serif;font-size:25px;line-height:1.15;color:#fff;margin-top:3px}
-</style></head><body><div class="c">
+.c.photo{background:linear-gradient(90deg,rgba(15,27,45,.97) 0%,rgba(15,27,45,.88) 46%,rgba(15,27,45,.30) 100%),url('${ph}') center/cover,#0F1B2D}
+.c.photo:after,.c.split:after{display:none}
+.c.photo .panel,.c.split .panel{background:rgba(15,27,45,.80);border-color:rgba(201,182,242,.35)}
+.c.photo .r{align-items:flex-end}
+.c.split{grid-template-columns:560px 1fr}
+.c.split .ph{position:absolute;top:0;right:0;bottom:0;width:640px;background:url('${ph}') center/cover}
+.c.split .ph:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#0F1B2D 0%,rgba(15,27,45,.10) 38%,rgba(15,27,45,.20) 100%)}
+.c.split .r{align-items:flex-end;padding-left:40px}
+</style></head><body><div class="c ${lay}">${lay === 'split' ? '<div class="ph"></div>' : ''}
 <div class="l"><div><div class="k"><span>◆ ${esc(kicker)}</span>${pill ? `<span class="pill">${esc(pill)}</span>` : ''}</div>
 <h1>${accent(headline, accentPhrase)}</h1>${sub ? `<div class="sub">${esc(sub)}</div>` : ''}</div>
 <div class="f"><img src="data:image/png;base64,${ICON}" alt=""><b>StrategyAI</b><span class="sep"></span><span>strategyai.co.uk/research</span><span class="sep"></span><span>${esc(dateLabel)}</span></div></div>
@@ -428,7 +448,7 @@ const coverJobs = []; const pdfJobs = [];
 for (const day of days) for (const a of day.articles) {
   out(`daily/${a.slug}/index.html`, articlePage(a, day));
   const T = TRACKS[a.track];
-  coverJobs.push({ dir: `daily/${a.slug}`, html: coverHtml({ kicker: 'StrategyAI Research', pill: T.label, pillColour: T.colour, headline: a.cover.headline || a.title, accentPhrase: a.cover.accent, sub: a.cover.sub, visual: a.cover.visual, dateLabel: fmtDate(a.date) }) });
+  coverJobs.push({ dir: `daily/${a.slug}`, html: coverHtml({ kicker: 'StrategyAI Research', pill: T.label, pillColour: T.colour, headline: a.cover.headline || a.title, accentPhrase: a.cover.accent, sub: a.cover.sub, visual: a.cover.visual, dateLabel: fmtDate(a.date), layout: a.cover.layout, photo: a.photo }) });
 }
 for (const m of months) {
   out(`daily/${m.slug}/index.html`, monthlyPage(m));
@@ -441,7 +461,7 @@ out('daily/index.html', archivePage());
 
 const feed = {
   updated: new Date().toISOString(),
-  articles: articles.map((a) => ({ slug: a.slug, date: a.date, track: a.track, trackLabel: TRACKS[a.track].label, title: a.title, dek: plain(a.dek), sectors: a.sectors, readMin: readMin(a), url: `${APP}/${a.slug}`, share: `${SITE}/daily/${a.slug}/`, cover: `${SITE}/daily/${a.slug}/cover.png` })),
+  articles: articles.map((a) => ({ slug: a.slug, date: a.date, track: a.track, trackLabel: TRACKS[a.track].label, title: a.title, dek: plain(a.dek), sectors: a.sectors, region: a.region || 'EMEA', photo: a.photo ? { url: photoSrc(a.photo, 1400), credit: a.photo.credit, link: a.photo.link } : undefined, readMin: readMin(a), url: `${APP}/${a.slug}`, share: `${SITE}/daily/${a.slug}/`, cover: `${SITE}/daily/${a.slug}/cover.png` })),
   monthly: [...months].reverse().map((m) => ({ slug: m.slug, month: m.month, title: m.title, dek: plain(m.dek), url: `${APP}/${m.slug}`, share: `${SITE}/daily/${m.slug}/`, cover: `${SITE}/daily/${m.slug}/cover.png`, pdf: `${SITE}/daily/${m.slug}/report.pdf` })),
 };
 const feedPrev = fs.existsSync(path.join(HERE, 'feed.json')) ? JSON.parse(fs.readFileSync(path.join(HERE, 'feed.json'), 'utf8')) : null;

@@ -8,7 +8,12 @@
       "accent": "overdue to raise",
       "dek": "More money is going into European growth companies, but it is going into fewer of them. In four sectors, around half of the companies we track have now gone longer without a round than their peers usually do.",
       "description": "Capital into European growth companies is up 20% on fewer rounds. In proptech, financial services, industrials and energy, around half of companies are overdue to raise.",
-      "sectors": ["Proptech", "Financial Services", "Industrials", "Energy & Utilities"],
+      "sectors": [
+        "Proptech",
+        "Financial Services",
+        "Industrials",
+        "Energy & Utilities"
+      ],
       "region": "Europe",
       "cover": {
         "headline": "Half are overdue to raise",
@@ -16,16 +21,41 @@
         "sub": "Share of active companies overdue to raise, against 40% across Europe.",
         "alt": "Bar chart: share of companies overdue to raise. Proptech 52%, financial services 50%, industrials 49%, energy and utilities 48%, business services 39%, against 40% for Europe.",
         "visual": {
-          "type": "bars", "title": "Overdue to raise", "unit": "%",
-          "line": { "value": 40, "label": "Europe 40%" },
+          "type": "bars",
+          "title": "Overdue to raise",
+          "unit": "%",
+          "line": {
+            "value": 40,
+            "label": "Europe 40%"
+          },
           "rows": [
-            { "label": "Proptech", "value": 52, "hi": true },
-            { "label": "Fin. services", "value": 50, "hi": true },
-            { "label": "Industrials", "value": 49, "hi": true },
-            { "label": "Energy & util.", "value": 48, "hi": true },
-            { "label": "Bus. services", "value": 39 }
+            {
+              "label": "Proptech",
+              "value": 52,
+              "hi": true
+            },
+            {
+              "label": "Fin. services",
+              "value": 50,
+              "hi": true
+            },
+            {
+              "label": "Industrials",
+              "value": 49,
+              "hi": true
+            },
+            {
+              "label": "Energy & util.",
+              "value": 48,
+              "hi": true
+            },
+            {
+              "label": "Bus. services",
+              "value": 39
+            }
           ]
-        }
+        },
+        "layout": "split"
       },
       "tldr": [
         "Across Europe, <strong>4,598 of 11,391 active companies (40%) are overdue to raise</strong>.",
@@ -34,25 +64,131 @@
         "Industrials has both problems at once: <strong>32% less capital</strong> and 303 of 621 companies overdue."
       ],
       "body": [
-        { "p": "Read the headline numbers for European growth funding and you would conclude that the market has recovered. Capital invested over the last two quarters is 20% higher than in the two quarters before. But the number of rounds fell, from 1,681 to 1,538. More money, fewer cheques. The companies that are not getting one of those cheques are piling up, and in four sectors they are now roughly half of everything we track." },
-        { "chart": { "type": "area", "title": "Capital is rising while rounds fall", "sub": "CAPITAL INTO EUROPEAN VENTURE AND GROWTH ROUNDS, EUR BN PER QUARTER", "data": { "values": [13.0, 14.3, 11.9, 15.4, 14.0, 18.6, 20.1, 19.0], "labels": ["Q4 24", "Q1 25", "Q2 25", "Q3 25", "Q4 25", "Q1 26", "Q2 26", "Q3 26"], "peak": "704 rounds" }, "source": "Source: StrategyAI market view. Rounds per quarter fell from 869 to 704 over the same period." } },
-        { "h2": "Where the pressure sits" },
-        { "p": "A company is overdue when the time since its last round is longer than the usual gap for companies at the same stage. Across Europe that is now 40% of active companies. The spread between sectors is wide, and the top of the table is not where you might expect." },
-        { "chart": { "type": "bars", "title": "Share of active companies overdue to raise", "sub": "BY SECTOR, EUROPE, TODAY", "data": { "unit": "%", "rows": [ { "label": "Proptech (107 of 204)", "value": 52, "hi": true }, { "label": "Financial services (581 of 1,171)", "value": 50, "hi": true }, { "label": "Industrials (303 of 621)", "value": 49, "hi": true }, { "label": "Energy & utilities (598 of 1,249)", "value": 48, "hi": true }, { "label": "Europe (4,598 of 11,391)", "value": 40 }, { "label": "Business services (1,346 of 3,484)", "value": 39 }, { "label": "TMT (1,634 of 4,916)", "value": 33 }, { "label": "Healthcare (434 of 1,374)", "value": 32 } ] }, "source": "Source: StrategyAI market view of venture- and growth-backed companies. Consumer & retail, covered on 7 Dec, is higher still at 55%." } },
-        { "p": "Financial services and energy are the interesting cases. Both sectors attracted <strong>more</strong> capital over the last two quarters, up 43% and 34% respectively, yet half of their companies are still overdue. That is what concentration looks like: a smaller group of companies raising larger rounds, and a long tail being left behind. In energy, rounds fell from 182 to 126 while capital rose." },
-        { "p": "Industrials is the harder case. Capital fell by 32% and rounds fell from 84 to 73, so the pressure is not only about who gets the money but how much money there is. Proptech is small (204 active companies) but has the highest share overdue of any sector we track in this group." },
-        { "pull": "In financial services and energy, more capital has not meant less pressure. It has meant a wider gap between the funded and the rest." },
-        { "h2": "What it means for advisers" },
-        { "p": "A company that has gone past its usual raise window has a short list of options, and most of them involve outside help. It can raise on weaker terms, extend its runway by cutting cost, refinance, find a buyer, or sell part of the business. StrategyAI's market view flags capital pressure at this level as the setting where restructuring, cost and refinancing work tends to follow." },
-        { "callout": { "title": "Where the work forms", "items": [
-          "<strong>Cost and runway.</strong> Operating-model and cost programmes at companies that need to stretch cash to the next round.",
-          "<strong>Refinancing and structure.</strong> Bridge, venture debt and recapitalisation work where equity is slow to come.",
-          "<strong>Strategic options.</strong> Sale processes, mergers of equals and carve-outs where a raise is no longer the best route.",
-          "<strong>Buy-side.</strong> Better-funded competitors and sponsors looking at the overdue tail for bolt-ons."
-        ] } },
-        { "p": "The useful question for a Partner is not which sector is under pressure, but which companies inside it are past their window and showing the next sign: a leadership change, a cost announcement, a missed filing, a new lender. That sequence is where a conversation is worth having, and usually before anyone has decided to run a process." }
+        {
+          "p": "Read the headline numbers for European growth funding and you would conclude that the market has recovered. Capital invested over the last two quarters is 20% higher than in the two quarters before. But the number of rounds fell, from 1,681 to 1,538. More money, fewer cheques. The companies that are not getting one of those cheques are piling up, and in four sectors they are now roughly half of everything we track."
+        },
+        {
+          "chart": {
+            "type": "area",
+            "title": "Capital is rising while rounds fall",
+            "sub": "CAPITAL INTO EUROPEAN VENTURE AND GROWTH ROUNDS, EUR BN PER QUARTER",
+            "data": {
+              "values": [
+                13.0,
+                14.3,
+                11.9,
+                15.4,
+                14.0,
+                18.6,
+                20.1,
+                19.0
+              ],
+              "labels": [
+                "Q4 24",
+                "Q1 25",
+                "Q2 25",
+                "Q3 25",
+                "Q4 25",
+                "Q1 26",
+                "Q2 26",
+                "Q3 26"
+              ],
+              "peak": "704 rounds"
+            },
+            "source": "Source: StrategyAI market view. Rounds per quarter fell from 869 to 704 over the same period."
+          }
+        },
+        {
+          "h2": "Where the pressure sits"
+        },
+        {
+          "p": "A company is overdue when the time since its last round is longer than the usual gap for companies at the same stage. Across Europe that is now 40% of active companies. The spread between sectors is wide, and the top of the table is not where you might expect."
+        },
+        {
+          "chart": {
+            "type": "bars",
+            "title": "Share of active companies overdue to raise",
+            "sub": "BY SECTOR, EUROPE, TODAY",
+            "data": {
+              "unit": "%",
+              "rows": [
+                {
+                  "label": "Proptech (107 of 204)",
+                  "value": 52,
+                  "hi": true
+                },
+                {
+                  "label": "Financial services (581 of 1,171)",
+                  "value": 50,
+                  "hi": true
+                },
+                {
+                  "label": "Industrials (303 of 621)",
+                  "value": 49,
+                  "hi": true
+                },
+                {
+                  "label": "Energy & utilities (598 of 1,249)",
+                  "value": 48,
+                  "hi": true
+                },
+                {
+                  "label": "Europe (4,598 of 11,391)",
+                  "value": 40
+                },
+                {
+                  "label": "Business services (1,346 of 3,484)",
+                  "value": 39
+                },
+                {
+                  "label": "TMT (1,634 of 4,916)",
+                  "value": 33
+                },
+                {
+                  "label": "Healthcare (434 of 1,374)",
+                  "value": 32
+                }
+              ]
+            },
+            "source": "Source: StrategyAI market view of venture- and growth-backed companies. Consumer & retail, covered on 7 Dec, is higher still at 55%."
+          }
+        },
+        {
+          "p": "Financial services and energy are the interesting cases. Both sectors attracted <strong>more</strong> capital over the last two quarters, up 43% and 34% respectively, yet half of their companies are still overdue. That is what concentration looks like: a smaller group of companies raising larger rounds, and a long tail being left behind. In energy, rounds fell from 182 to 126 while capital rose."
+        },
+        {
+          "p": "Industrials is the harder case. Capital fell by 32% and rounds fell from 84 to 73, so the pressure is not only about who gets the money but how much money there is. Proptech is small (204 active companies) but has the highest share overdue of any sector we track in this group."
+        },
+        {
+          "pull": "In financial services and energy, more capital has not meant less pressure. It has meant a wider gap between the funded and the rest."
+        },
+        {
+          "h2": "What it means for advisers"
+        },
+        {
+          "p": "A company that has gone past its usual raise window has a short list of options, and most of them involve outside help. It can raise on weaker terms, extend its runway by cutting cost, refinance, find a buyer, or sell part of the business. StrategyAI's market view flags capital pressure at this level as the setting where restructuring, cost and refinancing work tends to follow."
+        },
+        {
+          "callout": {
+            "title": "Where the work forms",
+            "items": [
+              "<strong>Cost and runway.</strong> Operating-model and cost programmes at companies that need to stretch cash to the next round.",
+              "<strong>Refinancing and structure.</strong> Bridge, venture debt and recapitalisation work where equity is slow to come.",
+              "<strong>Strategic options.</strong> Sale processes, mergers of equals and carve-outs where a raise is no longer the best route.",
+              "<strong>Buy-side.</strong> Better-funded competitors and sponsors looking at the overdue tail for bolt-ons."
+            ]
+          }
+        },
+        {
+          "p": "The useful question for a Partner is not which sector is under pressure, but which companies inside it are past their window and showing the next sign: a leadership change, a cost announcement, a missed filing, a new lender. That sequence is where a conversation is worth having, and usually before anyone has decided to run a process."
+        }
       ],
-      "cta": "See which companies in your sectors are past their window."
+      "cta": "See which companies in your sectors are past their window.",
+      "photo": {
+        "url": "https://images.unsplash.com/photo-1702549245122-2700421f8b77",
+        "credit": "Anastasia Yaroshenko",
+        "link": "https://unsplash.com/photos/a-very-tall-building-with-lots-of-windows-CMV9FKN9cJI"
+      }
     },
     {
       "track": "intel",
@@ -61,14 +197,29 @@
       "accent": "exit readiness",
       "dek": "Most European sectors carry both a pipeline of exit-ready companies and a heavy load of companies overdue to raise. Healthcare has the better balance of the two, and that changes the kind of work it will need.",
       "description": "European healthcare has 168 exit-ready companies and a below-average share overdue to raise, with no capital-pressure flag. The work forming is sell-side and value creation, not rescue.",
-      "sectors": ["Healthcare"],
+      "sectors": [
+        "Healthcare"
+      ],
       "region": "Europe",
       "cover": {
         "headline": "Ready, not stretched",
         "accent": "not stretched",
         "sub": "European healthcare: a deep exit-ready pipeline, without the capital pressure seen elsewhere.",
         "alt": "Two panels: 168 exit-ready healthcare companies; 32% overdue to raise against 40% for Europe.",
-        "visual": { "type": "split", "cells": [ { "value": "168", "label": "healthcare companies in the top 10% for exit readiness" }, { "value": "32%", "label": "overdue to raise, against 40% across Europe" } ] }
+        "visual": {
+          "type": "split",
+          "cells": [
+            {
+              "value": "168",
+              "label": "healthcare companies in the top 10% for exit readiness"
+            },
+            {
+              "value": "32%",
+              "label": "overdue to raise, against 40% across Europe"
+            }
+          ]
+        },
+        "layout": "photo"
       },
       "tldr": [
         "European healthcare has <strong>168 companies in the top 10% for exit readiness</strong> and <strong>434 of 1,374 (32%) overdue to raise</strong>, well below Europe's 40%.",
@@ -77,33 +228,147 @@
         "Only <strong>10 healthcare exits</strong> happened in the last two quarters. The readiness has not yet turned into deals."
       ],
       "body": [
-        { "p": "Every sector we track has two populations that matter to an adviser. One is the group of companies that look ready for an exit: mature, well funded, growing, the kind that get sold or listed. The other is the group that is overdue to raise and under pressure. In most sectors the second group is much bigger than the first, and it sets the tone. Healthcare is the exception worth looking at." },
-        { "table": { "head": ["Sector", "Exit-ready", "Overdue to raise", "Share overdue", "Capital-pressure flag"], "rows": [
-          ["Healthcare", "168", "434", "32%", "No"],
-          ["TMT", "431", "1,634", "33%", "No"],
-          ["Financial services", "181", "581", "50%", "Yes"],
-          ["Energy & utilities", "123", "598", "48%", "Yes"],
-          ["Business services", "307", "1,346", "39%", "Yes"],
-          ["Europe", "1,194", "4,598", "40%", "Yes"]
-        ], "source": "Source: StrategyAI market view. Exit-ready means the top 10% on StrategyAI's exit-readiness score." } },
-        { "h2": "The better balance" },
-        { "p": "Healthcare has 168 exit-ready companies against 434 overdue: roughly one ready company for every 2.6 under pressure. Financial services has 181 against 581 (one for every 3.2), energy and utilities 123 against 598 (one for every 4.9) and business services 307 against 1,346 (one for every 4.4). TMT is the only other large sector without a capital-pressure flag, and its balance is weaker: 431 ready against 1,634 overdue." },
-        { "chart": { "type": "bars", "title": "Exit-ready companies for every 10 overdue", "sub": "BY SECTOR, EUROPE, TODAY", "data": { "rows": [ { "label": "Healthcare", "value": 3.9, "hi": true }, { "label": "Financial services", "value": 3.1 }, { "label": "Industrials", "value": 2.7 }, { "label": "TMT", "value": 2.6 }, { "label": "Business services", "value": 2.3 }, { "label": "Energy & utilities", "value": 2.1 } ] }, "source": "Source: StrategyAI market view. Exit-ready companies divided by companies overdue to raise, times ten." } },
-        { "p": "The money is moving the same way. Capital into European healthcare over the last two quarters is 22% higher than the two before, but it went into fewer rounds: 178 against 204. Bigger cheques into fewer companies tends to produce scale-up and operating-model work at the winners, and some pressure on the rest." },
-        { "pull": "168 healthcare companies look ready for an exit. Ten exits happened in the last two quarters. That gap is the pipeline." },
-        { "h2": "Readiness that has not yet turned into deals" },
-        { "p": "The most useful number may be the smallest. There were 10 healthcare exits in the last two quarters and 9 in the two before. Against 168 exit-ready companies, that is a backlog, not a market that has already cleared. Across Europe the picture is similar: 1,194 exit-ready companies, and exits down from 320 to 236 over the same comparison." },
-        { "h2": "What it means for advisers" },
-        { "p": "Where pressure sets the agenda, the work is restructuring, cost and refinancing. Where readiness sets it, the work comes earlier and is more about preparation than repair." },
-        { "callout": { "title": "Where the work forms in healthcare", "items": [
-          "<strong>Exit preparation.</strong> Equity story, vendor due diligence and readiness reviews for owners planning a sale or listing in the next year or two.",
-          "<strong>Value creation.</strong> Operating-model and growth work at the companies that took the larger rounds, so the exit price reflects it.",
-          "<strong>Buy-side and integration.</strong> Acquirers looking at a deep pool of ready targets, and the integration work after they buy.",
-          "<strong>Selective pressure.</strong> The 434 overdue companies still exist; they are a smaller share, not a small number."
-        ] } },
-        { "p": "For a Partner, the practical step is to know which of the ready companies are showing the next sign of a decision: a new chair or CFO with deal experience, an adviser appointment, a change in the ownership structure, a business being tidied up for sale. Those are the conversations worth having now, before a process is announced." }
+        {
+          "p": "Every sector we track has two populations that matter to an adviser. One is the group of companies that look ready for an exit: mature, well funded, growing, the kind that get sold or listed. The other is the group that is overdue to raise and under pressure. In most sectors the second group is much bigger than the first, and it sets the tone. Healthcare is the exception worth looking at."
+        },
+        {
+          "table": {
+            "head": [
+              "Sector",
+              "Exit-ready",
+              "Overdue to raise",
+              "Share overdue",
+              "Capital-pressure flag"
+            ],
+            "rows": [
+              [
+                "Healthcare",
+                "168",
+                "434",
+                "32%",
+                "No"
+              ],
+              [
+                "TMT",
+                "431",
+                "1,634",
+                "33%",
+                "No"
+              ],
+              [
+                "Financial services",
+                "181",
+                "581",
+                "50%",
+                "Yes"
+              ],
+              [
+                "Energy & utilities",
+                "123",
+                "598",
+                "48%",
+                "Yes"
+              ],
+              [
+                "Business services",
+                "307",
+                "1,346",
+                "39%",
+                "Yes"
+              ],
+              [
+                "Europe",
+                "1,194",
+                "4,598",
+                "40%",
+                "Yes"
+              ]
+            ],
+            "source": "Source: StrategyAI market view. Exit-ready means the top 10% on StrategyAI's exit-readiness score."
+          }
+        },
+        {
+          "h2": "The better balance"
+        },
+        {
+          "p": "Healthcare has 168 exit-ready companies against 434 overdue: roughly one ready company for every 2.6 under pressure. Financial services has 181 against 581 (one for every 3.2), energy and utilities 123 against 598 (one for every 4.9) and business services 307 against 1,346 (one for every 4.4). TMT is the only other large sector without a capital-pressure flag, and its balance is weaker: 431 ready against 1,634 overdue."
+        },
+        {
+          "chart": {
+            "type": "bars",
+            "title": "Exit-ready companies for every 10 overdue",
+            "sub": "BY SECTOR, EUROPE, TODAY",
+            "data": {
+              "rows": [
+                {
+                  "label": "Healthcare",
+                  "value": 3.9,
+                  "hi": true
+                },
+                {
+                  "label": "Financial services",
+                  "value": 3.1
+                },
+                {
+                  "label": "Industrials",
+                  "value": 2.7
+                },
+                {
+                  "label": "TMT",
+                  "value": 2.6
+                },
+                {
+                  "label": "Business services",
+                  "value": 2.3
+                },
+                {
+                  "label": "Energy & utilities",
+                  "value": 2.1
+                }
+              ]
+            },
+            "source": "Source: StrategyAI market view. Exit-ready companies divided by companies overdue to raise, times ten."
+          }
+        },
+        {
+          "p": "The money is moving the same way. Capital into European healthcare over the last two quarters is 22% higher than the two before, but it went into fewer rounds: 178 against 204. Bigger cheques into fewer companies tends to produce scale-up and operating-model work at the winners, and some pressure on the rest."
+        },
+        {
+          "pull": "168 healthcare companies look ready for an exit. Ten exits happened in the last two quarters. That gap is the pipeline."
+        },
+        {
+          "h2": "Readiness that has not yet turned into deals"
+        },
+        {
+          "p": "The most useful number may be the smallest. There were 10 healthcare exits in the last two quarters and 9 in the two before. Against 168 exit-ready companies, that is a backlog, not a market that has already cleared. Across Europe the picture is similar: 1,194 exit-ready companies, and exits down from 320 to 236 over the same comparison."
+        },
+        {
+          "h2": "What it means for advisers"
+        },
+        {
+          "p": "Where pressure sets the agenda, the work is restructuring, cost and refinancing. Where readiness sets it, the work comes earlier and is more about preparation than repair."
+        },
+        {
+          "callout": {
+            "title": "Where the work forms in healthcare",
+            "items": [
+              "<strong>Exit preparation.</strong> Equity story, vendor due diligence and readiness reviews for owners planning a sale or listing in the next year or two.",
+              "<strong>Value creation.</strong> Operating-model and growth work at the companies that took the larger rounds, so the exit price reflects it.",
+              "<strong>Buy-side and integration.</strong> Acquirers looking at a deep pool of ready targets, and the integration work after they buy.",
+              "<strong>Selective pressure.</strong> The 434 overdue companies still exist; they are a smaller share, not a small number."
+            ]
+          }
+        },
+        {
+          "p": "For a Partner, the practical step is to know which of the ready companies are showing the next sign of a decision: a new chair or CFO with deal experience, an adviser appointment, a change in the ownership structure, a business being tidied up for sale. Those are the conversations worth having now, before a process is announced."
+        }
       ],
-      "cta": "See the exit-ready companies in your sectors, ranked."
+      "cta": "See the exit-ready companies in your sectors, ranked.",
+      "photo": {
+        "url": "https://images.unsplash.com/photo-1614935151651-0bea6508db6b",
+        "credit": "Julia Koblitz",
+        "link": "https://unsplash.com/photos/scientist-using-pipette-with-test-tubes-in-lab-RlOAwXt2fEA"
+      }
     },
     {
       "track": "signal",
@@ -112,14 +377,38 @@
       "accent": "four moves in one quarter",
       "dek": "Any one of these events on its own is ordinary. Four of them in a single quarter, in this order, is a pattern, and it usually means the hardest decisions are still to come.",
       "description": "A FTSE 250 technology business restructured, warned on profit, made an acquisition and appointed a new CFO within one quarter. Why the sequence matters more than any single event.",
-      "sectors": ["Technology (TMT)"],
+      "sectors": [
+        "Technology (TMT)"
+      ],
       "region": "UK",
       "cover": {
         "headline": "Four moves. One quarter.",
         "accent": "One quarter.",
         "sub": "A FTSE 250 technology business, in the order it happened.",
         "alt": "Timeline: September restructuring, November profit warning, November acquisition, December new CFO.",
-        "visual": { "type": "timeline", "title": "The sequence", "steps": [ { "when": "September", "what": "Restructuring" }, { "when": "Mid-November", "what": "Profit warning" }, { "when": "Late November", "what": "Bolt-on acquisition" }, { "when": "Early December", "what": "New CFO" } ] }
+        "visual": {
+          "type": "timeline",
+          "title": "The sequence",
+          "steps": [
+            {
+              "when": "September",
+              "what": "Restructuring"
+            },
+            {
+              "when": "Mid-November",
+              "what": "Profit warning"
+            },
+            {
+              "when": "Late November",
+              "what": "Bolt-on acquisition"
+            },
+            {
+              "when": "Early December",
+              "what": "New CFO"
+            }
+          ]
+        },
+        "layout": "panel"
       },
       "tldr": [
         "A <strong>FTSE 250 technology business in the UK</strong> made four significant moves in roughly one quarter.",
@@ -128,28 +417,77 @@
         "That is the window when a business decides what help it needs, usually before anyone outside has asked."
       ],
       "body": [
-        { "p": "StrategyAI judges thousands of company events a week. Most are single, ordinary moves: a hire, a contract, a filing. What we look for is the sequence, because a run of events in a short time tells you far more about what a company is about to decide than any one of them. This week's clearest example is a FTSE 250 technology business in the UK." },
-        { "timeline": { "title": "Four moves in one quarter", "sub": "IN THE ORDER THEY HAPPENED, 2026", "steps": [
-          { "when": "September", "what": "Restructuring", "note": "The business reorganised, the first sign that the plan for the year had changed." },
-          { "when": "Mid-November", "what": "Profit warning", "note": "Guidance was cut and the shares fell sharply." },
-          { "when": "Late November", "what": "Bolt-on acquisition", "note": "Within weeks of the warning, it bought a smaller specialist business." },
-          { "when": "Early December", "what": "New CFO", "note": "An external appointment, arriving straight into the aftermath of the warning and the deal." }
-        ], "source": "Source: StrategyAI judged signal, built from the company's announcements and public filings. The company is not named." } },
-        { "h2": "Why the order matters" },
-        { "p": "Read separately, each event has an innocent explanation. Restructurings happen every year. Profit warnings are common in a slowing market. Bolt-on deals are routine for a business of this size. Finance chiefs move on. Read together and in order, they describe a company whose plan changed in the autumn, whose market noticed in November, and which is now bringing in new leadership in finance to steady it." },
-        { "pull": "A new CFO who arrives after a warning and a deal does not inherit a quiet desk. They inherit a reset, an integration and a cost question, all at once." },
-        { "p": "The appointment is the most telling part. A new finance chief in this position typically starts with a review: of guidance, of the cost base, of the balance sheet and of the deal just done. What comes out of that review, in the first months, is where outside help gets hired." },
-        { "h2": "What it means for advisers" },
-        { "callout": { "title": "Where the work forms after a sequence like this", "items": [
-          "<strong>Finance and performance.</strong> A new CFO's first-100-days review: forecasting, reporting, working capital and the cost base.",
-          "<strong>Integration.</strong> Bringing the acquired business in without distracting a team that has just issued a warning.",
-          "<strong>Investor story.</strong> Rebuilding confidence with shareholders after the warning: the plan, the targets and the evidence for them.",
-          "<strong>Portfolio choices.</strong> If the review goes further, decisions about which parts of the business to grow, fix or sell."
-        ] } },
-        { "p": "The timing matters as much as the content. The best conversations happen in the new CFO's first weeks, while the review is being scoped, not after it has been written. By the time the results are announced, most of the decisions about who helps have been made." },
-        { "p": "This is why StrategyAI reads events as sequences rather than headlines. One profit warning is news. A restructuring, a warning, a deal and a new CFO in one quarter is a company telling you, in public, that it is about to make decisions." }
+        {
+          "p": "StrategyAI judges thousands of company events a week. Most are single, ordinary moves: a hire, a contract, a filing. What we look for is the sequence, because a run of events in a short time tells you far more about what a company is about to decide than any one of them. This week's clearest example is a FTSE 250 technology business in the UK."
+        },
+        {
+          "timeline": {
+            "title": "Four moves in one quarter",
+            "sub": "IN THE ORDER THEY HAPPENED, 2026",
+            "steps": [
+              {
+                "when": "September",
+                "what": "Restructuring",
+                "note": "The business reorganised, the first sign that the plan for the year had changed."
+              },
+              {
+                "when": "Mid-November",
+                "what": "Profit warning",
+                "note": "Guidance was cut and the shares fell sharply."
+              },
+              {
+                "when": "Late November",
+                "what": "Bolt-on acquisition",
+                "note": "Within weeks of the warning, it bought a smaller specialist business."
+              },
+              {
+                "when": "Early December",
+                "what": "New CFO",
+                "note": "An external appointment, arriving straight into the aftermath of the warning and the deal."
+              }
+            ],
+            "source": "Source: StrategyAI judged signal, built from the company's announcements and public filings. The company is not named."
+          }
+        },
+        {
+          "h2": "Why the order matters"
+        },
+        {
+          "p": "Read separately, each event has an innocent explanation. Restructurings happen every year. Profit warnings are common in a slowing market. Bolt-on deals are routine for a business of this size. Finance chiefs move on. Read together and in order, they describe a company whose plan changed in the autumn, whose market noticed in November, and which is now bringing in new leadership in finance to steady it."
+        },
+        {
+          "pull": "A new CFO who arrives after a warning and a deal does not inherit a quiet desk. They inherit a reset, an integration and a cost question, all at once."
+        },
+        {
+          "p": "The appointment is the most telling part. A new finance chief in this position typically starts with a review: of guidance, of the cost base, of the balance sheet and of the deal just done. What comes out of that review, in the first months, is where outside help gets hired."
+        },
+        {
+          "h2": "What it means for advisers"
+        },
+        {
+          "callout": {
+            "title": "Where the work forms after a sequence like this",
+            "items": [
+              "<strong>Finance and performance.</strong> A new CFO's first-100-days review: forecasting, reporting, working capital and the cost base.",
+              "<strong>Integration.</strong> Bringing the acquired business in without distracting a team that has just issued a warning.",
+              "<strong>Investor story.</strong> Rebuilding confidence with shareholders after the warning: the plan, the targets and the evidence for them.",
+              "<strong>Portfolio choices.</strong> If the review goes further, decisions about which parts of the business to grow, fix or sell."
+            ]
+          }
+        },
+        {
+          "p": "The timing matters as much as the content. The best conversations happen in the new CFO's first weeks, while the review is being scoped, not after it has been written. By the time the results are announced, most of the decisions about who helps have been made."
+        },
+        {
+          "p": "This is why StrategyAI reads events as sequences rather than headlines. One profit warning is news. A restructuring, a warning, a deal and a new CFO in one quarter is a company telling you, in public, that it is about to make decisions."
+        }
       ],
-      "cta": "See the sequences forming at companies in your sectors."
+      "cta": "See the sequences forming at companies in your sectors.",
+      "photo": {
+        "url": "https://images.unsplash.com/photo-1594915440248-1e419eba6611",
+        "credit": "Kirill Sh",
+        "link": "https://unsplash.com/photos/fiber-optic-cables-in-network-switch-eVWWr6nmDf8"
+      }
     }
   ]
 }
