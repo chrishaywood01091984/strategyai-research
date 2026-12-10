@@ -1,6 +1,53 @@
 {
- "updated": "2026-12-09T12:32:55.275Z",
+ "updated": "2026-12-10T09:35:18.361Z",
  "articles": [
+  {
+   "slug": "2026-12-10-market-healthcare-overtakes-industrials",
+   "date": "2026-12-10",
+   "track": "market",
+   "trackLabel": "Market",
+   "title": "Healthcare has overtaken Industrials for growth capital in Europe",
+   "dek": "Two quarters ago Industrials drew far more growth capital than Healthcare. Now the order has flipped, and the reasons on each side point to very different advisory work.",
+   "sectors": [
+    "Healthcare",
+    "Industrials"
+   ],
+   "readMin": 4,
+   "url": "https://strategyai.co.uk/research/2026-12-10-market-healthcare-overtakes-industrials",
+   "share": "https://research.strategyai.co.uk/daily/2026-12-10-market-healthcare-overtakes-industrials/",
+   "cover": "https://research.strategyai.co.uk/daily/2026-12-10-market-healthcare-overtakes-industrials/cover.png"
+  },
+  {
+   "slug": "2026-12-10-intel-take-out-tmt",
+   "date": "2026-12-10",
+   "track": "intel",
+   "trackLabel": "Intel",
+   "title": "Take TMT out and European growth capital went backwards",
+   "dek": "European growth funding is up 20% on the two quarters before. All of that rise, and a little more, came from one sector. Outside it, capital fell, rounds fell further and exits dropped sharply.",
+   "sectors": [
+    "TMT",
+    "Europe"
+   ],
+   "readMin": 4,
+   "url": "https://strategyai.co.uk/research/2026-12-10-intel-take-out-tmt",
+   "share": "https://research.strategyai.co.uk/daily/2026-12-10-intel-take-out-tmt/",
+   "cover": "https://research.strategyai.co.uk/daily/2026-12-10-intel-take-out-tmt/cover.png"
+  },
+  {
+   "slug": "2026-12-10-signal-contested-board-loses-chair",
+   "date": "2026-12-10",
+   "track": "signal",
+   "trackLabel": "Signal",
+   "title": "A contested London-listed business has just lost its chair. That is when the board needs outside help.",
+   "dek": "After years of hostile takeover pressure from a listed rival, a small London-listed business has seen its chair step down. What happens in the next few months will decide whether it sets a new course or prepares a defence.",
+   "sectors": [
+    "Business Services"
+   ],
+   "readMin": 4,
+   "url": "https://strategyai.co.uk/research/2026-12-10-signal-contested-board-loses-chair",
+   "share": "https://research.strategyai.co.uk/daily/2026-12-10-signal-contested-board-loses-chair/",
+   "cover": "https://research.strategyai.co.uk/daily/2026-12-10-signal-contested-board-loses-chair/cover.png"
+  },
   {
    "slug": "2026-12-09-market-half-overdue-to-raise",
    "date": "2026-12-09",
