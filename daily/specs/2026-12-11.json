@@ -1,0 +1,535 @@
+{
+  "date": "2026-12-11",
+  "articles": [
+    {
+      "track": "market",
+      "slug": "2026-12-11-market-business-services-exits-rise",
+      "title": "European exits fell by a quarter. In business services they rose by half.",
+      "accent": "rose by half",
+      "dek": "Completed exits across Europe dropped from 320 to 236 over the last two quarters. Two sectors went the other way, and one of them did it while its funding shrank.",
+      "description": "European exits fell 26% in the last two quarters, but business services exits rose 50% and TMT exits 49%. Why exits and funding no longer move together, and what it means for advisers.",
+      "sectors": [
+        "Business Services",
+        "TMT"
+      ],
+      "region": "Europe",
+      "cover": {
+        "headline": "Selling against the tide",
+        "accent": "against the tide",
+        "sub": "Completed exits in the last two quarters, as a share of the two quarters before.",
+        "alt": "Bar chart of exits now as a percentage of the two quarters before: business services 150, TMT 149, energy and utilities 143, industrials 64, financial services 54, with a line marking Europe at 74.",
+        "visual": {
+          "type": "bars",
+          "title": "Exits now, % of before",
+          "unit": "%",
+          "line": {
+            "value": 74,
+            "label": "Europe 74%"
+          },
+          "rows": [
+            {
+              "label": "Business services",
+              "value": 150,
+              "hi": true
+            },
+            {
+              "label": "TMT",
+              "value": 149
+            },
+            {
+              "label": "Energy & utilities",
+              "value": 143
+            },
+            {
+              "label": "Industrials",
+              "value": 64
+            },
+            {
+              "label": "Financial services",
+              "value": 54
+            }
+          ]
+        },
+        "layout": "split"
+      },
+      "tldr": [
+        "Completed exits across Europe <strong>fell 26%, from 320 to 236</strong>, comparing the last two quarters with the two before.",
+        "Business services exits <strong>rose 50%, from 38 to 57</strong>, while capital into the sector <strong>fell 7%</strong> and rounds fell from 496 to 450.",
+        "TMT exits <strong>rose 49%, from 49 to 73</strong>, alongside a 51% rise in capital. Financial services went the opposite way: <strong>capital up 43%, exits down 46%</strong>.",
+        "Funding and exits no longer move together. For advisers, the sell-side pipeline is a separate market from the growth-capital one."
+      ],
+      "body": [
+        {
+          "p": "The European exit market had a poor six months. Over the second and third quarters of 2026, StrategyAI counted 236 completed exits of growth companies, against 320 in the fourth quarter of 2025 and the first quarter of 2026. That is a fall of 26%. Read on its own, it suggests buyers stepped back across the board. They did not. Two of the largest sectors sold more companies than before, and one of them did it while its own funding was shrinking."
+        },
+        {
+          "chart": {
+            "type": "bars",
+            "title": "Completed exits now as a share of the two quarters before",
+            "sub": "100% MEANS THE SAME NUMBER OF EXITS; EUROPE IS AT 74%",
+            "data": {
+              "unit": "%",
+              "rows": [
+                {
+                  "label": "Business services (38 to 57)",
+                  "value": 150,
+                  "hi": true
+                },
+                {
+                  "label": "TMT (49 to 73)",
+                  "value": 149
+                },
+                {
+                  "label": "Energy & utilities (7 to 10)",
+                  "value": 143
+                },
+                {
+                  "label": "Europe (320 to 236)",
+                  "value": 74
+                },
+                {
+                  "label": "Industrials (11 to 7)",
+                  "value": 64
+                },
+                {
+                  "label": "Financial services (26 to 14)",
+                  "value": 54
+                }
+              ]
+            },
+            "source": "Source: StrategyAI market view. Before is the fourth quarter of 2025 and first quarter of 2026; now is the second and third quarters of 2026. A company can sit in more than one sector."
+          }
+        },
+        {
+          "h2": "Business services: fewer raises, more sales"
+        },
+        {
+          "p": "Business services is the clearest case. Exits rose from 38 to 57, up 50%. Over the same period, capital into the sector fell 7%, from 5.69bn euros to 5.30bn, and the number of rounds fell from 496 to 450. The average round barely moved, at a little under 12m euros. Investors were not piling in, yet buyers were completing more deals than before."
+        },
+        {
+          "p": "That combination usually means owners are choosing a sale over another round. Business services companies tend to be cash-generative, asset-light and easy for a trade buyer or a sponsor to bolt on to an existing platform. When fresh equity is harder to find, the sale route looks better by comparison. It also fits the pressure figures: 39% of the sector's 3,485 active companies are overdue to raise, meaning it has been longer since their last round than the usual gap for companies at the same stage."
+        },
+        {
+          "p": "What the rise does not reflect is an unusually saleable pool. StrategyAI scores every tracked company for exit readiness, and 308 business services companies sit in the top 10% across Europe. That is 9% of the sector, just below the European figure of 10%. The exits are being driven by buyers and by owners' choices, not by a glut of ready assets."
+        },
+        {
+          "pull": "Business services sold half as many companies again while its funding fell. Owners are choosing the sale over the next round."
+        },
+        {
+          "h2": "TMT: a buoyant market on both sides"
+        },
+        {
+          "p": "TMT tells a simpler story. Exits rose from 49 to 73 while capital rose 51%, from 14.10bn euros to 21.22bn. Money is going in and companies are being sold, which is what a confident sector looks like. Energy and utilities also sold more, from 7 to 10, though from a base small enough that a few deals make the difference."
+        },
+        {
+          "table": {
+            "head": [
+              "Sector",
+              "Exits before",
+              "Exits now",
+              "Change in exits",
+              "Change in capital"
+            ],
+            "rows": [
+              [
+                "Business services",
+                "38",
+                "57",
+                "+50%",
+                "-7%"
+              ],
+              [
+                "TMT",
+                "49",
+                "73",
+                "+49%",
+                "+51%"
+              ],
+              [
+                "Energy & utilities",
+                "7",
+                "10",
+                "+43%",
+                "+34%"
+              ],
+              [
+                "Healthcare",
+                "9",
+                "10",
+                "+11%",
+                "+22%"
+              ],
+              [
+                "Consumer & retail",
+                "13",
+                "12",
+                "-8%",
+                "-37%"
+              ],
+              [
+                "Industrials",
+                "11",
+                "7",
+                "-36%",
+                "-32%"
+              ],
+              [
+                "Financial services",
+                "26",
+                "14",
+                "-46%",
+                "+43%"
+              ],
+              [
+                "Europe",
+                "320",
+                "236",
+                "-26%",
+                "+20%"
+              ]
+            ],
+            "source": "Source: StrategyAI market view. Capital is growth capital raised over the same two-quarter periods."
+          }
+        },
+        {
+          "p": "The last column is the surprise. Capital and exits moved in the same direction in TMT, energy and industrials, but in opposite directions in business services and financial services. Financial services raised 43% more capital and completed 46% fewer exits, the mirror image of business services. Today's intel piece looks at why."
+        },
+        {
+          "h2": "What a Partner should take from it"
+        },
+        {
+          "p": "The practical point is that the sell-side pipeline and the growth-capital pipeline are now separate markets. A Partner who reads weak funding in business services as a quiet year for transactions would be wrong: that is the sector where more owners are selling. A Partner who reads strong funding in financial services as a sign that exits will follow would also be wrong, at least on the last six months."
+        },
+        {
+          "p": "In business services, the work sits with owners of companies that are overdue to raise and could be sold instead, and with the buyers consolidating them. In TMT, it sits on both sides of a market that is raising and selling at once."
+        },
+        {
+          "callout": {
+            "title": "Where the work forms",
+            "items": [
+              "<strong>Business services: sale readiness.</strong> Vendor due diligence, equity story and carve-out preparation for owners choosing a sale over another round.",
+              "<strong>Business services: buy-and-build.</strong> Target screening, integration planning and synergy work for trade buyers and sponsors consolidating the sector.",
+              "<strong>TMT: both sides.</strong> Buy-side diligence and post-deal integration, alongside scale-up work at the companies taking larger rounds.",
+              "<strong>Everywhere: options for the overdue.</strong> A sale, a merger or a refinancing for companies past their raise window."
+            ]
+          }
+        },
+        {
+          "p": "One quarter can reverse a small sector's numbers, and these are completed exits, not announced ones. But the direction in business services is clear, and it runs against the funding figures. That is exactly where an adviser who only watches capital will miss the work."
+        }
+      ],
+      "cta": "See the business services companies in your patch that are overdue to raise.",
+      "photo": {
+        "url": "https://images.unsplash.com/photo-1725868214949-bb85733e0a17",
+        "credit": "Declan Sun",
+        "link": "https://unsplash.com/photos/a-view-of-a-very-tall-building-through-a-window-x1pZ2F1h8r4"
+      }
+    },
+    {
+      "track": "intel",
+      "slug": "2026-12-11-intel-financial-services-exit-logjam",
+      "title": "Financial services has Europe's most saleable companies, and almost halved its exits",
+      "accent": "almost halved its exits",
+      "dek": "No sector has a larger share of exit-ready companies than financial services. Over the last six months it completed 46% fewer exits, while half its companies went past their raise window.",
+      "description": "15% of European financial services companies are exit-ready, the highest share of any sector, yet exits fell from 26 to 14. Across Europe, the sectors with the most saleable companies sold fewer of them.",
+      "sectors": [
+        "Financial Services"
+      ],
+      "region": "Europe",
+      "cover": {
+        "headline": "Ready, but not sold",
+        "accent": "not sold",
+        "sub": "European financial services: exit readiness against completed exits.",
+        "alt": "Two panels: 15% of financial services companies are exit-ready, the highest share of any sector; exits fell 46% over the last two quarters.",
+        "visual": {
+          "type": "split",
+          "cells": [
+            {
+              "value": "15%",
+              "label": "of companies exit-ready, the highest share of any sector"
+            },
+            {
+              "value": "-46%",
+              "label": "completed exits, last two quarters against the two before"
+            }
+          ]
+        },
+        "layout": "photo"
+      },
+      "tldr": [
+        "<strong>180 of 1,171</strong> active financial services companies (15%) are exit-ready, <strong>the highest share of any sector</strong>. Across Europe it is 10%.",
+        "Completed exits in the sector <strong>fell from 26 to 14 (down 46%)</strong>, comparing the last two quarters with the two before.",
+        "Capital rose 43% on fewer rounds, and <strong>50% of companies are overdue to raise</strong>: money is concentrating while the rest wait.",
+        "Across Europe, <strong>the sectors with the highest exit-ready shares sold fewer companies</strong>, and the two with the lowest sold more."
+      ],
+      "body": [
+        {
+          "p": "StrategyAI scores every growth company it tracks for exit readiness. Exit-ready means a company sits in the top 10% on that score across Europe: mature enough, funded enough and far enough through its ownership cycle to be a credible sale. Across all sectors, 1,192 of 11,395 active companies qualify, about 10%. In financial services the figure is 180 of 1,171, or 15%. No other sector comes close to that share."
+        },
+        {
+          "p": "If readiness turned into deals, financial services would be leading the exit market. It is doing the opposite. Completed exits in the sector fell from 26 in the fourth quarter of 2025 and first quarter of 2026 to 14 in the second and third quarters of 2026, a drop of 46%. That is the steepest fall of any large sector, and almost twice the European fall of 26%."
+        },
+        {
+          "h2": "The pattern is wider than one sector"
+        },
+        {
+          "p": "Put every sector's exit-ready share next to its change in exits and a pattern appears. The sectors with the largest share of saleable companies sold fewer of them. The two with the smallest shares, TMT and business services, are where exits rose."
+        },
+        {
+          "table": {
+            "head": [
+              "Sector",
+              "Exit-ready share",
+              "Exits before",
+              "Exits now",
+              "Change"
+            ],
+            "rows": [
+              [
+                "Financial services",
+                "15%",
+                "26",
+                "14",
+                "-46%"
+              ],
+              [
+                "Industrials",
+                "13%",
+                "11",
+                "7",
+                "-36%"
+              ],
+              [
+                "Healthcare",
+                "12%",
+                "9",
+                "10",
+                "+11%"
+              ],
+              [
+                "Consumer & retail",
+                "12%",
+                "13",
+                "12",
+                "-8%"
+              ],
+              [
+                "Europe",
+                "10%",
+                "320",
+                "236",
+                "-26%"
+              ],
+              [
+                "TMT",
+                "9%",
+                "49",
+                "73",
+                "+49%"
+              ],
+              [
+                "Business services",
+                "9%",
+                "38",
+                "57",
+                "+50%"
+              ]
+            ],
+            "source": "Source: StrategyAI market view. Exit-ready means the top 10% on StrategyAI's exit-readiness score across Europe. Exits are completed exits over two-quarter periods."
+          }
+        },
+        {
+          "p": "The likely reading is that a high exit-ready share is partly a measure of a backlog. Companies that are ready but unsold stay in the pool, so a sector where buyers have stepped back accumulates ready companies. Where buyers are active, as in TMT and business services, ready companies leave the pool by being sold. On that reading, financial services' 15% is less a sign of strength than of a queue."
+        },
+        {
+          "pull": "In financial services, a high exit-ready share is less a sign of strength than of a queue."
+        },
+        {
+          "h2": "Money in, no way out"
+        },
+        {
+          "p": "The funding side makes the queue more pressing. Capital into financial services rose 43%, from 2.49bn euros to 3.57bn, while the number of rounds fell from 157 to 140. The average round grew from about 16m euros to about 26m. That is concentration: more money into fewer companies."
+        },
+        {
+          "chart": {
+            "type": "bars",
+            "title": "European financial services today",
+            "sub": "SHARE OF 1,171 ACTIVE COMPANIES",
+            "data": {
+              "unit": "%",
+              "rows": [
+                {
+                  "label": "Overdue to raise (580)",
+                  "value": 50,
+                  "hi": true
+                },
+                {
+                  "label": "Exit-ready (180)",
+                  "value": 15
+                }
+              ]
+            },
+            "source": "Source: StrategyAI market view. Overdue to raise means longer since the last round than the usual gap for companies at the same stage."
+          }
+        },
+        {
+          "p": "For everyone else, the position is tighter. Half of active financial services companies, 580 of 1,171, are overdue to raise: it has been longer since their last round than the usual gap for companies at the same stage. So the sector has a large group of companies that cannot easily raise, a group that is ready to sell but is not selling, and a small group of winners taking larger cheques."
+        },
+        {
+          "h2": "What a Partner should do with it"
+        },
+        {
+          "p": "A queue of sellers is not a dead market. It is a market waiting for a reason to clear, whether that is a better valuation climate, a consolidating buyer, or an owner whose fund life forces the issue. The advisers who win that work are the ones already preparing the companies in the queue, so they are first to market when buyers return."
+        },
+        {
+          "callout": {
+            "title": "Where the work forms",
+            "items": [
+              "<strong>Sale preparation.</strong> Vendor due diligence, equity story and dual-track readiness for exit-ready companies waiting for a window.",
+              "<strong>Consolidation.</strong> Mergers between overdue companies, and buy-side work for the well-funded winners looking for scale.",
+              "<strong>Funding alternatives.</strong> Debt, structured equity and partial sales for companies past their raise window.",
+              "<strong>Value creation.</strong> Cost and operating-model work that improves the price when the queue starts to move."
+            ]
+          }
+        },
+        {
+          "p": "The question for any financial services client is which group it sits in. A winner needs scale-up help. A company in the queue needs to be ready before the window opens. A company that is overdue and not ready needs options now."
+        }
+      ],
+      "cta": "See the exit-ready and overdue financial services companies in your sectors.",
+      "photo": {
+        "url": "https://images.unsplash.com/photo-1604352704611-cce8fe2a4e0d",
+        "credit": "Andres Garcia",
+        "link": "https://unsplash.com/photos/aerial-view-of-city-buildings-during-daytime-y_m-ivYJd94"
+      }
+    },
+    {
+      "track": "signal",
+      "slug": "2026-12-11-signal-supplier-carve-out-after-lenders",
+      "title": "A German automotive supplier settled with its banks. Now it is preparing to sell a division.",
+      "accent": "preparing to sell a division",
+      "dek": "A restructuring deal with lenders in September, a reported plan to sell its battery business in late October, and a listing of another unit planned by 2027. This is what a supplier under pressure looks like when it starts to reshape its portfolio.",
+      "description": "A German automotive supplier reached a restructuring deal with its banks in September and is reported to be preparing a sale of its battery division. Why the months after a lender deal are the carve-out window.",
+      "sectors": [
+        "Industrials"
+      ],
+      "region": "Europe",
+      "cover": {
+        "headline": "From lenders to carve-out",
+        "accent": "carve-out",
+        "sub": "A German automotive supplier, and the sequence that follows a restructuring deal.",
+        "alt": "Timeline: a restructuring deal with banks in September, a reported plan to sell the battery division in late October, a separate listing planned by 2027, and the typical next step of a carve-out process.",
+        "visual": {
+          "type": "timeline",
+          "title": "The sequence",
+          "steps": [
+            {
+              "when": "September",
+              "what": "Restructuring deal with banks"
+            },
+            {
+              "when": "Late October",
+              "what": "Battery division sale reported"
+            },
+            {
+              "when": "By 2027",
+              "what": "Listing of another unit planned"
+            },
+            {
+              "when": "Typically next",
+              "what": "Carve-out and sale process"
+            }
+          ]
+        },
+        "layout": "panel"
+      },
+      "tldr": [
+        "A <strong>German automotive supplier</strong> reached a <strong>restructuring deal with its banks in September</strong>.",
+        "In <strong>late October</strong>, a German business newspaper reported that it is <strong>preparing to sell its battery division</strong>, with a possible partial listing as an alternative route.",
+        "The battery business is <strong>under a tenth of group revenue</strong>, and a <strong>listing of another unit is planned by 2027</strong>.",
+        "A sale after a lender deal is rarely a one-off. It usually opens a <strong>carve-out, separation and portfolio review</strong> that needs outside help."
+      ],
+      "body": [
+        {
+          "p": "Automotive suppliers across Germany have spent the last two years caught between falling volumes, a slower than planned shift to electric vehicles and the cost of investing for it anyway. For one of them, the pressure has now produced a clear sequence. In September it reached a restructuring deal with its banks. In late October, a German business newspaper reported that it is preparing to sell its battery division, with a possible partial listing of the business as another route. A listing of a separate unit is already planned by 2027."
+        },
+        {
+          "timeline": {
+            "title": "The sequence so far, and what usually follows",
+            "sub": "THE FIRST THREE STEPS ARE REPORTED OR ANNOUNCED; THE LAST IS THE TYPICAL PATTERN",
+            "steps": [
+              {
+                "when": "September",
+                "what": "Restructuring deal with banks",
+                "note": "The company agrees new terms with its lenders."
+              },
+              {
+                "when": "Late October",
+                "what": "Battery division sale reported",
+                "note": "A German business newspaper reports preparations to sell the division, with a partial listing as an alternative."
+              },
+              {
+                "when": "By 2027",
+                "what": "Listing of another unit planned",
+                "note": "A separate business is already lined up for a listing."
+              },
+              {
+                "when": "Typically next",
+                "what": "Carve-out and sale process",
+                "note": "Separation planning, vendor due diligence and a buyer process for the division."
+              }
+            ],
+            "source": "Source: StrategyAI judged signal, built from public reports. The company is not named. The last step describes the typical pattern, not an announced event."
+          }
+        },
+        {
+          "h2": "Why the order matters"
+        },
+        {
+          "p": "Each of these events is common on its own. Suppliers renegotiate with lenders, sell non-core units and list subsidiaries all the time. What makes this a signal is the order. A restructuring deal with banks typically comes with conditions: lower leverage, a credible plan, and often a commitment to raise cash from disposals. A division coming up for sale a few weeks later is what that plan looks like when it is put into action."
+        },
+        {
+          "p": "That changes how the sale should be read. A disposal chosen freely can wait for the right price. A disposal that forms part of a lender plan has a timetable, and the timetable is set by the balance sheet rather than by the market. The business being sold is small, under a tenth of group revenue, which makes it a manageable first step. But the logic that put it up for sale can apply to other parts of the group too."
+        },
+        {
+          "pull": "A disposal chosen freely can wait for the right price. A disposal that forms part of a lender plan has a timetable."
+        },
+        {
+          "h2": "Why a battery business is harder to separate than it looks"
+        },
+        {
+          "p": "Battery divisions inside automotive suppliers are rarely self-contained. They share plants, engineering teams, purchasing contracts and customer relationships with the rest of the group. Before a buyer can value the business, someone has to draw the line around it: which people, which sites, which contracts, and what the parent will keep supplying after the sale. That work takes months, and it needs to start before a buyer process, not after."
+        },
+        {
+          "p": "The reported alternative, a partial listing, raises the bar further. A listed business needs its own reporting, governance and equity story. Running a sale and a listing in parallel is a common way to protect value, but it doubles the preparation."
+        },
+        {
+          "h2": "What it means for advisers"
+        },
+        {
+          "p": "The window is the next few months. A seller under a lender plan will want to move quickly, and the advisers who shape the separation are usually chosen before the buyer process begins. The wider question, for the board and the banks, is what else the group needs to do to meet its plan."
+        },
+        {
+          "callout": {
+            "title": "Where the work forms after a lender deal",
+            "items": [
+              "<strong>Carve-out and separation.</strong> Defining the perimeter, standalone costs and transitional services for the battery division.",
+              "<strong>Sale and listing readiness.</strong> Vendor due diligence, equity story and dual-track preparation.",
+              "<strong>Portfolio review.</strong> A wider look at which other units the group should keep, fix or sell to meet its plan.",
+              "<strong>Buy-side.</strong> Diligence and integration for strategic buyers and sponsors interested in battery capability."
+            ]
+          }
+        },
+        {
+          "p": "This is why StrategyAI reads events in sequence. A sale report on its own is a rumour. A sale report that follows a deal with the banks is a company working through a plan, and the next steps in that plan are where the advisory work sits."
+        }
+      ],
+      "cta": "See the suppliers in your sectors that have just settled with their lenders.",
+      "photo": {
+        "url": "https://images.unsplash.com/photo-1742899273038-67ff67477663",
+        "credit": "Vanya Smythe",
+        "link": "https://unsplash.com/photos/rows-of-batteries-with-red-and-blue-terminals-CH7kRmyBQ4I"
+      }
+    }
+  ]
+}
