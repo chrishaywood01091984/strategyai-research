@@ -1,6 +1,132 @@
 {
- "updated": "2026-12-11T10:32:10.906Z",
+ "updated": "2026-12-16T00:38:24.040Z",
  "articles": [
+  {
+   "slug": "2026-12-15-market-nordic-buyers-outpace-sellers",
+   "date": "2026-12-15",
+   "track": "market",
+   "trackLabel": "Market",
+   "title": "Sweden has Europe's most saleable growth companies, and its buyers are busier than its sellers",
+   "dek": "15% of Swedish growth companies are exit-ready, the highest share of any large market, and fewer are under pressure to raise. Yet Swedish buyers made 24 acquisitions while only 14 Swedish companies were sold.",
+   "sectors": [
+    "Private Equity"
+   ],
+   "region": "Europe",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1775503297743-79cbf6aca396?w=1400&q=80&auto=format&fit=crop",
+    "credit": "Mai Sakura",
+    "link": "https://unsplash.com/photos/colorful-buildings-line-a-waterfront-with-a-boat-ovCfRHRg2IQ"
+   },
+   "readMin": 4,
+   "url": "https://strategyai.co.uk/research/2026-12-15-market-nordic-buyers-outpace-sellers",
+   "share": "https://research.strategyai.co.uk/daily/2026-12-15-market-nordic-buyers-outpace-sellers/",
+   "cover": "https://research.strategyai.co.uk/daily/2026-12-15-market-nordic-buyers-outpace-sellers/cover.png"
+  },
+  {
+   "slug": "2026-12-15-intel-germany-sells-more-than-uk",
+   "date": "2026-12-15",
+   "track": "intel",
+   "trackLabel": "Intel",
+   "title": "Germany sold more growth companies than the UK, on under two-fifths of the capital",
+   "dek": "UK growth companies raised 2.6 times as much as German ones over the last year. Yet Germany completed 81 exits to the UK's 73, and more than half went to buyers from outside the country.",
+   "sectors": [
+    "Private Equity"
+   ],
+   "region": "Europe",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1673896493356-6684ede37a7d?w=1400&q=80&auto=format&fit=crop",
+    "credit": "Foto K.",
+    "link": "https://unsplash.com/photos/a-harbor-filled-with-lots-of-large-cranes-YTh-Yu_BEXw"
+   },
+   "readMin": 3,
+   "url": "https://strategyai.co.uk/research/2026-12-15-intel-germany-sells-more-than-uk",
+   "share": "https://research.strategyai.co.uk/daily/2026-12-15-intel-germany-sells-more-than-uk/",
+   "cover": "https://research.strategyai.co.uk/daily/2026-12-15-intel-germany-sells-more-than-uk/cover.png"
+  },
+  {
+   "slug": "2026-12-15-signal-supplier-insolvency-investor-hunt",
+   "date": "2026-12-15",
+   "track": "signal",
+   "trackLabel": "Signal",
+   "title": "A Bavarian car-parts supplier filed for insolvency. Within a week it was looking for investors worldwide.",
+   "dek": "An insolvency application in early December, followed days later by a worldwide search for investors. This is what a distressed sale looks like in its first weeks, and why the advisers who matter are chosen early.",
+   "sectors": [
+    "Industrials"
+   ],
+   "region": "Europe",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1532186773960-85649e5cb70b?w=1400&q=80&auto=format&fit=crop",
+    "credit": "Louis Reed",
+    "link": "https://unsplash.com/photos/robotic-arm-on-circuit-board-wSTCaQpiLtc"
+   },
+   "readMin": 3,
+   "url": "https://strategyai.co.uk/research/2026-12-15-signal-supplier-insolvency-investor-hunt",
+   "share": "https://research.strategyai.co.uk/daily/2026-12-15-signal-supplier-insolvency-investor-hunt/",
+   "cover": "https://research.strategyai.co.uk/daily/2026-12-15-signal-supplier-insolvency-investor-hunt/cover.png"
+  },
+  {
+   "slug": "2026-12-14-market-uk-outraises-germany-france",
+   "date": "2026-12-14",
+   "track": "market",
+   "trackLabel": "Market",
+   "title": "The UK raised more growth capital than Germany and France put together",
+   "dek": "Over the last twelve months, UK growth companies took 37% of the capital raised across Europe from a quarter of the rounds. The gap is not more deals. It is bigger cheques.",
+   "sectors": [
+    "Private Equity"
+   ],
+   "region": "Europe",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1712873068978-eb0cb20d1b62?w=1400&q=80&auto=format&fit=crop",
+    "credit": "Riccardo Ginevri",
+    "link": "https://unsplash.com/photos/the-city-of-london-is-lit-up-at-night--kwyjfudUbI"
+   },
+   "readMin": 4,
+   "url": "https://strategyai.co.uk/research/2026-12-14-market-uk-outraises-germany-france",
+   "share": "https://research.strategyai.co.uk/daily/2026-12-14-market-uk-outraises-germany-france/",
+   "cover": "https://research.strategyai.co.uk/daily/2026-12-14-market-uk-outraises-germany-france/cover.png"
+  },
+  {
+   "slug": "2026-12-14-intel-where-emea-deals-are",
+   "date": "2026-12-14",
+   "track": "intel",
+   "trackLabel": "Intel",
+   "title": "Turkey saw more deals than the Netherlands. Most coverage plans have not caught up.",
+   "dek": "StrategyAI tracked 1,179 EMEA deals over six months. The UK and Germany lead, as expected. What comes next is less expected: Spain and Italy ahead of France, Turkey ahead of the Netherlands, and one deal in ten in the Middle East or Africa.",
+   "sectors": [
+    "Private Equity"
+   ],
+   "region": "Europe",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1589561454226-796a8aa89b05?w=1400&q=80&auto=format&fit=crop",
+    "credit": "Engin Yapici",
+    "link": "https://unsplash.com/photos/ferry-crossing-bosphorus-in-istanbul-WA1u0scVLZU"
+   },
+   "readMin": 3,
+   "url": "https://strategyai.co.uk/research/2026-12-14-intel-where-emea-deals-are",
+   "share": "https://research.strategyai.co.uk/daily/2026-12-14-intel-where-emea-deals-are/",
+   "cover": "https://research.strategyai.co.uk/daily/2026-12-14-intel-where-emea-deals-are/cover.png"
+  },
+  {
+   "slug": "2026-12-14-signal-energy-group-portfolio-reset",
+   "date": "2026-12-14",
+   "track": "signal",
+   "trackLabel": "Signal",
+   "title": "Three moves in four weeks: a FTSE 100 energy group is reshaping itself",
+   "dek": "A stake sale under review in mid-November, finance operations outsourced in late November, and a mature UK offshore business sold in mid-December. One disposal is a deal. Three moves in a month is a programme.",
+   "sectors": [
+    "Energy & Infrastructure"
+   ],
+   "region": "UK",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1749073668528-38ab64575f5d?w=1400&q=80&auto=format&fit=crop",
+    "credit": "J.f Manzanero",
+    "link": "https://unsplash.com/photos/an-oil-rig-being-serviced-by-a-supply-ship-3J2FB7BItdA"
+   },
+   "readMin": 4,
+   "url": "https://strategyai.co.uk/research/2026-12-14-signal-energy-group-portfolio-reset",
+   "share": "https://research.strategyai.co.uk/daily/2026-12-14-signal-energy-group-portfolio-reset/",
+   "cover": "https://research.strategyai.co.uk/daily/2026-12-14-signal-energy-group-portfolio-reset/cover.png"
+  },
   {
    "slug": "2026-12-11-market-business-services-exits-rise",
    "date": "2026-12-11",
