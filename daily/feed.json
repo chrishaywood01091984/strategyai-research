@@ -1,6 +1,70 @@
 {
- "updated": "2026-12-16T01:01:20.130Z",
+ "updated": "2026-12-16T09:35:28.446Z",
  "articles": [
+  {
+   "slug": "2026-12-16-market-energy-capital-concentrates",
+   "date": "2026-12-16",
+   "track": "market",
+   "trackLabel": "Market",
+   "title": "Energy growth capital rose by a third on a third fewer rounds",
+   "dek": "European energy and utilities companies raised 34% more over the last two quarters than the two before, across 31% fewer rounds. The average cheque nearly doubled. Nearly half the sector is now overdue to raise.",
+   "sectors": [
+    "Energy & Infrastructure"
+   ],
+   "region": "Europe",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1466611653911-95081537e5b7?w=1400&q=80&auto=format&fit=crop",
+    "credit": "Karsten Würth",
+    "link": "https://unsplash.com/photos/windmill-on-grass-field-during-golden-hour-0w-uTa0Xz7w"
+   },
+   "readMin": 4,
+   "url": "https://strategyai.co.uk/research/2026-12-16-market-energy-capital-concentrates",
+   "share": "https://research.strategyai.co.uk/daily/2026-12-16-market-energy-capital-concentrates/",
+   "cover": "https://research.strategyai.co.uk/daily/2026-12-16-market-energy-capital-concentrates/cover.png"
+  },
+  {
+   "slug": "2026-12-16-intel-poland-big-cheques-thin-base",
+   "date": "2026-12-16",
+   "track": "intel",
+   "trackLabel": "Intel",
+   "title": "Poland raised 3.09bn euros in just 36 rounds, and 57% of its growth companies are overdue",
+   "dek": "Polish growth companies raised more than Belgium, Turkey or Italy over the last year, at an average of 86m euros a round. Yet 99 of its 174 active companies are overdue to raise, the highest share of any sizeable European market.",
+   "sectors": [
+    "Private Equity"
+   ],
+   "region": "Europe",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1709015171508-d8863894cb26?w=1400&q=80&auto=format&fit=crop",
+    "credit": "Jakub Żerdzicki",
+    "link": "https://unsplash.com/photos/a-city-with-tall-buildings-and-a-crane-in-the-foreground-ckmnkSZTFVo"
+   },
+   "readMin": 4,
+   "url": "https://strategyai.co.uk/research/2026-12-16-intel-poland-big-cheques-thin-base",
+   "share": "https://research.strategyai.co.uk/daily/2026-12-16-intel-poland-big-cheques-thin-base/",
+   "cover": "https://research.strategyai.co.uk/daily/2026-12-16-intel-poland-big-cheques-thin-base/cover.png"
+  },
+  {
+   "slug": "2026-12-16-signal-logistics-hub-secured-to-year-end",
+   "date": "2026-12-16",
+   "track": "signal",
+   "trackLabel": "Signal",
+   "title": "A German retail logistics hub enters self-administration, its operations secured only to year-end",
+   "dek": "When a retailer fails, the logistics operator that serves it often follows. This one has. Its operations are funded to the end of December, and its anchor customer has just signalled a far smaller store estate.",
+   "sectors": [
+    "Industrials",
+    "Consumer & Retail"
+   ],
+   "region": "Europe",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1627309366653-2dedc084cdf1?w=1400&q=80&auto=format&fit=crop",
+    "credit": "Jacques Dillies",
+    "link": "https://unsplash.com/photos/warehouse-shelving-with-cardboard-boxes-jcav1COVvOc"
+   },
+   "readMin": 4,
+   "url": "https://strategyai.co.uk/research/2026-12-16-signal-logistics-hub-secured-to-year-end",
+   "share": "https://research.strategyai.co.uk/daily/2026-12-16-signal-logistics-hub-secured-to-year-end/",
+   "cover": "https://research.strategyai.co.uk/daily/2026-12-16-signal-logistics-hub-secured-to-year-end/cover.png"
+  },
   {
    "slug": "2026-12-15-market-nordic-buyers-outpace-sellers",
    "date": "2026-12-15",
