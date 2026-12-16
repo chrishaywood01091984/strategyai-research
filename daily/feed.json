@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T00:38:24.040Z",
+ "updated": "2026-12-16T01:01:20.130Z",
  "articles": [
   {
    "slug": "2026-12-15-market-nordic-buyers-outpace-sellers",
@@ -322,5 +322,126 @@
    "cover": "https://research.strategyai.co.uk/daily/2026-12-09-signal-four-moves-one-quarter/cover.png"
   }
  ],
- "monthly": []
+ "monthly": [
+  {
+   "slug": "monthly-2026-11",
+   "month": "2026-11",
+   "kind": "monthly",
+   "label": "November 2026",
+   "title": "November 2026: the biggest month of the year, in the fewest hands",
+   "dek": "10.46bn euros raised, more than two and a half times November 2025, with 83% of it in fourteen mega rounds. The UK took most of it, and healthtech led sectors by a wide margin.",
+   "url": "https://strategyai.co.uk/research/monthly-2026-11",
+   "share": "https://research.strategyai.co.uk/daily/monthly-2026-11/",
+   "cover": "https://research.strategyai.co.uk/daily/monthly-2026-11/cover.png",
+   "pdf": "https://research.strategyai.co.uk/daily/monthly-2026-11/report.pdf"
+  },
+  {
+   "slug": "monthly-2026-10",
+   "month": "2026-10",
+   "kind": "monthly",
+   "label": "October 2026",
+   "title": "October 2026: the first month this year with less capital than a year before",
+   "dek": "Capital fell 23% on October 2025 as the number of mega rounds dropped to eight. With fewer large cheques, the market looked more like its everyday self: busy at the small end, thin at the top.",
+   "url": "https://strategyai.co.uk/research/monthly-2026-10",
+   "share": "https://research.strategyai.co.uk/daily/monthly-2026-10/",
+   "cover": "https://research.strategyai.co.uk/daily/monthly-2026-10/cover.png",
+   "pdf": "https://research.strategyai.co.uk/daily/monthly-2026-10/report.pdf"
+  },
+  {
+   "slug": "quarterly-2026-q3",
+   "month": "2026-09",
+   "kind": "quarterly",
+   "label": "Q3 2026",
+   "title": "Q3 2026: Germany edged the UK, and AI took a third of the money",
+   "dek": "Capital rose 26% on a year before while rounds fell 21%. German companies raised the most of any country, AI took a third of all growth capital, and exits turned sharply domestic.",
+   "url": "https://strategyai.co.uk/research/quarterly-2026-q3",
+   "share": "https://research.strategyai.co.uk/daily/quarterly-2026-q3/",
+   "cover": "https://research.strategyai.co.uk/daily/quarterly-2026-q3/cover.png",
+   "pdf": "https://research.strategyai.co.uk/daily/quarterly-2026-q3/report.pdf"
+  },
+  {
+   "slug": "monthly-2026-09",
+   "month": "2026-09",
+   "kind": "monthly",
+   "label": "September 2026",
+   "title": "September 2026: France led Europe's growth capital, on the back of AI",
+   "dek": "The busiest month of the year to that point, with 9.05bn euros raised. French companies raised more than any other country, and AI took 42% of all the money.",
+   "url": "https://strategyai.co.uk/research/monthly-2026-09",
+   "share": "https://research.strategyai.co.uk/daily/monthly-2026-09/",
+   "cover": "https://research.strategyai.co.uk/daily/monthly-2026-09/cover.png",
+   "pdf": "https://research.strategyai.co.uk/daily/monthly-2026-09/report.pdf"
+  },
+  {
+   "slug": "monthly-2026-08",
+   "month": "2026-08",
+   "kind": "monthly",
+   "label": "August 2026",
+   "title": "August 2026: a quiet month that still beat last August on capital",
+   "dek": "The summer lull cut rounds to 157, but capital was 35% above August 2025. Nine mega rounds in a quiet month show how far the market had shifted towards large cheques.",
+   "url": "https://strategyai.co.uk/research/monthly-2026-08",
+   "share": "https://research.strategyai.co.uk/daily/monthly-2026-08/",
+   "cover": "https://research.strategyai.co.uk/daily/monthly-2026-08/cover.png",
+   "pdf": "https://research.strategyai.co.uk/daily/monthly-2026-08/report.pdf"
+  },
+  {
+   "slug": "monthly-2026-07",
+   "month": "2026-07",
+   "kind": "monthly",
+   "label": "July 2026",
+   "title": "July 2026: a quarter fewer rounds, and exits turned domestic",
+   "dek": "Rounds fell 26% on a year before, the steepest drop of the period, while capital still rose a quarter. Exits fell by more than 40%, and for the first time most buyers were local.",
+   "url": "https://strategyai.co.uk/research/monthly-2026-07",
+   "share": "https://research.strategyai.co.uk/daily/monthly-2026-07/",
+   "cover": "https://research.strategyai.co.uk/daily/monthly-2026-07/cover.png",
+   "pdf": "https://research.strategyai.co.uk/daily/monthly-2026-07/report.pdf"
+  },
+  {
+   "slug": "quarterly-2026-q2",
+   "month": "2026-06",
+   "kind": "quarterly",
+   "label": "Q2 2026",
+   "title": "Q2 2026: two-thirds more capital, a tenth fewer rounds",
+   "dek": "Europe's growth companies raised 20.09bn euros in equity in the second quarter, 68% more than a year before, from 11% fewer rounds. Exits fell by a third, and two in three went to foreign buyers.",
+   "url": "https://strategyai.co.uk/research/quarterly-2026-q2",
+   "share": "https://research.strategyai.co.uk/daily/quarterly-2026-q2/",
+   "cover": "https://research.strategyai.co.uk/daily/quarterly-2026-q2/cover.png",
+   "pdf": "https://research.strategyai.co.uk/daily/quarterly-2026-q2/report.pdf"
+  },
+  {
+   "slug": "monthly-2026-06",
+   "month": "2026-06",
+   "kind": "monthly",
+   "label": "June 2026",
+   "title": "June 2026: Germany out-raised the UK, and hard tech led the way",
+   "dek": "Capital was two-thirds higher than a year before. For the first time in the period, German companies raised more than UK ones, with robotics, space and defence among the leading sectors.",
+   "url": "https://strategyai.co.uk/research/monthly-2026-06",
+   "share": "https://research.strategyai.co.uk/daily/monthly-2026-06/",
+   "cover": "https://research.strategyai.co.uk/daily/monthly-2026-06/cover.png",
+   "pdf": "https://research.strategyai.co.uk/daily/monthly-2026-06/report.pdf"
+  },
+  {
+   "slug": "monthly-2026-05",
+   "month": "2026-05",
+   "kind": "monthly",
+   "label": "May 2026",
+   "title": "May 2026: the UK took two-thirds of Europe's growth capital",
+   "dek": "Capital was up 65% on a year before while rounds fell by a fifth. Almost all of the increase landed in one country, and most of it in a dozen very large rounds.",
+   "url": "https://strategyai.co.uk/research/monthly-2026-05",
+   "share": "https://research.strategyai.co.uk/daily/monthly-2026-05/",
+   "cover": "https://research.strategyai.co.uk/daily/monthly-2026-05/cover.png",
+   "pdf": "https://research.strategyai.co.uk/daily/monthly-2026-05/report.pdf"
+  },
+  {
+   "slug": "monthly-2026-04",
+   "month": "2026-04",
+   "kind": "monthly",
+   "label": "April 2026",
+   "title": "April 2026: the money came back before the deals did",
+   "dek": "Growth capital across Europe was 75% higher than a year before, on slightly fewer rounds. Exits went the other way. April set the pattern the rest of the year would follow.",
+   "url": "https://strategyai.co.uk/research/monthly-2026-04",
+   "share": "https://research.strategyai.co.uk/daily/monthly-2026-04/",
+   "cover": "https://research.strategyai.co.uk/daily/monthly-2026-04/cover.png",
+   "pdf": "https://research.strategyai.co.uk/daily/monthly-2026-04/report.pdf"
+  }
+ ]
 }
