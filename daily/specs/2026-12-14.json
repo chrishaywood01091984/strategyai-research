@@ -1,0 +1,274 @@
+{
+  "date": "2026-12-14",
+  "articles": [
+    {
+      "track": "market",
+      "slug": "2026-12-14-market-uk-outraises-germany-france",
+      "title": "The UK raised more growth capital than Germany and France put together",
+      "accent": "Germany and France put together",
+      "dek": "Over the last twelve months, UK growth companies took 37% of the capital raised across Europe from a quarter of the rounds. The gap is not more deals. It is bigger cheques.",
+      "description": "UK growth companies raised 28.90bn euros in the last twelve months, 37% of Europe's total and more than Germany and France combined. Why the UK's lead comes from round size, and what it means for advisers.",
+      "sectors": [
+        "Private Equity"
+      ],
+      "region": "Europe",
+      "cover": {
+        "headline": "The UK's bigger cheques",
+        "accent": "bigger cheques",
+        "sub": "Average growth round in the last twelve months, by country, in millions of euros.",
+        "alt": "Bar chart of average growth round size in millions of euros: France 40.5, UK 37.2, Sweden 32.0, Netherlands 29.0, Germany 22.4, with a line marking the European average at 25.0.",
+        "visual": {
+          "type": "bars",
+          "title": "Average round, EUR m",
+          "unit": "m",
+          "line": {
+            "value": 25,
+            "label": "Europe 25.0m"
+          },
+          "rows": [
+            { "label": "France", "value": 40.5 },
+            { "label": "UK", "value": 37.2, "hi": true },
+            { "label": "Sweden", "value": 32.0 },
+            { "label": "Netherlands", "value": 29.0 },
+            { "label": "Germany", "value": 22.4 }
+          ]
+        },
+        "layout": "photo"
+      },
+      "tldr": [
+        "UK growth companies raised <strong>28.90bn euros</strong> in the last twelve months, <strong>37% of the 77.97bn raised across Europe</strong>. Germany and France together raised 20.57bn.",
+        "The UK closed <strong>25% of Europe's rounds</strong> but took 37% of the money: its average round was <strong>37.2m euros against a European 25.0m</strong>.",
+        "The UK accounted for <strong>78 of Europe's 230 mega rounds</strong>, about a third. Germany ran 16% of the rounds for 14% of the capital.",
+        "Three countries took <strong>63% of Europe's growth capital</strong>. The advisory work follows the cheques, and the cheques are concentrated."
+      ],
+      "body": [
+        { "p": "StrategyAI tracks the funding history of 11,384 active growth companies across Europe. Over the last twelve months they raised 77.97bn euros across 3,123 rounds. Where that money went is more lopsided than most coverage plans assume. Companies headquartered in the UK raised 28.90bn euros, or 37% of the total. Germany raised 11.02bn and France 9.55bn. Put the two largest continental markets together and they still fall about 8bn euros short of the UK." },
+        { "chart": {
+          "type": "bars",
+          "title": "Growth capital raised in the last twelve months",
+          "sub": "BILLIONS OF EUROS, BY HEADQUARTERS COUNTRY",
+          "data": {
+            "unit": "bn",
+            "rows": [
+              { "label": "UK", "value": 28.90, "hi": true },
+              { "label": "Germany", "value": 11.02 },
+              { "label": "France", "value": 9.55 },
+              { "label": "Sweden", "value": 5.31 },
+              { "label": "Netherlands", "value": 3.56 },
+              { "label": "Spain", "value": 3.54 }
+            ]
+          },
+          "source": "Source: StrategyAI market view, growth rounds over the last twelve months, by the company's headquarters country."
+        } },
+        { "h2": "More money, not more deals" },
+        { "p": "The obvious explanation is that the UK simply has more companies raising. That is only part of it. The UK has 2,594 active growth companies, 23% of those StrategyAI tracks, and it closed 776 rounds, 25% of Europe's total. Its share of the capital, at 37%, is far larger than its share of either. The difference is round size. The average UK round in the last year was 37.2m euros, against a European average of 25.0m." },
+        { "p": "The largest rounds explain most of it. StrategyAI flags 230 mega rounds across Europe over the period, and 78 of them, about a third, went to UK companies. Germany had 30 and France 29. When a handful of very large cheques decide the totals, the country that attracts them dominates the league table even if its everyday funding market looks much like anyone else's." },
+        { "pull": "The UK's lead is not more deals. It is bigger cheques, and a third of Europe's largest rounds." },
+        { "h2": "Three different funding markets" },
+        { "table": {
+          "head": ["Country", "Capital", "Share of capital", "Rounds", "Share of rounds", "Average round", "Mega rounds"],
+          "rows": [
+            ["UK", "28.90bn", "37%", "776", "25%", "37.2m", "78"],
+            ["Germany", "11.02bn", "14%", "491", "16%", "22.4m", "30"],
+            ["France", "9.55bn", "12%", "236", "8%", "40.5m", "29"],
+            ["Sweden", "5.31bn", "7%", "166", "5%", "32.0m", "13"],
+            ["Netherlands", "3.56bn", "5%", "123", "4%", "29.0m", "14"],
+            ["Spain", "3.54bn", "5%", "244", "8%", "14.5m", "17"],
+            ["Poland", "3.11bn", "4%", "36", "1%", "86.4m", "3"],
+            ["Europe", "77.97bn", "100%", "3,123", "100%", "25.0m", "230"]
+          ],
+          "source": "Source: StrategyAI market view. Last twelve months; amounts in euros. Mega rounds as classed by StrategyAI's capital model."
+        } },
+        { "p": "Read across the rows and three patterns appear. France looks like the UK in miniature: fewer rounds than Germany, but the highest average cheque of any large market at 40.5m euros. Germany is the opposite. It ran 16% of Europe's rounds for 14% of the money, a broad market of mid-sized raises rather than a few very large ones. Spain is further along the same path, with 8% of the rounds and 5% of the capital." },
+        { "p": "Poland is the outlier worth a second look. It raised 3.11bn euros from just 36 rounds, an average of 86.4m, because three mega rounds carried the total. Behind them, 57% of its 174 active growth companies are overdue to raise, meaning it has been longer since their last round than the usual gap for companies at the same stage. The European figure is 40%. A strong headline number can sit on top of a thin market." },
+        { "h2": "What a Partner should take from it" },
+        { "p": "Concentrated capital produces concentrated work. A company that has just taken a 40m euro round has a board expecting a plan, new investors expecting reporting, and usually a hiring and operating-model problem that did not exist the year before. In the UK and France, that work clusters around fewer, larger companies. In Germany and Spain, it is spread across many more mid-sized ones, where the next question is often consolidation rather than scale." },
+        { "callout": {
+          "title": "Where the work forms",
+          "items": [
+            "<strong>UK and France: post-raise scale-up.</strong> Operating model, finance function and board reporting for companies that have just taken large rounds.",
+            "<strong>Germany and Spain: consolidation.</strong> Buy-and-build and merger work among the many mid-sized companies raising smaller rounds.",
+            "<strong>Concentrated markets: options for the rest.</strong> In markets where a few rounds carry the total, refinancing, partial sales or mergers for the companies left behind.",
+            "<strong>Everywhere: investor readiness.</strong> Equity story and diligence preparation for companies chasing the largest cheques."
+          ]
+        } },
+        { "p": "None of this means the continent is small. Germany alone raised more than 11bn euros. But a Partner building a growth-capital practice from headline deal counts would overweight the broad markets and underweight the places where the largest cheques, and the largest post-raise programmes, actually land." }
+      ],
+      "cta": "See the companies in your sectors that have just taken their largest round.",
+      "photo": {
+        "url": "https://images.unsplash.com/photo-1712873068978-eb0cb20d1b62",
+        "credit": "Riccardo Ginevri",
+        "link": "https://unsplash.com/photos/the-city-of-london-is-lit-up-at-night--kwyjfudUbI"
+      }
+    },
+    {
+      "track": "intel",
+      "slug": "2026-12-14-intel-where-emea-deals-are",
+      "title": "Turkey saw more deals than the Netherlands. Most coverage plans have not caught up.",
+      "accent": "more deals than the Netherlands",
+      "dek": "StrategyAI tracked 1,179 EMEA deals over six months. The UK and Germany lead, as expected. What comes next is less expected: Spain and Italy ahead of France, Turkey ahead of the Netherlands, and one deal in ten in the Middle East or Africa.",
+      "description": "Of 1,179 EMEA deals tracked by StrategyAI from mid-June to mid-December 2026, Spain and Italy each saw more than France, Turkey more than the Netherlands, and the Middle East and Africa about one in ten.",
+      "sectors": [
+        "Private Equity"
+      ],
+      "region": "Europe",
+      "cover": {
+        "headline": "Where the deals actually are",
+        "accent": "actually are",
+        "sub": "EMEA deals tracked by StrategyAI, mid-June to mid-December 2026.",
+        "alt": "Two panels: Turkey 43 deals against the Netherlands 36; the Middle East and Africa together 122 of 1,179 deals, about one in ten.",
+        "visual": {
+          "type": "split",
+          "cells": [
+            { "value": "43 vs 36", "label": "deals in Turkey against the Netherlands" },
+            { "value": "1 in 10", "label": "deals in the Middle East or Africa (122 of 1,179)" }
+          ]
+        },
+        "layout": "panel"
+      },
+      "tldr": [
+        "StrategyAI tracked <strong>1,179 EMEA deals</strong> between mid-June and mid-December 2026. The UK led with <strong>262</strong>, then Germany with <strong>189</strong>.",
+        "<strong>Spain (83) and Italy (77) each saw more deals than France (70)</strong>. Together they saw more than twice as many.",
+        "<strong>Turkey (43) sat ahead of Switzerland (40), the Netherlands (36) and Norway (30)</strong>, yet only 3% of its growth companies are exit-ready.",
+        "The <strong>Middle East (65) and Africa (57)</strong> account for about one deal in ten. A plan with no one there misses them."
+      ],
+      "body": [
+        { "p": "Ask an EMEA deals team where its work comes from and the answer is usually London, Frankfurt and Paris, with the rest of the region covered from those three. StrategyAI's deal record for the six months from mid-June to mid-December 2026 supports the first two names and questions the third. Of 1,179 deals tracked across the region, the UK saw 262 and Germany 189. France, often treated as the obvious third market, came fifth." },
+        { "chart": {
+          "type": "bars",
+          "title": "EMEA deals by country, mid-June to mid-December 2026",
+          "sub": "NUMBER OF DEALS TRACKED BY STRATEGYAI",
+          "data": {
+            "unit": "",
+            "rows": [
+              { "label": "UK", "value": 262 },
+              { "label": "Germany", "value": 189 },
+              { "label": "Spain", "value": 83 },
+              { "label": "Italy", "value": 77 },
+              { "label": "France", "value": 70 },
+              { "label": "Sweden", "value": 67 },
+              { "label": "Turkey", "value": 43, "hi": true },
+              { "label": "Switzerland", "value": 40 },
+              { "label": "Netherlands", "value": 36 },
+              { "label": "Norway", "value": 30 }
+            ]
+          },
+          "source": "Source: StrategyAI deal record, 15 June to 14 December 2026. Deals tracked by StrategyAI, not every deal in each market."
+        } },
+        { "h2": "Southern Europe is busier than its reputation" },
+        { "p": "Spain saw 83 deals and Italy 77, each ahead of France's 70. Together they saw 160, more than twice the French total. Sweden, with 67, was close behind France on its own. None of this says France is a small market; its growth companies raised 9.55bn euros over the last year, third in Europe. It says that in deal count, the work is more spread out than a three-capital plan allows for." },
+        { "h2": "Turkey, the market most plans leave out" },
+        { "p": "Turkey is the surprise. It saw 43 deals, more than Switzerland, the Netherlands and Norway. It also has a real growth market behind it: 478 active growth companies that raised 1.87bn euros over the last year across 119 rounds, almost as many rounds as the Netherlands." },
+        { "p": "What Turkey lacks is mature assets. Only 15 of its 478 growth companies, 3%, are exit-ready, meaning they sit in the top 10% on StrategyAI's exit-readiness score across Europe. The European figure is 10%, and the UK, Germany and France are all at 12%. Turkey is a market where companies are being funded and bought young, which suits buy-side and growth work better than classic sell-side preparation." },
+        { "pull": "Turkey is a market where companies are being funded and bought young." },
+        { "table": {
+          "head": ["Country", "Deals", "Active growth companies", "Exit-ready share"],
+          "rows": [
+            ["UK", "262", "2,594", "12%"],
+            ["Germany", "189", "1,712", "12%"],
+            ["Spain", "83", "847", "9%"],
+            ["Italy", "77", "432", "6%"],
+            ["France", "70", "1,018", "12%"],
+            ["Sweden", "67", "475", "15%"],
+            ["Turkey", "43", "478", "3%"],
+            ["Netherlands", "36", "781", "8%"]
+          ],
+          "source": "Source: StrategyAI deal record (mid-June to mid-December 2026) and market view. Exit-ready means the top 10% on StrategyAI's exit-readiness score across Europe."
+        } },
+        { "p": "The table also shows the reverse case. The Netherlands has 781 active growth companies, far more than Italy or Turkey, yet saw 36 deals. A large, well-funded growth market does not guarantee a busy deal market in the same period." },
+        { "h2": "One deal in ten is outside Europe" },
+        { "p": "Of the 1,179 deals, 65 were in the Middle East and 57 in Africa, 122 in all, or about one in ten. Most of the region's deals were bought by strategic buyers: 729 of the 1,179, against 209 by private equity, 20 by sovereign investors and 12 by family offices." },
+        { "callout": {
+          "title": "Where the work forms",
+          "items": [
+            "<strong>Spain and Italy: buy-side and integration.</strong> Diligence and post-deal work in markets busier than their coverage.",
+            "<strong>Turkey: growth and buy-side.</strong> Market entry, commercial diligence and integration for buyers of young companies.",
+            "<strong>Middle East and Africa: cross-border deals.</strong> Diligence, partner selection and integration where the buyer is often from outside the region.",
+            "<strong>Everywhere: strategic buyers.</strong> With six in ten deals done by corporates, integration and separation work outweighs fund-side work."
+          ]
+        } },
+        { "p": "Deal counts are not fees, and a single large UK transaction can outweigh a dozen small ones elsewhere. But a coverage plan is a bet on where the next conversation will start. On six months of evidence, more of those conversations are starting in Spain, Italy and Turkey than most plans allow for." }
+      ],
+      "cta": "See the deals forming in the markets your team does not yet cover.",
+      "photo": {
+        "url": "https://images.unsplash.com/photo-1589561454226-796a8aa89b05",
+        "credit": "Engin Yapici",
+        "link": "https://unsplash.com/photos/ferry-crossing-bosphorus-in-istanbul-WA1u0scVLZU"
+      }
+    },
+    {
+      "track": "signal",
+      "slug": "2026-12-14-signal-energy-group-portfolio-reset",
+      "title": "Three moves in four weeks: a FTSE 100 energy group is reshaping itself",
+      "accent": "reshaping itself",
+      "dek": "A stake sale under review in mid-November, finance operations outsourced in late November, and a mature UK offshore business sold in mid-December. One disposal is a deal. Three moves in a month is a programme.",
+      "description": "A FTSE 100 energy group weighed a stake sale, outsourced its finance operations and agreed to sell a mature UK offshore business within four weeks. Why a sequence like this opens separation and operating-model work.",
+      "sectors": [
+        "Energy & Infrastructure"
+      ],
+      "region": "UK",
+      "cover": {
+        "headline": "One deal is news. Three is a programme.",
+        "accent": "Three is a programme.",
+        "sub": "A FTSE 100 energy group, and four weeks of portfolio moves.",
+        "alt": "Timeline: a stake sale under review in mid-November, finance operations outsourced in late November, a UK offshore business sold in mid-December, and separation and transitional services as the typical next step.",
+        "visual": {
+          "type": "timeline",
+          "title": "The sequence",
+          "steps": [
+            { "when": "Mid-November", "what": "Stake sale under review" },
+            { "when": "Late November", "what": "Finance operations outsourced" },
+            { "when": "Mid-December", "what": "UK offshore business sold" },
+            { "when": "Typically next", "what": "Separation and handover" }
+          ]
+        },
+        "layout": "split"
+      },
+      "tldr": [
+        "In <strong>mid-November</strong>, a <strong>FTSE 100 energy group</strong> was reported to be weighing the sale of its stake in an overseas gas export project.",
+        "In <strong>late November</strong>, it <strong>outsourced its finance operations</strong> to an external provider.",
+        "In <strong>mid-December</strong>, it agreed to <strong>sell its mature UK offshore business</strong> to a listed UK producer, which takes on the <strong>decommissioning liabilities</strong>. Part of the price is contingent.",
+        "Together these are a <strong>portfolio and operating-model reset</strong>, and the work sits in the months before completion."
+      ],
+      "body": [
+        { "p": "Large energy groups buy and sell assets all the time, so a single disposal is rarely a signal. What StrategyAI looks for is a sequence. In four weeks, one FTSE 100 energy group has made three moves that point in the same direction. In mid-November it was reported to be weighing the sale of its stake in an overseas gas export project. In late November it outsourced its finance operations to an external provider. In mid-December it agreed to sell its mature UK offshore oil and gas business to a listed UK producer." },
+        { "timeline": {
+          "title": "Four weeks of moves, and what usually follows",
+          "sub": "THE FIRST THREE STEPS ARE REPORTED OR ANNOUNCED; THE LAST IS THE TYPICAL PATTERN",
+          "steps": [
+            { "when": "Mid-November", "what": "Stake sale under review", "note": "Reports that the group is weighing the sale of its stake in an overseas gas export project." },
+            { "when": "Late November", "what": "Finance operations outsourced", "note": "Finance operations move to an external provider." },
+            { "when": "Mid-December", "what": "UK offshore business sold", "note": "A listed UK producer agrees to buy the business and take on its decommissioning liabilities, with part of the price contingent." },
+            { "when": "Typically next", "what": "Separation and handover", "note": "Transitional services, people and systems transfer, and a review of what the group keeps." }
+          ],
+          "source": "Source: StrategyAI judged signal, built from public reports and company announcements. The company is not named. The last step describes the typical pattern, not an announced event."
+        } },
+        { "h2": "Why the three belong together" },
+        { "p": "Each move has its own logic. The offshore sale removes a mature basin from the portfolio and, with it, the long tail of decommissioning cost. The stake review tests whether another asset is worth more to someone else. The finance outsourcing changes how the group runs its back office. Taken together, they describe a group that is shrinking its asset base and its cost base at the same time, and doing so quickly." },
+        { "p": "The decommissioning point matters most. In a mature offshore basin, the cost of eventually removing platforms and plugging wells sits on the balance sheet for decades. A buyer who takes on those liabilities is taking on real risk, which is why part of the price is contingent rather than fixed. For the seller, the deal is as much about removing a future obligation as about raising cash." },
+        { "pull": "One disposal is a deal. A disposal, a stake review and a back-office outsourcing in four weeks is a programme." },
+        { "h2": "Why the work sits before completion" },
+        { "p": "An offshore business is not a box that changes hands on the completion date. People, contracts, operating permits, safety systems, data and supplier relationships all have to move, and the seller usually keeps supplying some services for a period afterwards. Those transitional arrangements are agreed and planned between signing and completion. That is also when the seller has to work out what its remaining organisation looks like without the business it has sold." },
+        { "p": "The finance outsourcing adds a second layer. A group that is moving its finance operations to a third party while separating a business has to run both changes through the same finance teams, systems and controls. Sequencing them badly is one of the commonest ways for separations to slip." },
+        { "h2": "What a Partner should watch for" },
+        { "p": "The next question is the stake review. If that sale goes ahead, the group will be running two separations in parallel, each with its own buyer, perimeter and transitional services. On the buyer side, a listed producer absorbing a large offshore business faces its own integration programme, from safety cases to systems." },
+        { "callout": {
+          "title": "Where the work forms",
+          "items": [
+            "<strong>Separation and transitional services.</strong> Perimeter, people transfer, systems and the services the seller keeps providing after completion.",
+            "<strong>Operating-model redesign.</strong> The shape of the remaining group and its finance function after the sale and the outsourcing.",
+            "<strong>Portfolio strategy.</strong> Which other assets to keep, fix or sell, starting with the stake under review.",
+            "<strong>Buy-side integration.</strong> Operations, safety and systems integration for the buyer of the offshore business."
+          ]
+        } },
+        { "p": "This is why StrategyAI reads events in sequence. Each of these three moves would have passed as routine news on its own. Together they mark a group in the middle of a reset, and the advisory work sits in the months before the deals close." }
+      ],
+      "cta": "See the groups in your sectors running more than one portfolio move at once.",
+      "photo": {
+        "url": "https://images.unsplash.com/photo-1749073668528-38ab64575f5d",
+        "credit": "J.f Manzanero",
+        "link": "https://unsplash.com/photos/an-oil-rig-being-serviced-by-a-supply-ship-3J2FB7BItdA"
+      }
+    }
+  ]
+}

@@ -1,0 +1,270 @@
+{
+  "date": "2026-12-15",
+  "articles": [
+    {
+      "track": "market",
+      "slug": "2026-12-15-market-nordic-buyers-outpace-sellers",
+      "title": "Sweden has Europe's most saleable growth companies, and its buyers are busier than its sellers",
+      "accent": "busier than its sellers",
+      "dek": "15% of Swedish growth companies are exit-ready, the highest share of any large market, and fewer are under pressure to raise. Yet Swedish buyers made 24 acquisitions while only 14 Swedish companies were sold.",
+      "description": "Sweden and Finland have Europe's highest shares of exit-ready growth companies and below-average capital pressure. Nordic buyers made 48 acquisitions in the last year while 29 Nordic companies were sold. What that means for advisers.",
+      "sectors": [
+        "Private Equity"
+      ],
+      "region": "Europe",
+      "cover": {
+        "headline": "Ready, and buying",
+        "accent": "buying",
+        "sub": "Share of active growth companies that are exit-ready, by country.",
+        "alt": "Bar chart of the share of growth companies that are exit-ready: Sweden 15%, Finland 14%, France 12%, Germany 12%, UK 12%, with a line marking Europe at 10%.",
+        "visual": {
+          "type": "bars",
+          "title": "Exit-ready share",
+          "unit": "%",
+          "line": {
+            "value": 10,
+            "label": "Europe 10%"
+          },
+          "rows": [
+            { "label": "Sweden", "value": 15, "hi": true },
+            { "label": "Finland", "value": 14 },
+            { "label": "France", "value": 12 },
+            { "label": "Germany", "value": 12 },
+            { "label": "UK", "value": 12 }
+          ]
+        },
+        "layout": "panel"
+      },
+      "tldr": [
+        "<strong>71 of Sweden's 475</strong> active growth companies (15%) are exit-ready, the highest share of any large European market. Finland is next at <strong>14%</strong>. Europe is at 10%.",
+        "Only <strong>35%</strong> of Swedish and Finnish growth companies are overdue to raise, against <strong>40%</strong> across Europe.",
+        "Over the last twelve months, buyers based in Sweden, Finland, Denmark and Norway made <strong>48 acquisitions</strong>, while <strong>29 Nordic companies were sold</strong>.",
+        "The Nordics are a market of healthy sellers and active buyers at once. Advisers should work both sides of the same table."
+      ],
+      "body": [
+        { "p": "StrategyAI scores every growth company it tracks for exit readiness. Exit-ready means a company sits in the top 10% on that score across Europe: mature enough, funded enough and far enough through its ownership cycle to be a credible sale. Across Europe, 10% of active companies qualify. In Sweden the figure is 15%, or 71 of 475 companies, the highest of any large market. Finland comes next at 14%, 36 of 255. The UK, Germany and France all sit at 12%." },
+        { "p": "Swedish companies are also under less pressure. Overdue to raise means it has been longer since a company's last round than the usual gap for companies at the same stage. Across Europe, 40% of growth companies are in that position. In Sweden and Finland it is 35%. Sweden's companies raised 5.31bn euros over the last twelve months, fourth in Europe, at an average of 32.0m euros a round against a European 25.0m." },
+        { "pull": "Sweden has the highest share of saleable companies in Europe, and its own buyers made more acquisitions than its companies saw exits." },
+        { "h2": "Buyers outnumber sellers" },
+        { "p": "The surprise is on the other side of the deal. Over the last twelve months, StrategyAI recorded 14 completed exits of Swedish growth companies. Over the same period, buyers based in Sweden made 24 acquisitions of tracked companies. The pattern holds across the region: buyers from Sweden, Finland, Denmark and Norway made 48 acquisitions, while 29 Nordic companies were sold." },
+        { "table": {
+          "head": ["Country", "Exit-ready share", "Overdue to raise", "Companies sold", "Acquisitions by its buyers"],
+          "rows": [
+            ["Sweden", "15%", "35%", "14", "24"],
+            ["Finland", "14%", "35%", "7", "10"],
+            ["Denmark", "9%", "33%", "5", "8"],
+            ["Norway", "9%", "46%", "3", "6"],
+            ["UK", "12%", "40%", "73", "79"],
+            ["Germany", "12%", "41%", "81", "82"],
+            ["France", "12%", "42%", "40", "51"],
+            ["Switzerland", "10%", "37%", "36", "21"]
+          ],
+          "source": "Source: StrategyAI market view, last twelve months. Companies sold are completed exits of growth companies headquartered in the country; acquisitions are those made by buyers based there."
+        } },
+        { "p": "The large markets are roughly in balance: the UK's buyers made 79 acquisitions against 73 UK companies sold, Germany's 82 against 81. Switzerland goes the other way, with 36 companies sold and 21 bought. The Nordics stand out as net buyers, with Sweden's ratio of 24 to 14 the clearest." },
+        { "chart": {
+          "type": "bars",
+          "title": "Acquisitions by a country's buyers for each of its companies sold",
+          "sub": "ABOVE 1.0 MEANS ITS BUYERS ACQUIRED MORE THAN WAS SOLD",
+          "data": {
+            "unit": "x",
+            "rows": [
+              { "label": "Norway (6 / 3)", "value": 2.0 },
+              { "label": "Sweden (24 / 14)", "value": 1.7, "hi": true },
+              { "label": "Denmark (8 / 5)", "value": 1.6 },
+              { "label": "Finland (10 / 7)", "value": 1.4 },
+              { "label": "France (51 / 40)", "value": 1.3 },
+              { "label": "UK (79 / 73)", "value": 1.1 },
+              { "label": "Germany (82 / 81)", "value": 1.0 },
+              { "label": "Switzerland (21 / 36)", "value": 0.6 }
+            ]
+          },
+          "source": "Source: StrategyAI market view, last twelve months. Small numbers in Norway, Denmark and Finland: a few deals move the ratio."
+        } },
+        { "h2": "What it means" },
+        { "p": "Put the two halves together and the picture is of a region with healthy companies that are not yet being sold in proportion to their readiness, and buyers confident enough to look abroad. Sweden sold 14 companies last year from a pool of 71 exit-ready ones, while its own acquirers kept buying. That suggests owners who can afford to wait, and corporate buyers using strong balance sheets to buy growth elsewhere in Europe." },
+        { "p": "For an adviser, that is two markets in one. On the sell side, the work is preparing well-funded, exit-ready companies whose owners are not under pressure, which makes the equity story and timing the whole job. On the buy side, it is supporting Nordic acquirers buying outside their home market, where diligence, integration and cross-border operating-model work carry most of the risk." },
+        { "callout": {
+          "title": "Where the work forms",
+          "items": [
+            "<strong>Sell-side readiness.</strong> Vendor due diligence and equity story for exit-ready Nordic companies whose owners can choose their moment.",
+            "<strong>Cross-border buy-side.</strong> Target screening, commercial diligence and integration for Nordic acquirers buying elsewhere in Europe.",
+            "<strong>Post-deal integration.</strong> Operating model and systems work after Nordic buyers close abroad.",
+            "<strong>Norway: options for the pressured.</strong> With 46% of its growth companies overdue to raise, refinancing and merger work."
+          ]
+        } },
+        { "p": "Norway is the exception inside the region. Its buyers are active, but 46% of its growth companies are overdue to raise, the highest of the four. The Nordic story is not uniform, and the countries with the healthiest sellers are not always the ones with the busiest buyers. But across the region, the work runs both ways." }
+      ],
+      "cta": "See the exit-ready companies and active acquirers in your Nordic sectors.",
+      "photo": {
+        "url": "https://images.unsplash.com/photo-1775503297743-79cbf6aca396",
+        "credit": "Mai Sakura",
+        "link": "https://unsplash.com/photos/colorful-buildings-line-a-waterfront-with-a-boat-ovCfRHRg2IQ"
+      }
+    },
+    {
+      "track": "intel",
+      "slug": "2026-12-15-intel-germany-sells-more-than-uk",
+      "title": "Germany sold more growth companies than the UK, on under two-fifths of the capital",
+      "accent": "more growth companies than the UK",
+      "dek": "UK growth companies raised 2.6 times as much as German ones over the last year. Yet Germany completed 81 exits to the UK's 73, and more than half went to buyers from outside the country.",
+      "description": "German growth companies completed 81 exits in the last twelve months against the UK's 73, despite raising 11.02bn euros against 28.90bn. 56% went to foreign buyers. Why the German exit market is deeper than its funding suggests.",
+      "sectors": [
+        "Private Equity"
+      ],
+      "region": "Europe",
+      "cover": {
+        "headline": "Raised less. Sold more.",
+        "accent": "Sold more.",
+        "sub": "German and UK growth companies, last twelve months.",
+        "alt": "Two panels: Germany completed 81 exits against the UK's 73; 56% of German exits went to buyers from outside Germany.",
+        "visual": {
+          "type": "split",
+          "cells": [
+            { "value": "81 vs 73", "label": "exits, Germany against the UK" },
+            { "value": "56%", "label": "of German exits went to buyers from abroad" }
+          ]
+        },
+        "layout": "split"
+      },
+      "tldr": [
+        "Over the last twelve months, German growth companies completed <strong>81 exits</strong>, more than the UK's <strong>73</strong>.",
+        "They did it on <strong>11.02bn euros</strong> of growth capital, against <strong>28.90bn</strong> in the UK: under two-fifths as much.",
+        "<strong>45 of Germany's 81 exits (56%)</strong> went to buyers from another country. In the UK it was 37 of 73 (51%).",
+        "Relative to its pool, Germany sold <strong>4.7%</strong> of its active growth companies; the UK sold <strong>2.8%</strong>. The German exit market is deeper than its funding suggests."
+      ],
+      "body": [
+        { "p": "Yesterday's market piece showed how far the UK leads Europe in growth capital: 28.90bn euros raised over the last twelve months, against 11.02bn in Germany. On that measure the UK is in a different league. On exits, it is not. Over the same twelve months, StrategyAI recorded 81 completed exits of German growth companies and 73 of UK ones. The market that raised less sold more." },
+        { "chart": {
+          "type": "bars",
+          "title": "Exits as a share of active growth companies",
+          "sub": "COMPLETED EXITS IN THE LAST TWELVE MONTHS, AS A PERCENTAGE OF EACH COUNTRY'S ACTIVE COMPANIES",
+          "data": {
+            "unit": "%",
+            "rows": [
+              { "label": "Austria (16 of 217)", "value": 7.4 },
+              { "label": "Switzerland (36 of 714)", "value": 5.0 },
+              { "label": "Germany (81 of 1,712)", "value": 4.7, "hi": true },
+              { "label": "France (40 of 1,018)", "value": 3.9 },
+              { "label": "Sweden (14 of 475)", "value": 2.9 },
+              { "label": "UK (73 of 2,594)", "value": 2.8 },
+              { "label": "Spain (20 of 847)", "value": 2.4 },
+              { "label": "Netherlands (15 of 781)", "value": 1.9 }
+            ]
+          },
+          "source": "Source: StrategyAI market view, last twelve months, by the company's headquarters country."
+        } },
+        { "h2": "A deeper exit market than the funding suggests" },
+        { "p": "The gap widens when exits are set against the size of each market. Germany has 1,712 active growth companies and sold 4.7% of them over the year. The UK has 2,594 and sold 2.8%. Austria and Switzerland, Germany's neighbours, sold an even larger share: 7.4% and 5.0%. The German-speaking markets are where growth companies are most likely to find a buyer." },
+        { "p": "One reading is that German companies are built for a sale rather than for the next round. Germany's average growth round over the year was 22.4m euros, against 37.2m in the UK. Smaller rounds mean less capital to return, which makes a trade sale at a sensible price a good outcome for investors, and German companies tend to fit neatly into the industrial and services groups that buy them. In the UK, larger rounds raise the bar for an exit and keep more companies on the funding path for longer." },
+        { "pull": "The market that raised less sold more. German companies are being built for a buyer, not for the next round." },
+        { "h2": "Most buyers come from abroad" },
+        { "p": "Germany's exits also travel. 45 of its 81 exits, 56%, went to a buyer based outside Germany. The UK figure is 51%, 37 of 73. Further down the list the share rises: 28 of Switzerland's 36 exits and 15 of Austria's 16 went to foreign buyers." },
+        { "table": {
+          "head": ["Country", "Exits", "To foreign buyers", "Share", "Capital raised"],
+          "rows": [
+            ["Germany", "81", "45", "56%", "11.02bn"],
+            ["UK", "73", "37", "51%", "28.90bn"],
+            ["France", "40", "23", "58%", "9.55bn"],
+            ["Switzerland", "36", "28", "78%", "2.37bn"],
+            ["Spain", "20", "13", "65%", "3.54bn"],
+            ["Austria", "16", "15", "94%", "0.41bn"],
+            ["Netherlands", "15", "11", "73%", "3.56bn"]
+          ],
+          "source": "Source: StrategyAI market view, last twelve months. A foreign buyer is one based outside the company's headquarters country."
+        } },
+        { "p": "Much of that traffic stays in the region. StrategyAI's record shows at least 15 deals inside the German-speaking corridor alone: Austrian buyers acquiring German companies, German buyers acquiring Austrian and Swiss ones, and Swiss buyers acquiring German ones. Dutch and French buyers were also regular acquirers of German companies." },
+        { "h2": "What a Partner should do with it" },
+        { "p": "A team that reads the German market through its funding figures will under-invest in it. The sell-side and integration work is there, and much of it is cross-border by default: a foreign buyer acquiring a German company needs diligence, a carve-in plan and often a works-council conversation it has not had before." },
+        { "callout": {
+          "title": "Where the work forms",
+          "items": [
+            "<strong>Sell-side preparation.</strong> Vendor due diligence and equity story for German growth companies built for a trade sale.",
+            "<strong>Cross-border buy-side.</strong> Diligence and integration for foreign buyers of German, Austrian and Swiss companies.",
+            "<strong>DACH integration.</strong> Operating model, people and systems work for deals inside the German-speaking corridor.",
+            "<strong>UK: exit options.</strong> Strategic review and alternative routes for well-funded UK companies whose rounds have raised the bar for a sale."
+          ]
+        } },
+        { "p": "Exit counts do not capture exit values, and the UK's larger rounds may well mean larger exits when they come. But in the number of companies changing hands, and in how often those deals cross a border, Germany is Europe's busiest growth exit market." }
+      ],
+      "cta": "See the German and DACH companies in your sectors that are ready for a buyer.",
+      "photo": {
+        "url": "https://images.unsplash.com/photo-1673896493356-6684ede37a7d",
+        "credit": "Foto K.",
+        "link": "https://unsplash.com/photos/a-harbor-filled-with-lots-of-large-cranes-YTh-Yu_BEXw"
+      }
+    },
+    {
+      "track": "signal",
+      "slug": "2026-12-15-signal-supplier-insolvency-investor-hunt",
+      "title": "A Bavarian car-parts supplier filed for insolvency. Within a week it was looking for investors worldwide.",
+      "accent": "looking for investors worldwide",
+      "dek": "An insolvency application in early December, followed days later by a worldwide search for investors. This is what a distressed sale looks like in its first weeks, and why the advisers who matter are chosen early.",
+      "description": "A Bavarian automotive supplier filed for insolvency in early December and within days was reported to be seeking investors worldwide. Why the weeks after a filing decide the turnaround and the sale.",
+      "sectors": [
+        "Industrials"
+      ],
+      "region": "Europe",
+      "cover": {
+        "headline": "Filed, then for sale",
+        "accent": "for sale",
+        "sub": "A Bavarian automotive supplier, and the first weeks of a distressed sale.",
+        "alt": "Timeline: an insolvency application in early December, a worldwide search for investors days later, the investor process as the typical next step, and a leadership change by early February as the test StrategyAI is watching.",
+        "visual": {
+          "type": "timeline",
+          "title": "The sequence",
+          "steps": [
+            { "when": "Early December", "what": "Insolvency application" },
+            { "when": "Days later", "what": "Worldwide investor search" },
+            { "when": "Typically next", "what": "Investor process" },
+            { "when": "By early February", "what": "Leadership change?" }
+          ]
+        },
+        "layout": "photo"
+      },
+      "tldr": [
+        "A <strong>Bavarian automotive supplier</strong> filed an <strong>insolvency application in early December</strong>.",
+        "Within days, a regional newspaper reported that it is <strong>searching worldwide for investors</strong>.",
+        "StrategyAI's forming engine expects <strong>turnaround and restructuring work</strong> to follow, and will treat a <strong>leadership change by early February</strong> as confirmation.",
+        "In a distressed sale, the <strong>first weeks after the filing</strong> decide who runs the process and who advises the buyers."
+      ],
+      "body": [
+        { "p": "German automotive suppliers have had a hard two years: falling volumes, a slower than planned move to electric vehicles, and customers pushing price cuts down the chain. Most of the pressure shows up as cost programmes and lender talks. For one Bavarian supplier, it has now gone further. In early December the company filed an insolvency application. Within days, a regional newspaper reported that it was searching worldwide for investors." },
+        { "timeline": {
+          "title": "The first weeks, and what StrategyAI is watching for",
+          "sub": "THE FIRST TWO STEPS ARE REPORTED; THE LAST TWO ARE THE TYPICAL PATTERN AND THE TEST",
+          "steps": [
+            { "when": "Early December", "what": "Insolvency application", "note": "The company files an application for insolvency proceedings." },
+            { "when": "Days later", "what": "Worldwide investor search", "note": "A regional newspaper reports the company is looking for investors around the world." },
+            { "when": "Typically next", "what": "Investor process", "note": "Data room, bidder list and a sale of the business or its assets within the insolvency." },
+            { "when": "By early February", "what": "Leadership change?", "note": "StrategyAI will treat a reported leadership change as confirmation that turnaround work is under way." }
+          ],
+          "source": "Source: StrategyAI judged signal and forming engine, built from public reports. The company is not named. The last two steps describe the typical pattern and the test, not announced events."
+        } },
+        { "h2": "Why the speed matters" },
+        { "p": "An insolvency filing followed within days by an investor search is a sign that the company, and whoever is now overseeing the process, wants a sale rather than a slow wind-down. That is usually the better outcome for customers, staff and creditors, but it is a race. An automotive supplier lives on its customer contracts, and carmakers do not wait long before moving production to someone else. The value of the business is highest in the first weeks and falls with every month of uncertainty." },
+        { "p": "That changes what buyers need. A worldwide search means the likely bidders include strategic buyers from outside Germany and investors who specialise in distressed assets. Both have to decide quickly what they are buying: which plants, which contracts, which people, and on what terms the main customers will keep ordering. Diligence that would normally take months has to be done in weeks." },
+        { "pull": "In a distressed sale, the value of the business is highest in the first weeks and falls with every month of uncertainty." },
+        { "h2": "What StrategyAI is watching" },
+        { "p": "StrategyAI's forming engine reads this case as a hypothesis, not a certainty. Its expectation is that the company will next need turnaround and restructuring advice, whoever ends up owning it. The test it has set is specific: a reported leadership change between mid-December and early February would confirm that the turnaround is under way. If nothing of that kind is reported by then, the case weakens. Both events so far come from news reports; neither is yet confirmed by a registry filing or a deal record." },
+        { "p": "That discipline matters for advisers too. An insolvency filing on its own is common. What makes this one worth watching is the immediate move to a sale process, which creates work on several sides at once." },
+        { "callout": {
+          "title": "Where the work forms",
+          "items": [
+            "<strong>Distressed M&A.</strong> Running or supporting the investor process, from data room to bidder management, inside the insolvency.",
+            "<strong>Buy-side diligence at speed.</strong> Commercial, operational and customer-contract diligence for strategic and distressed-asset buyers.",
+            "<strong>Turnaround planning.</strong> The first hundred days for whoever acquires the business, starting with customer retention and cost.",
+            "<strong>Customer contingency.</strong> Supply-risk work for the carmakers and tier-one suppliers that depend on its parts."
+          ]
+        } },
+        { "p": "This is why StrategyAI reads events in sequence and sets a test for each. A filing is news. A filing followed by an investor search within the same week is a company that has chosen its route, and the advisers who help it get there are chosen in the next few weeks." }
+      ],
+      "cta": "See the suppliers in your sectors that have just entered a distressed process.",
+      "photo": {
+        "url": "https://images.unsplash.com/photo-1532186773960-85649e5cb70b",
+        "credit": "Louis Reed",
+        "link": "https://unsplash.com/photos/robotic-arm-on-circuit-board-wSTCaQpiLtc"
+      }
+    }
+  ]
+}
