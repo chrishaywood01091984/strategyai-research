@@ -115,11 +115,25 @@ for (const f of files) {
   } else if (/^monthly-\d{4}-\d{2}\.json$/.test(f)) {
     need(f, j, ['month', 'title', 'dek', 'summary', 'sections']);
     if (`monthly-${j.month}.json` !== f) problems.push(`${f}: month ${j.month} does not match the file name`);
-    j.slug = `monthly-${j.month}`;
+    j.slug = `monthly-${j.month}`; j.kind = 'monthly'; j.months = [j.month];
     lint(f, j);
     months.push(j);
-  } else problems.push(`${f}: unexpected file name (YYYY-MM-DD.json or monthly-YYYY-MM.json)`);
+  } else if (/^quarterly-\d{4}-q[1-4]\.json$/.test(f)) {
+    // Quarterly report (Chris, 16 Dec 2026): same page as the monthly, over three months. quarter: "2026-Q3".
+    need(f, j, ['quarter', 'title', 'dek', 'summary', 'sections']);
+    const [, qy, qn] = /^(\d{4})-Q([1-4])$/.exec(j.quarter || '') || [];
+    if (!qy || `quarterly-${j.quarter.toLowerCase()}.json` !== f) problems.push(`${f}: quarter ${j.quarter} does not match the file name`);
+    else {
+      j.months = [1, 2, 3].map((k) => `${qy}-${String((qn - 1) * 3 + k).padStart(2, '0')}`);
+      j.month = j.months[2]; j.kind = 'quarterly'; j.label = `Q${qn} ${qy}`; j.slug = `quarterly-${j.quarter.toLowerCase()}`;
+    }
+    lint(f, j);
+    months.push(j);
+  } else problems.push(`${f}: unexpected file name (YYYY-MM-DD.json, monthly-YYYY-MM.json or quarterly-YYYY-qN.json)`);
 }
+months.sort((a, b) => (a.month + (a.kind === 'quarterly' ? '1' : '0')).localeCompare(b.month + (b.kind === 'quarterly' ? '1' : '0')));
+const period = (m) => m.label || fmtMonth(m.month);
+const kindLabel = (m) => (m.kind === 'quarterly' ? 'Quarterly report' : 'Monthly report');
 const articles = days.flatMap((d) => d.articles).sort((a, b) => (b.date + order(b.track)).localeCompare(a.date + order(a.track)));
 function order(t) { return { market: '3', intel: '2', signal: '1' }[t] || '0'; }
 const slugs = new Set();
@@ -129,7 +143,7 @@ if (problems.length) {
   console.error(`BUILD STOPPED: ${problems.length} problem(s). Nothing was written.\n - ${[...new Set(problems)].join('\n - ')}`);
   process.exit(1);
 }
-console.log(`specs ok: ${days.length} day(s), ${articles.length} article(s), ${months.length} monthly report(s)`);
+console.log(`specs ok: ${days.length} day(s), ${articles.length} article(s), ${months.length} monthly or quarterly report(s)`);
 if (CHECK) process.exit(0);
 
 /* ---------------- shared page parts ---------------- */
@@ -272,7 +286,7 @@ ${foot()}`;
 /* ---------------- monthly report page ---------------- */
 function monthlyPage(m) {
   const url = `${SITE}/daily/${m.slug}/`; const img = `${url}cover.png`;
-  const inMonth = articles.filter((a) => a.date.startsWith(m.month));
+  const inMonth = articles.filter((a) => m.months.some((x) => a.date.startsWith(x)));
   const byTrack = (t) => inMonth.filter((a) => a.track === t).sort((x, y) => x.date.localeCompare(y.date));
   const sectors = new Set(inMonth.flatMap((a) => a.sectors));
   const daysN = new Set(inMonth.map((a) => a.date)).size;
@@ -288,16 +302,16 @@ function monthlyPage(m) {
     return `<h2>${esc(s.title || TRACKS[t].long)}</h2>
   ${(s.paras || []).map((p) => `<p>${rich(p)}</p>`).join('\n  ')}
   ${(s.blocks || []).map(block).join('\n  ')}
-  ${list.length ? `<div class="dl-grid">${list.map(card).join('')}</div>` : '<p class="dl-method">No pieces in this track this month.</p>'}`;
+  ${list.length ? `<div class="dl-grid">${list.map(card).join('')}</div>` : inMonth.length ? '<p class="dl-method">No pieces in this track in this period.</p>' : ''}`;
   };
   return `${head({ title: m.title, desc: plain(m.dek), url, image: img, imageAlt: m.title, date: `${m.month}-01`, type: 'report' })}
-<body data-more='${esc(JSON.stringify(months.filter((x) => x.slug !== m.slug).slice(-3).map((x) => [x.slug, x.title, 'Monthly report'])))}'>
+<body data-more='${esc(JSON.stringify(months.filter((x) => x.slug !== m.slug).slice(-3).map((x) => [x.slug, x.title, kindLabel(x)])))}'>
 
 <article class="article daily monthly">
   <div class="a-hero dl-cover"><img src="cover.png" alt="${esc(m.title)}" width="1200" height="627"></div>
   <div class="chips">
-    <span class="chip-tag solid">Monthly report</span>
-    <span class="chip-tag">${esc(fmtMonth(m.month))}</span>
+    <span class="chip-tag solid">${kindLabel(m)}</span>
+    <span class="chip-tag">${esc(period(m))}</span>
     <span class="chip-tag">Market · Intel · Signal</span>
     <span class="chip-tag">EMEA</span>
   </div>
@@ -306,13 +320,13 @@ function monthlyPage(m) {
 
   <div class="byline">
     <div class="avatars"><span>SA</span></div>
-    <span>StrategyAI Research</span><span>·</span><span>${esc(fmtMonth(m.month))}</span><span>·</span><span>${inMonth.length} pieces</span>
+    <span>StrategyAI Research</span><span>·</span><span>${esc(period(m))}</span>${inMonth.length ? `<span>·</span><span>${inMonth.length} pieces</span>` : ''}
     <a class="dl-pdf" href="report.pdf" target="_blank" rel="noopener">Download PDF</a>
     ${share()}
   </div>
 
   <div class="tldr">
-    <h4>The month in brief</h4>
+    <h4>The ${m.kind === 'quarterly' ? 'quarter' : 'month'} in brief</h4>
     <ul>
       ${m.summary.map((t) => `<li>${rich(t)}</li>`).join('\n      ')}
     </ul>
@@ -327,7 +341,7 @@ function monthlyPage(m) {
   ${m.outlook ? `<h2>${esc(m.outlook.title || 'What to watch next month')}</h2>\n  ${(m.outlook.paras || []).map((p) => `<p>${rich(p)}</p>`).join('\n  ')}` : ''}
 
   <h2>How to read this</h2>
-  <p class="dl-method">This report gathers every piece from StrategyAI's daily desk in ${esc(fmtMonth(m.month))}. Market and intelligence figures come from StrategyAI's market view of venture- and growth-backed companies across Europe; each piece quotes the figures as they stood on its day. Signals are live, judged company events described without naming the company. No company, client, fund or adviser is named.</p>
+  <p class="dl-method">${m.method ? rich(m.method) : `This report gathers every piece from StrategyAI's daily desk in ${esc(period(m))}.`}${m.method ? '' : ` Market and intelligence figures come from StrategyAI's market view of venture- and growth-backed companies across Europe; each piece quotes the figures as they stood on its day. Signals are live, judged company events described without naming the company. No company, client, fund or adviser is named.`}</p>
 
   <div class="engage">
     ${linkedinBtn(url)}
@@ -348,7 +362,7 @@ function archivePage() {
   const url = `${SITE}/daily/`;
   const byDay = new Map(); for (const a of articles) { if (!byDay.has(a.date)) byDay.set(a.date, []); byDay.get(a.date).push(a); }
   const card = (a) => `<a class="dl-card" target="_top" href="${APP}/${a.slug}"><img src="${a.slug}/cover.png" alt="" loading="lazy"><span class="dl-k dl-${a.track}">${TRACKS[a.track].label}</span><b>${esc(a.title)}</b><span class="dl-d">${esc(plain(a.dek))}</span></a>`;
-  const monthCards = [...months].reverse().map((m) => `<a class="dl-card dl-month" target="_top" href="${APP}/${m.slug}"><img src="${m.slug}/cover.png" alt="" loading="lazy"><span class="dl-k">Monthly report · ${esc(fmtMonth(m.month))}</span><b>${esc(m.title)}</b><span class="dl-d">${esc(plain(m.dek))}</span></a>`).join('');
+  const monthCards = [...months].reverse().map((m) => `<a class="dl-card dl-month" target="_top" href="${APP}/${m.slug}"><img src="${m.slug}/cover.png" alt="" loading="lazy"><span class="dl-k">${kindLabel(m)} · ${esc(period(m))}</span><b>${esc(m.title)}</b><span class="dl-d">${esc(plain(m.dek))}</span></a>`).join('');
   return `${head({ title: 'The daily desk: market, intel and signal, every weekday', desc: 'Three short reads every weekday from StrategyAI: one market movement, one piece of intelligence from our data, one live signal. No company names.', url, image: `${SITE}/assets/og/og-home.png`, imageAlt: 'StrategyAI daily desk', date: articles[0] ? articles[0].date : '' })}
 <body>
 <article class="article daily archive">
@@ -452,9 +466,9 @@ for (const day of days) for (const a of day.articles) {
 }
 for (const m of months) {
   out(`daily/${m.slug}/index.html`, monthlyPage(m));
-  const inMonth = articles.filter((a) => a.date.startsWith(m.month));
+  const inMonth = articles.filter((a) => m.months.some((x) => a.date.startsWith(x)));
   const visual = (m.cover && m.cover.visual) || { type: 'month', cells: ['market', 'intel', 'signal'].map((t) => ({ value: String(inMonth.filter((a) => a.track === t).length), label: `${TRACKS[t].label} pieces` })) };
-  coverJobs.push({ dir: `daily/${m.slug}`, html: coverHtml({ kicker: 'StrategyAI Monthly Report', pill: fmtMonth(m.month), pillColour: '#7A4FA0', headline: (m.cover && m.cover.headline) || m.title, accentPhrase: (m.cover && m.cover.accent) || m.accent, sub: m.cover && m.cover.sub, visual, dateLabel: fmtMonth(m.month) }) });
+  coverJobs.push({ dir: `daily/${m.slug}`, html: coverHtml({ kicker: `StrategyAI ${kindLabel(m).replace('report', 'Report')}`, pill: period(m), pillColour: '#7A4FA0', headline: (m.cover && m.cover.headline) || m.title, accentPhrase: (m.cover && m.cover.accent) || m.accent, sub: m.cover && m.cover.sub, visual, dateLabel: period(m) }) });
   pdfJobs.push({ dir: `daily/${m.slug}`, url: `/daily/${m.slug}/?raw=1&print=1` });
 }
 out('daily/index.html', archivePage());
@@ -462,7 +476,7 @@ out('daily/index.html', archivePage());
 const feed = {
   updated: new Date().toISOString(),
   articles: articles.map((a) => ({ slug: a.slug, date: a.date, track: a.track, trackLabel: TRACKS[a.track].label, title: a.title, dek: plain(a.dek), sectors: a.sectors, region: a.region || 'EMEA', photo: a.photo ? { url: photoSrc(a.photo, 1400), credit: a.photo.credit, link: a.photo.link } : undefined, readMin: readMin(a), url: `${APP}/${a.slug}`, share: `${SITE}/daily/${a.slug}/`, cover: `${SITE}/daily/${a.slug}/cover.png` })),
-  monthly: [...months].reverse().map((m) => ({ slug: m.slug, month: m.month, title: m.title, dek: plain(m.dek), url: `${APP}/${m.slug}`, share: `${SITE}/daily/${m.slug}/`, cover: `${SITE}/daily/${m.slug}/cover.png`, pdf: `${SITE}/daily/${m.slug}/report.pdf` })),
+  monthly: [...months].reverse().map((m) => ({ slug: m.slug, month: m.month, kind: m.kind, label: period(m), title: m.title, dek: plain(m.dek), url: `${APP}/${m.slug}`, share: `${SITE}/daily/${m.slug}/`, cover: `${SITE}/daily/${m.slug}/cover.png`, pdf: `${SITE}/daily/${m.slug}/report.pdf` })),
 };
 const feedPrev = fs.existsSync(path.join(HERE, 'feed.json')) ? JSON.parse(fs.readFileSync(path.join(HERE, 'feed.json'), 'utf8')) : null;
 if (!feedPrev || JSON.stringify({ ...feedPrev, updated: 0 }) !== JSON.stringify({ ...feed, updated: 0 })) out('daily/feed.json', `${JSON.stringify(feed, null, 1)}\n`);

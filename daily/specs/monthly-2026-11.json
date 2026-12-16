@@ -1,0 +1,121 @@
+{
+  "month": "2026-11",
+  "title": "November 2026: the biggest month of the year, in the fewest hands",
+  "accent": "in the fewest hands",
+  "dek": "10.46bn euros raised, more than two and a half times November 2025, with 83% of it in fourteen mega rounds. The UK took most of it, and healthtech led sectors by a wide margin.",
+  "summary": [
+    "Equity rounds raised <strong>10.46bn euros</strong>, <strong>up 166%</strong> on November 2025, from <strong>254 rounds</strong>, 8% fewer.",
+    "<strong>Fourteen mega rounds</strong> took <strong>83%</strong> of the month's capital, the highest share of the period.",
+    "The UK raised <strong>6.17bn euros</strong> from 63 rounds, <strong>59% of the total</strong>; Turkey raised <strong>1.16bn from 8</strong>.",
+    "Healthtech raised <strong>4.82bn euros</strong>. Exits so far stand at <strong>25</strong>, a figure likely to rise as late deals are recorded."
+  ],
+  "kpis": [
+    {
+      "value": "10.46bn",
+      "label": "euros of equity raised"
+    },
+    {
+      "value": "+166%",
+      "label": "capital on November 2025"
+    },
+    {
+      "value": "83%",
+      "label": "of it in mega rounds"
+    },
+    {
+      "value": "25",
+      "label": "completed exits so far"
+    }
+  ],
+  "cover": {
+    "headline": "The biggest month, the fewest hands",
+    "accent": "fewest hands",
+    "sub": "European growth funding, November 2026.",
+    "visual": {
+      "type": "split",
+      "cells": [
+        {
+          "value": "10.46bn",
+          "label": "euros of equity raised"
+        },
+        {
+          "value": "83%",
+          "label": "of it in fourteen mega rounds"
+        }
+      ]
+    }
+  },
+  "intro": [
+    "November 2026 was the largest month for European growth capital in the period: 10.46bn euros of equity, more than two and a half times November 2025. It came from 254 rounds, 8% fewer than a year before.",
+    "It was also the most concentrated month. Fourteen rounds of 100m euros or more took 83% of the money, and one country took 59%."
+  ],
+  "sections": {
+    "market": {
+      "title": "Capital: the pattern at its most extreme",
+      "paras": [
+        "If October showed the market without its largest cheques, November showed it with them. Fourteen mega rounds against nine a year before, taking 83% of capital. Below them, 85 seed and pre-seed rounds kept the early market at its usual level.",
+        "Over the eight months from April, every month has had fewer rounds than the year before, and seven of the eight have had more capital. November is that pattern at its sharpest. A small group of companies is raising very large sums, and everyone else is raising at or below last year's pace."
+      ]
+    },
+    "intel": {
+      "title": "Where the money went",
+      "paras": [
+        "The UK raised 6.17bn euros from 63 rounds, 59% of the total. Turkey was second with 1.16bn euros from just 8 rounds, its strongest month of the period, ahead of Germany with 0.92bn from 45 and France with 0.61bn from 16.",
+        "Healthtech raised 4.82bn euros from 38 rounds, far ahead of every other sector. Media raised 1.19bn from 2 rounds, defence 1.19bn from 11 and robotics 1.11bn from 6. Fintech ran 31 rounds for 0.88bn euros. Defence and robotics, which first stood out in June, were back among the leaders."
+      ],
+      "blocks": [
+        {
+          "table": {
+            "head": [
+              "Country",
+              "Capital",
+              "Rounds",
+              "Share of capital"
+            ],
+            "rows": [
+              [
+                "UK",
+                "6.17bn",
+                "63",
+                "59%"
+              ],
+              [
+                "Turkey",
+                "1.16bn",
+                "8",
+                "11%"
+              ],
+              [
+                "Germany",
+                "0.92bn",
+                "45",
+                "9%"
+              ],
+              [
+                "France",
+                "0.61bn",
+                "16",
+                "6%"
+              ]
+            ],
+            "source": "Source: StrategyAI funding data. November 2026, equity rounds."
+          }
+        }
+      ]
+    },
+    "signal": {
+      "title": "Exits: an early count",
+      "paras": [
+        "StrategyAI has recorded 25 completed exits for November so far, against 62 a year before. The most recent month always fills in as late deals are reported, so the true figure is likely to be higher; the fall should not be read at face value yet.",
+        "Ten of the 25, 40%, went to a foreign buyer, the same share as in the third quarter."
+      ]
+    }
+  },
+  "outlook": {
+    "title": "What to watch",
+    "paras": [
+      "StrategyAI's daily desk began in December, and December's report will cover its pieces in full. The question it starts with is the one November poses most sharply: how many of the companies outside the small group taking large rounds are now overdue to raise, and what their owners do about it."
+    ]
+  },
+  "method": "Written in December 2026 from StrategyAI's records of growth funding and exits for November 2026, before the daily desk began. Capital and rounds count equity rounds only; debt facilities and grants are left out. A mega round is one of 100m euros or more. Exits are completed acquisitions and mergers of growth companies as recorded; the latest months fill in as late deals are reported, so their exit counts are likely to rise. Year-on-year comparisons are with the same period of 2025. No company, investor or adviser is named."
+}

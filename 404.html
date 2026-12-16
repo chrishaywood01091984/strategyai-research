@@ -9,7 +9,7 @@
 /* Daily desk pieces live under /daily/<slug>/. strategyai.co.uk/research/<slug> frames research.strategyai.co.uk/<slug>,
    so a daily or monthly slug at the top level is forwarded there, keeping ?embed=1. Anything else is a real 404. */
 (function(){var s=location.pathname.replace(/^\/+|\/+$/g,'');
-  if(/^(\d{4}-\d{2}-\d{2}-(market|intel|signal)-[a-z0-9-]+|monthly-\d{4}-\d{2}|daily)$/.test(s)){
+  if(/^(\d{4}-\d{2}-\d{2}-(market|intel|signal)-[a-z0-9-]+|monthly-\d{4}-\d{2}|quarterly-\d{4}-q[1-4]|daily)$/.test(s)){
     location.replace('/daily/'+(s==='daily'?'':s+'/')+location.search+location.hash);}})();
 </script>
 <link href="https://fonts.googleapis.com/css2?family=Gloock&family=Hanken+Grotesk:wght@400;600;700&display=swap" rel="stylesheet">

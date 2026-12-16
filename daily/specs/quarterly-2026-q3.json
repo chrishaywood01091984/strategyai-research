@@ -1,0 +1,133 @@
+{
+  "quarter": "2026-Q3",
+  "title": "Q3 2026: Germany edged the UK, and AI took a third of the money",
+  "accent": "AI took a third of the money",
+  "dek": "Capital rose 26% on a year before while rounds fell 21%. German companies raised the most of any country, AI took a third of all growth capital, and exits turned sharply domestic.",
+  "summary": [
+    "Equity rounds raised <strong>19.01bn euros</strong>, <strong>up 26%</strong> on the third quarter of 2025, from <strong>706 rounds</strong>, <strong>21% fewer</strong>.",
+    "Germany raised <strong>4.60bn euros</strong>, just ahead of the UK's <strong>4.40bn</strong>; France raised <strong>3.86bn</strong> from only 47 rounds.",
+    "AI raised <strong>6.29bn euros</strong>, <strong>a third of all capital</strong>. <strong>37 mega rounds</strong> closed, against 27.",
+    "Exits fell to <strong>122</strong> from 222, down 45%, and only <strong>39%</strong> went to foreign buyers, against 66% in the second quarter."
+  ],
+  "kpis": [
+    {
+      "value": "19.01bn",
+      "label": "euros of equity raised"
+    },
+    {
+      "value": "-21%",
+      "label": "rounds on Q3 2025"
+    },
+    {
+      "value": "6.29bn",
+      "label": "euros into AI"
+    },
+    {
+      "value": "122",
+      "label": "completed exits"
+    }
+  ],
+  "cover": {
+    "headline": "Buyers came home",
+    "accent": "came home",
+    "sub": "Share of completed exits that went to a foreign buyer.",
+    "visual": {
+      "type": "split",
+      "cells": [
+        {
+          "value": "66%",
+          "label": "cross-border share of exits, Q2 2026"
+        },
+        {
+          "value": "39%",
+          "label": "cross-border share of exits, Q3 2026"
+        }
+      ]
+    }
+  },
+  "intro": [
+    "In the third quarter of 2026, European growth companies raised 19.01bn euros in equity, 26% more than a year before, from 706 rounds, 21% fewer. The gap between capital and deal count widened again.",
+    "Three things changed from the second quarter: Germany overtook the UK on capital, AI became the dominant theme, and the buyers of growth companies became mostly local."
+  ],
+  "sections": {
+    "market": {
+      "title": "Capital: the deepest fall in rounds",
+      "paras": [
+        "Rounds fell by more than a fifth on the year before, against 11% in the second quarter, with July down 26% on its own. Capital still rose, carried by 37 rounds of 100m euros or more, ten more than a year before. In September, mega rounds took 75% of all capital.",
+        "The second quarter showed concentration; the third showed it deepening. Fewer companies raised at all, and the ones that did raised more."
+      ]
+    },
+    "intel": {
+      "title": "Where the money went: Germany, France and AI",
+      "paras": [
+        "Germany raised 4.60bn euros from 113 rounds, just ahead of the UK's 4.40bn from 177. France raised 3.86bn from only 47 rounds, almost all of it in September. Sweden raised 1.29bn, Spain 1.11bn and the Netherlands 0.95bn. It was the only quarter in the period in which the UK did not lead.",
+        "AI raised 6.29bn euros from 85 rounds, a third of all capital. Robotics raised 1.97bn from 16 rounds and space 0.95bn from 16, continuing the hard-tech theme of June. Software ran the most rounds, 159, for 1.65bn euros, and healthtech raised 1.62bn from 81."
+      ],
+      "blocks": [
+        {
+          "table": {
+            "head": [
+              "Country",
+              "Capital",
+              "Rounds",
+              "Share of capital"
+            ],
+            "rows": [
+              [
+                "Germany",
+                "4.60bn",
+                "113",
+                "24%"
+              ],
+              [
+                "UK",
+                "4.40bn",
+                "177",
+                "23%"
+              ],
+              [
+                "France",
+                "3.86bn",
+                "47",
+                "20%"
+              ],
+              [
+                "Sweden",
+                "1.29bn",
+                "47",
+                "7%"
+              ],
+              [
+                "Spain",
+                "1.11bn",
+                "63",
+                "6%"
+              ],
+              [
+                "Netherlands",
+                "0.95bn",
+                "28",
+                "5%"
+              ]
+            ],
+            "source": "Source: StrategyAI funding data. Third quarter of 2026, equity rounds."
+          }
+        }
+      ]
+    },
+    "signal": {
+      "title": "Exits: buyers came home",
+      "paras": [
+        "StrategyAI recorded 122 completed exits in the quarter, against 222 a year before, a fall of 45%. The UK led in July, Germany in August and September.",
+        "The bigger change was in who bought. In the second quarter, 66% of exits went to a foreign buyer. In the third, 48 of 122, or 39%. Domestic consolidation by trade buyers and local sponsors took over from cross-border buying. For advisers, that moves the work from cross-border diligence towards local buy-and-build and integration."
+      ]
+    }
+  },
+  "outlook": {
+    "title": "What came next",
+    "paras": [
+      "October briefly broke the pattern, with capital 23% below October 2025 as large rounds paused. November restored it at full strength: 10.46bn euros, 83% in mega rounds, and most of it in the UK."
+    ]
+  },
+  "method": "Written in December 2026 from StrategyAI's records of growth funding and exits for the third quarter of 2026, before the daily desk began. Capital and rounds count equity rounds only; debt facilities and grants are left out. A mega round is one of 100m euros or more. Exits are completed acquisitions and mergers of growth companies as recorded; the latest months fill in as late deals are reported, so their exit counts are likely to rise. Year-on-year comparisons are with the same period of 2025. No company, investor or adviser is named."
+}

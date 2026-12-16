@@ -1,0 +1,121 @@
+{
+  "month": "2026-10",
+  "title": "October 2026: the first month this year with less capital than a year before",
+  "accent": "less capital than a year before",
+  "dek": "Capital fell 23% on October 2025 as the number of mega rounds dropped to eight. With fewer large cheques, the market looked more like its everyday self: busy at the small end, thin at the top.",
+  "summary": [
+    "Equity rounds raised <strong>5.33bn euros</strong>, <strong>down 23%</strong> on October 2025, from <strong>278 rounds</strong>, 17% fewer.",
+    "Only <strong>eight mega rounds</strong> closed, against 12 a year before, taking <strong>53%</strong> of capital, the lowest share of the period.",
+    "The UK raised <strong>2.23bn euros</strong> from 72 rounds; Spain was second with <strong>0.67bn</strong>.",
+    "Exits fell to <strong>38</strong> from 65; <strong>15 (39%)</strong> went to foreign buyers."
+  ],
+  "kpis": [
+    {
+      "value": "5.33bn",
+      "label": "euros of equity raised"
+    },
+    {
+      "value": "-23%",
+      "label": "capital on October 2025"
+    },
+    {
+      "value": "8",
+      "label": "mega rounds, against 12"
+    },
+    {
+      "value": "38",
+      "label": "completed exits"
+    }
+  ],
+  "cover": {
+    "headline": "The large cheques pause",
+    "accent": "pause",
+    "sub": "European growth funding, October 2026 against October 2025.",
+    "visual": {
+      "type": "split",
+      "cells": [
+        {
+          "value": "-23%",
+          "label": "capital on October 2025"
+        },
+        {
+          "value": "8",
+          "label": "mega rounds, against 12 a year before"
+        }
+      ]
+    }
+  },
+  "intro": [
+    "After six months of capital running well ahead of 2025, October 2026 broke the run. European growth companies raised 5.33bn euros in equity, 23% less than in October 2025, from 278 rounds, 17% fewer.",
+    "The cause was at the top of the market. Only eight rounds of 100m euros or more closed, against 12 a year before."
+  ],
+  "sections": {
+    "market": {
+      "title": "Capital: what the market looks like without the big rounds",
+      "paras": [
+        "Mega rounds took 53% of October's capital, the lowest share of the period, against 75% in September. Below them, the market was steady: 90 seed and pre-seed rounds, close to the monthly norm.",
+        "October is a useful control. When the largest cheques thin out, total capital falls back below last year, and the falling round count, now down in every month of the period, becomes the main story. The growth in capital through 2026 depends on a small number of very large raises."
+      ]
+    },
+    "intel": {
+      "title": "Where the money went",
+      "paras": [
+        "The UK raised 2.23bn euros from 72 rounds, its highest round count of the period. Spain was second, with 0.67bn from 21 rounds, then France with 0.65bn from 29 and Sweden with 0.61bn from 14. Germany, which led in June and July, was not in the top four.",
+        "Healthtech led sectors with 1.19bn euros from 30 rounds, ahead of AI with 0.93bn from 34 and fintech with 0.83bn from 22. Software ran 68 rounds for 0.76bn euros, and five legaltech rounds raised 0.51bn between them."
+      ],
+      "blocks": [
+        {
+          "table": {
+            "head": [
+              "Country",
+              "Capital",
+              "Rounds",
+              "Share of capital"
+            ],
+            "rows": [
+              [
+                "UK",
+                "2.23bn",
+                "72",
+                "42%"
+              ],
+              [
+                "Spain",
+                "0.67bn",
+                "21",
+                "13%"
+              ],
+              [
+                "France",
+                "0.65bn",
+                "29",
+                "12%"
+              ],
+              [
+                "Sweden",
+                "0.61bn",
+                "14",
+                "11%"
+              ]
+            ],
+            "source": "Source: StrategyAI funding data. October 2026, equity rounds."
+          }
+        }
+      ]
+    },
+    "signal": {
+      "title": "Exits: steady at a lower level",
+      "paras": [
+        "StrategyAI recorded 38 completed exits in October, down 42% on a year before. The UK and Germany had 5 each, Switzerland 3.",
+        "Fifteen of the 38, 39%, went to a foreign buyer, in line with the third quarter. The exit market had settled at around 40 a month, well below 2025, with most buyers local."
+      ]
+    }
+  },
+  "outlook": {
+    "title": "What came next",
+    "paras": [
+      "November reversed October sharply: 10.46bn euros raised, the largest month of the period, with 83% of it in mega rounds and most of it in the UK."
+    ]
+  },
+  "method": "Written in December 2026 from StrategyAI's records of growth funding and exits for October 2026, before the daily desk began. Capital and rounds count equity rounds only; debt facilities and grants are left out. A mega round is one of 100m euros or more. Exits are completed acquisitions and mergers of growth companies as recorded; the latest months fill in as late deals are reported, so their exit counts are likely to rise. Year-on-year comparisons are with the same period of 2025. No company, investor or adviser is named."
+}

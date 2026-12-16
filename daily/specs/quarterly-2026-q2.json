@@ -1,0 +1,133 @@
+{
+  "quarter": "2026-Q2",
+  "title": "Q2 2026: two-thirds more capital, a tenth fewer rounds",
+  "accent": "two-thirds more capital",
+  "dek": "Europe's growth companies raised 20.09bn euros in equity in the second quarter, 68% more than a year before, from 11% fewer rounds. Exits fell by a third, and two in three went to foreign buyers.",
+  "summary": [
+    "Equity rounds raised <strong>20.09bn euros</strong>, <strong>up 68%</strong> on the second quarter of 2025, from <strong>844 rounds</strong>, <strong>11% fewer</strong>.",
+    "<strong>31 mega rounds</strong> closed, against 20 a year before.",
+    "The UK raised <strong>8.25bn euros</strong>, 41% of the total, from 199 rounds. Germany ran 129 rounds for <strong>3.40bn</strong>.",
+    "Exits fell to <strong>114</strong> from 168, down 32%; <strong>75 (66%)</strong> went to a buyer from another country."
+  ],
+  "kpis": [
+    {
+      "value": "20.09bn",
+      "label": "euros of equity raised"
+    },
+    {
+      "value": "+68%",
+      "label": "capital on Q2 2025"
+    },
+    {
+      "value": "844",
+      "label": "equity rounds, 11% fewer"
+    },
+    {
+      "value": "114",
+      "label": "completed exits"
+    }
+  ],
+  "cover": {
+    "headline": "More money, fewer deals",
+    "accent": "fewer deals",
+    "sub": "European growth funding, second quarter of 2026 against 2025.",
+    "visual": {
+      "type": "split",
+      "cells": [
+        {
+          "value": "+68%",
+          "label": "capital on Q2 2025"
+        },
+        {
+          "value": "-11%",
+          "label": "rounds on Q2 2025"
+        }
+      ]
+    }
+  },
+  "intro": [
+    "The second quarter of 2026 set the pattern for the year. European growth companies raised 20.09bn euros in equity, 68% more than in the second quarter of 2025, from 844 rounds, 11% fewer. Completed exits fell by a third.",
+    "More money, fewer deals, and the money concentrated in a small number of very large rounds: that is the quarter in one line, and it is the shape the rest of 2026 kept."
+  ],
+  "sections": {
+    "market": {
+      "title": "Capital: concentration, not recovery",
+      "paras": [
+        "Thirty-one rounds of 100m euros or more closed in the quarter, against 20 a year before. In each of the three months, mega rounds took more than half of all capital: 54% in April, 64% in May and 68% in June.",
+        "Rounds fell in every month, by 5% in April, 20% in May and 7% in June. A market where capital rises and rounds fall is not recovering evenly. It is concentrating, and the companies outside the concentration face longer gaps between raises."
+      ]
+    },
+    "intel": {
+      "title": "Where the money went",
+      "paras": [
+        "The UK raised 8.25bn euros from 199 rounds, 41% of the total, most of it in a single month: 4.91bn in May. Germany ran 129 rounds for 3.40bn euros, and in June raised more than the UK for the first time in the period. France raised 1.76bn from 72 rounds, Sweden 1.49bn from 39, Belgium 1.01bn from 23 and Spain 0.88bn from 74.",
+        "By sector, AI raised 3.18bn euros, healthtech 2.72bn, software 2.45bn from the most rounds (196), and fintech 2.26bn. Cleantech raised 1.49bn from 31 rounds and robotics 1.48bn from just 14: the first sign of the hard-tech theme that grew through the year."
+      ],
+      "blocks": [
+        {
+          "table": {
+            "head": [
+              "Country",
+              "Capital",
+              "Rounds",
+              "Share of capital"
+            ],
+            "rows": [
+              [
+                "UK",
+                "8.25bn",
+                "199",
+                "41%"
+              ],
+              [
+                "Germany",
+                "3.40bn",
+                "129",
+                "17%"
+              ],
+              [
+                "France",
+                "1.76bn",
+                "72",
+                "9%"
+              ],
+              [
+                "Sweden",
+                "1.49bn",
+                "39",
+                "7%"
+              ],
+              [
+                "Belgium",
+                "1.01bn",
+                "23",
+                "5%"
+              ],
+              [
+                "Spain",
+                "0.88bn",
+                "74",
+                "4%"
+              ]
+            ],
+            "source": "Source: StrategyAI funding data. Second quarter of 2026, equity rounds."
+          }
+        }
+      ]
+    },
+    "signal": {
+      "title": "Exits: fewer, and mostly cross-border",
+      "paras": [
+        "StrategyAI recorded 114 completed exits in the quarter, against 168 a year before, a fall of 32%. Germany sold the most companies, leading in every month, with 14 in May alone.",
+        "Two-thirds of the quarter's exits, 75 of 114, went to a buyer from another country. In a thinner market, cross-border buyers were doing most of the buying, which put cross-border diligence and integration at the centre of the deal work."
+      ]
+    }
+  },
+  "outlook": {
+    "title": "What came next",
+    "paras": [
+      "The third quarter kept capital ahead of 2025, by 26%, but the fall in rounds deepened to 21%, exits fell 45%, and the cross-border share of exits dropped from two-thirds to under two-fifths."
+    ]
+  },
+  "method": "Written in December 2026 from StrategyAI's records of growth funding and exits for the second quarter of 2026, before the daily desk began. Capital and rounds count equity rounds only; debt facilities and grants are left out. A mega round is one of 100m euros or more. Exits are completed acquisitions and mergers of growth companies as recorded; the latest months fill in as late deals are reported, so their exit counts are likely to rise. Year-on-year comparisons are with the same period of 2025. No company, investor or adviser is named."
+}

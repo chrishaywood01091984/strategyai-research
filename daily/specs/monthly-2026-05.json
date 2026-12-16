@@ -1,0 +1,121 @@
+{
+  "month": "2026-05",
+  "title": "May 2026: the UK took two-thirds of Europe's growth capital",
+  "accent": "two-thirds of Europe's growth capital",
+  "dek": "Capital was up 65% on a year before while rounds fell by a fifth. Almost all of the increase landed in one country, and most of it in a dozen very large rounds.",
+  "summary": [
+    "Equity rounds raised <strong>7.24bn euros</strong>, <strong>up 65%</strong> on May 2025, from <strong>260 rounds</strong>, <strong>20% fewer</strong>.",
+    "The UK raised <strong>4.91bn euros</strong>, <strong>68% of the European total</strong>, from 67 rounds.",
+    "<strong>Twelve mega rounds</strong> took <strong>64%</strong> of the month's capital. Healthtech led sectors with <strong>2.03bn euros</strong>.",
+    "Exits fell to <strong>40</strong> from 58; Germany had <strong>14</strong> of them, and <strong>70%</strong> went to foreign buyers."
+  ],
+  "kpis": [
+    {
+      "value": "7.24bn",
+      "label": "euros of equity raised"
+    },
+    {
+      "value": "68%",
+      "label": "of it raised in the UK"
+    },
+    {
+      "value": "260",
+      "label": "equity rounds, 20% fewer"
+    },
+    {
+      "value": "40",
+      "label": "completed exits"
+    }
+  ],
+  "cover": {
+    "headline": "One country, most of the money",
+    "accent": "most of the money",
+    "sub": "European growth funding, May 2026.",
+    "visual": {
+      "type": "split",
+      "cells": [
+        {
+          "value": "68%",
+          "label": "of Europe's growth capital raised in the UK"
+        },
+        {
+          "value": "+65%",
+          "label": "capital on May 2025"
+        }
+      ]
+    }
+  },
+  "intro": [
+    "In May 2026 European growth companies raised 7.24bn euros in equity, 65% more than in May 2025, while the number of rounds fell by a fifth, from 326 to 260. The headline is growth. The detail is that one country accounted for most of it.",
+    "UK companies raised 4.91bn euros, 68% of the total. Take the UK out and the rest of Europe raised about 2.3bn euros in the month, a much quieter picture."
+  ],
+  "sections": {
+    "market": {
+      "title": "Capital: concentration deepens",
+      "paras": [
+        "Twelve rounds of 100m euros or more closed in May, against nine a year before, and together they took 64% of the month's capital. The number of rounds fell faster than in April, down 20%, and only 61 were at seed or pre-seed.",
+        "This is the clearest month of the spring for the pattern that defines 2026: more capital, fewer rounds, and the gap filled by very large cheques. For advisers, the post-raise work, from scaling the finance function to building an operating model fit for a much larger business, clusters in a small number of companies."
+      ]
+    },
+    "intel": {
+      "title": "Where the money went",
+      "paras": [
+        "After the UK, the next largest totals were small: Germany raised 0.57bn euros from 39 rounds, France 0.38bn from 26 and the Netherlands 0.28bn from 9. Germany again ran far more rounds than its capital suggests, a market of many mid-sized and early raises.",
+        "By sector, healthtech led with 2.03bn euros from 32 rounds, followed by AI with 1.47bn from 37 and fintech with 1.20bn from 19. Software ran 60 rounds for 0.62bn euros. The large cheques went to healthtech and AI; the volume stayed in software."
+      ],
+      "blocks": [
+        {
+          "table": {
+            "head": [
+              "Country",
+              "Capital",
+              "Rounds",
+              "Share of capital"
+            ],
+            "rows": [
+              [
+                "UK",
+                "4.91bn",
+                "67",
+                "68%"
+              ],
+              [
+                "Germany",
+                "0.57bn",
+                "39",
+                "8%"
+              ],
+              [
+                "France",
+                "0.38bn",
+                "26",
+                "5%"
+              ],
+              [
+                "Netherlands",
+                "0.28bn",
+                "9",
+                "4%"
+              ]
+            ],
+            "source": "Source: StrategyAI funding data. May 2026, equity rounds."
+          }
+        }
+      ]
+    },
+    "signal": {
+      "title": "Exits: Germany sells, buyers come from abroad",
+      "paras": [
+        "StrategyAI recorded 40 completed exits in May, down 31% on May 2025. Germany had 14 of them, more than a third of the total, while the UK had 4. The country that raised the least relative to its round count sold the most companies.",
+        "Seven in ten exits, 28 of 40, went to a buyer from another country. As in April, the buyers active in a thinner market were mostly crossing a border to buy."
+      ]
+    }
+  },
+  "outlook": {
+    "title": "What came next",
+    "paras": [
+      "June kept capital high, at 7.80bn euros, but the leadership changed: German companies out-raised UK ones for the first time in the period, led by robotics, space and defence."
+    ]
+  },
+  "method": "Written in December 2026 from StrategyAI's records of growth funding and exits for May 2026, before the daily desk began. Capital and rounds count equity rounds only; debt facilities and grants are left out. A mega round is one of 100m euros or more. Exits are completed acquisitions and mergers of growth companies as recorded; the latest months fill in as late deals are reported, so their exit counts are likely to rise. Year-on-year comparisons are with the same period of 2025. No company, investor or adviser is named."
+}

@@ -1,0 +1,121 @@
+{
+  "month": "2026-08",
+  "title": "August 2026: a quiet month that still beat last August on capital",
+  "accent": "still beat last August",
+  "dek": "The summer lull cut rounds to 157, but capital was 35% above August 2025. Nine mega rounds in a quiet month show how far the market had shifted towards large cheques.",
+  "summary": [
+    "Equity rounds raised <strong>3.09bn euros</strong>, <strong>up 35%</strong> on August 2025, from <strong>157 rounds</strong>, 16% fewer.",
+    "<strong>Nine mega rounds</strong>, against five a year before, took <strong>60%</strong> of the month's capital.",
+    "The UK raised <strong>1.40bn euros</strong> from 47 rounds, <strong>45% of the total</strong>; Sweden ran 18 rounds.",
+    "Exits fell to <strong>35</strong> from 66; <strong>16 (46%)</strong> went to foreign buyers."
+  ],
+  "kpis": [
+    {
+      "value": "3.09bn",
+      "label": "euros of equity raised"
+    },
+    {
+      "value": "157",
+      "label": "equity rounds, the year's low"
+    },
+    {
+      "value": "9",
+      "label": "mega rounds, against 5"
+    },
+    {
+      "value": "35",
+      "label": "completed exits"
+    }
+  ],
+  "cover": {
+    "headline": "Quiet, but not small",
+    "accent": "not small",
+    "sub": "European growth funding, August 2026 against August 2025.",
+    "visual": {
+      "type": "split",
+      "cells": [
+        {
+          "value": "+35%",
+          "label": "capital on August 2025"
+        },
+        {
+          "value": "-16%",
+          "label": "rounds on August 2025"
+        }
+      ]
+    }
+  },
+  "intro": [
+    "August is always the quietest month in European growth funding, and 2026 was no exception: 157 equity rounds, the lowest count of the year. Yet the month still raised 3.09bn euros, 35% more than August 2025.",
+    "What a quiet month shows clearly is the shape of the market underneath. Nine rounds of 100m euros or more closed in August, nearly twice as many as a year before."
+  ],
+  "sections": {
+    "market": {
+      "title": "Capital: the floor has risen",
+      "paras": [
+        "The nine mega rounds took 60% of the month's capital. Only 47 seed and pre-seed rounds closed, the fewest of the period, as early-stage investors took their usual summer pause. The large rounds did not pause.",
+        "That is the point to take from August. Large raises are now arriving whatever the season, which means the companies taking them, and the post-raise work they generate, are no longer clustered in the busy months."
+      ]
+    },
+    "intel": {
+      "title": "Where the money went",
+      "paras": [
+        "The UK raised 1.40bn euros from 47 rounds, 45% of the total, its usual lead restored after two months behind Germany. Sweden was second with 0.40bn from 18 rounds, then Spain with 0.38bn from 8 and Switzerland with 0.22bn from 9. Germany ran 22 rounds.",
+        "AI again led sectors, with 0.68bn euros from 22 rounds. Software raised 0.49bn from 32 and fintech 0.33bn from 13. Two semiconductor rounds raised 0.28bn euros between them, a reminder of how few deals now set a sector's monthly total."
+      ],
+      "blocks": [
+        {
+          "table": {
+            "head": [
+              "Country",
+              "Capital",
+              "Rounds",
+              "Share of capital"
+            ],
+            "rows": [
+              [
+                "UK",
+                "1.40bn",
+                "47",
+                "45%"
+              ],
+              [
+                "Sweden",
+                "0.40bn",
+                "18",
+                "13%"
+              ],
+              [
+                "Spain",
+                "0.38bn",
+                "8",
+                "12%"
+              ],
+              [
+                "Switzerland",
+                "0.22bn",
+                "9",
+                "7%"
+              ]
+            ],
+            "source": "Source: StrategyAI funding data. August 2026, equity rounds."
+          }
+        }
+      ]
+    },
+    "signal": {
+      "title": "Exits: half of last year",
+      "paras": [
+        "StrategyAI recorded 35 completed exits in August, against 66 in August 2025, a fall of 47%. Germany had 4, and Switzerland and the UK 3 each.",
+        "Sixteen of the 35, 46%, went to a foreign buyer, higher than July but well below the two-thirds of the spring. The shift towards domestic buyers was holding."
+      ]
+    }
+  },
+  "outlook": {
+    "title": "What came next",
+    "paras": [
+      "September brought the largest capital total of the year to that point, 9.05bn euros, and a new leader: France, carried by AI."
+    ]
+  },
+  "method": "Written in December 2026 from StrategyAI's records of growth funding and exits for August 2026, before the daily desk began. Capital and rounds count equity rounds only; debt facilities and grants are left out. A mega round is one of 100m euros or more. Exits are completed acquisitions and mergers of growth companies as recorded; the latest months fill in as late deals are reported, so their exit counts are likely to rise. Year-on-year comparisons are with the same period of 2025. No company, investor or adviser is named."
+}

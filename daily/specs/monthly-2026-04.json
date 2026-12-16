@@ -1,0 +1,121 @@
+{
+  "month": "2026-04",
+  "title": "April 2026: the money came back before the deals did",
+  "accent": "before the deals did",
+  "dek": "Growth capital across Europe was 75% higher than a year before, on slightly fewer rounds. Exits went the other way. April set the pattern the rest of the year would follow.",
+  "summary": [
+    "Equity rounds raised <strong>5.05bn euros</strong>, <strong>up 75%</strong> on April 2025, from <strong>295 rounds</strong>, 5% fewer.",
+    "<strong>Five mega rounds</strong> of 100m euros or more, against two a year before, carried <strong>54%</strong> of the month's capital.",
+    "The UK raised <strong>1.89bn euros</strong> from 70 rounds; Sweden raised <strong>1.31bn from just 10</strong>.",
+    "Completed exits fell to <strong>35</strong> from 57 a year earlier, and <strong>23 of them (66%)</strong> went to a buyer from another country."
+  ],
+  "kpis": [
+    {
+      "value": "5.05bn",
+      "label": "euros of equity raised"
+    },
+    {
+      "value": "+75%",
+      "label": "capital on April 2025"
+    },
+    {
+      "value": "295",
+      "label": "equity rounds, 5% fewer"
+    },
+    {
+      "value": "35",
+      "label": "completed exits"
+    }
+  ],
+  "cover": {
+    "headline": "More money, fewer deals",
+    "accent": "fewer deals",
+    "sub": "European growth funding, April 2026 against April 2025.",
+    "visual": {
+      "type": "split",
+      "cells": [
+        {
+          "value": "+75%",
+          "label": "capital on April 2025"
+        },
+        {
+          "value": "-5%",
+          "label": "rounds on April 2025"
+        }
+      ]
+    }
+  },
+  "intro": [
+    "April 2026 looks, at first glance, like a recovery. European growth companies raised 5.05bn euros in equity, three-quarters more than in April 2025. But the number of rounds fell slightly, from 309 to 295, and completed exits fell by more than a third. More money went into the market; fewer companies changed hands.",
+    "That split, between rising capital on one side and fewer deals on the other, is the thread that runs through every month since. April is where it first shows clearly."
+  ],
+  "sections": {
+    "market": {
+      "title": "Capital: a few large cheques",
+      "paras": [
+        "The rise in capital came from the top of the market. Five rounds of 100m euros or more closed in April, against two a year before, and between them they took 54% of the month's equity. Below that level the market was busy but small: 92 of the 295 rounds were seed or pre-seed.",
+        "Read together, the figures describe concentration rather than a broad recovery. Investors were writing larger cheques to fewer companies, and the median company raising money in April was not raising more than it would have a year earlier."
+      ]
+    },
+    "intel": {
+      "title": "Where the money went",
+      "paras": [
+        "The UK led with 1.89bn euros across 70 rounds, as it does in most months. The surprise was Sweden: 1.31bn euros from just 10 rounds, the second-largest total in Europe, almost all of it from a handful of large raises. Germany ran 47 rounds, more than any country but the UK, yet raised only 0.40bn euros. Turkey, with 0.31bn from 11 rounds, made the top four.",
+        "By sector, cleantech took 1.27bn euros from 10 rounds and AI 1.20bn from 29. Software ran the most rounds, 60, but raised only 0.30bn euros. The money followed capital-hungry, large-ticket themes; the volume stayed in smaller software raises."
+      ],
+      "blocks": [
+        {
+          "table": {
+            "head": [
+              "Country",
+              "Capital",
+              "Rounds",
+              "Share of capital"
+            ],
+            "rows": [
+              [
+                "UK",
+                "1.89bn",
+                "70",
+                "37%"
+              ],
+              [
+                "Sweden",
+                "1.31bn",
+                "10",
+                "26%"
+              ],
+              [
+                "Germany",
+                "0.40bn",
+                "47",
+                "8%"
+              ],
+              [
+                "Turkey",
+                "0.31bn",
+                "11",
+                "6%"
+              ]
+            ],
+            "source": "Source: StrategyAI funding data. April 2026, equity rounds."
+          }
+        }
+      ]
+    },
+    "signal": {
+      "title": "Exits: fewer, and mostly cross-border",
+      "paras": [
+        "StrategyAI recorded 35 completed exits of growth companies in April, against 57 in April 2025, a fall of 39%. Germany had the most, with 7, ahead of France with 5 and the UK with 4.",
+        "Two-thirds of those exits, 23 of 35, went to a buyer based in another country. Cross-border buyers were doing most of the buying in a thinner market, which puts integration and cross-border diligence at the centre of the work that did happen."
+      ]
+    }
+  },
+  "outlook": {
+    "title": "What came next",
+    "paras": [
+      "May followed the same path at a larger scale: capital rose to 7.24bn euros, 65% up on May 2025, while rounds fell 20%. The concentration April hinted at became the defining feature of the spring."
+    ]
+  },
+  "method": "Written in December 2026 from StrategyAI's records of growth funding and exits for April 2026, before the daily desk began. Capital and rounds count equity rounds only; debt facilities and grants are left out. A mega round is one of 100m euros or more. Exits are completed acquisitions and mergers of growth companies as recorded; the latest months fill in as late deals are reported, so their exit counts are likely to rise. Year-on-year comparisons are with the same period of 2025. No company, investor or adviser is named."
+}

@@ -1,0 +1,121 @@
+{
+  "month": "2026-06",
+  "title": "June 2026: Germany out-raised the UK, and hard tech led the way",
+  "accent": "Germany out-raised the UK",
+  "dek": "Capital was two-thirds higher than a year before. For the first time in the period, German companies raised more than UK ones, with robotics, space and defence among the leading sectors.",
+  "summary": [
+    "Equity rounds raised <strong>7.80bn euros</strong>, <strong>up 67%</strong> on June 2025, from <strong>289 rounds</strong>, 7% fewer.",
+    "Germany raised <strong>2.43bn euros</strong> from 43 rounds, ahead of the UK's <strong>1.45bn</strong> from 62.",
+    "Robotics raised <strong>1.31bn euros from 5 rounds</strong>; space and defence together raised <strong>1.33bn</strong>.",
+    "<strong>Fourteen mega rounds</strong> took <strong>68%</strong> of capital. Exits fell to <strong>39</strong> from 53."
+  ],
+  "kpis": [
+    {
+      "value": "7.80bn",
+      "label": "euros of equity raised"
+    },
+    {
+      "value": "+67%",
+      "label": "capital on June 2025"
+    },
+    {
+      "value": "2.43bn",
+      "label": "raised in Germany, the most of any country"
+    },
+    {
+      "value": "39",
+      "label": "completed exits"
+    }
+  ],
+  "cover": {
+    "headline": "Germany takes the lead",
+    "accent": "takes the lead",
+    "sub": "European growth funding, June 2026.",
+    "visual": {
+      "type": "split",
+      "cells": [
+        {
+          "value": "2.43bn",
+          "label": "euros raised in Germany"
+        },
+        {
+          "value": "1.45bn",
+          "label": "euros raised in the UK"
+        }
+      ]
+    }
+  },
+  "intro": [
+    "June 2026 closed the second quarter with 7.80bn euros of equity raised across Europe, 67% more than June 2025, from 289 rounds, 7% fewer. The pattern of the spring held. What changed was where the money went.",
+    "German growth companies raised 2.43bn euros, more than the UK's 1.45bn, and the sectors that led were not software but robotics, space and defence."
+  ],
+  "sections": {
+    "market": {
+      "title": "Capital: still concentrated",
+      "paras": [
+        "Fourteen rounds of 100m euros or more closed in June, against nine a year before, and they took 68% of the month's capital. The fall in round numbers was smaller than in May, and 86 rounds were at seed or pre-seed, so the early end of the market held up.",
+        "Across the quarter, the result was 20.09bn euros raised from 844 rounds: two-thirds more money than the second quarter of 2025 on a tenth fewer rounds."
+      ]
+    },
+    "intel": {
+      "title": "Where the money went: hard tech",
+      "paras": [
+        "Germany's 2.43bn euros came from 43 rounds, an average far above its usual pattern of many smaller raises. France raised 1.12bn from 25 rounds and Belgium 0.90bn from 9, while the UK, with 62 rounds, raised 1.45bn.",
+        "The sector mix explains much of it. Software still ran the most rounds, 76, raising 1.52bn euros. But robotics raised 1.31bn from only 5 rounds, space 0.78bn from 9 and defence 0.55bn from 9. Hard tech, which needs large cheques and long programmes, was where the biggest money went in June, and it is a theme continental Europe leads."
+      ],
+      "blocks": [
+        {
+          "table": {
+            "head": [
+              "Country",
+              "Capital",
+              "Rounds",
+              "Share of capital"
+            ],
+            "rows": [
+              [
+                "Germany",
+                "2.43bn",
+                "43",
+                "31%"
+              ],
+              [
+                "UK",
+                "1.45bn",
+                "62",
+                "19%"
+              ],
+              [
+                "France",
+                "1.12bn",
+                "25",
+                "14%"
+              ],
+              [
+                "Belgium",
+                "0.90bn",
+                "9",
+                "12%"
+              ]
+            ],
+            "source": "Source: StrategyAI funding data. June 2026, equity rounds."
+          }
+        }
+      ]
+    },
+    "signal": {
+      "title": "Exits: steady, and still cross-border",
+      "paras": [
+        "StrategyAI recorded 39 completed exits in June, down 26% on June 2025, the smallest year-on-year fall of the spring. Germany again had the most, with 7, ahead of the UK with 5 and France with 4.",
+        "Twenty-four of the 39 exits, 62%, went to a foreign buyer. Across the second quarter, two-thirds of exits crossed a border, a share that was about to change."
+      ]
+    }
+  },
+  "outlook": {
+    "title": "What came next",
+    "paras": [
+      "In July the number of rounds fell by a quarter on the year before and exits turned sharply domestic: only a third went to foreign buyers. Germany stayed ahead of the UK on capital."
+    ]
+  },
+  "method": "Written in December 2026 from StrategyAI's records of growth funding and exits for June 2026, before the daily desk began. Capital and rounds count equity rounds only; debt facilities and grants are left out. A mega round is one of 100m euros or more. Exits are completed acquisitions and mergers of growth companies as recorded; the latest months fill in as late deals are reported, so their exit counts are likely to rise. Year-on-year comparisons are with the same period of 2025. No company, investor or adviser is named."
+}

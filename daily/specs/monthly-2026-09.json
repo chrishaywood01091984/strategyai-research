@@ -1,0 +1,121 @@
+{
+  "month": "2026-09",
+  "title": "September 2026: France led Europe's growth capital, on the back of AI",
+  "accent": "France led Europe's growth capital",
+  "dek": "The busiest month of the year to that point, with 9.05bn euros raised. French companies raised more than any other country, and AI took 42% of all the money.",
+  "summary": [
+    "Equity rounds raised <strong>9.05bn euros</strong>, <strong>up 24%</strong> on September 2025, from <strong>293 rounds</strong>, 19% fewer.",
+    "France raised <strong>3.37bn euros</strong> from 28 rounds, more than twice the UK's <strong>1.39bn</strong> from 61.",
+    "AI raised <strong>3.80bn euros</strong>, <strong>42% of the month's capital</strong>. <strong>Seventeen mega rounds</strong> took 75%.",
+    "Exits fell to <strong>40</strong> from 74; <strong>16 (40%)</strong> went to foreign buyers."
+  ],
+  "kpis": [
+    {
+      "value": "9.05bn",
+      "label": "euros of equity raised"
+    },
+    {
+      "value": "42%",
+      "label": "of it into AI"
+    },
+    {
+      "value": "17",
+      "label": "mega rounds, against 13"
+    },
+    {
+      "value": "40",
+      "label": "completed exits"
+    }
+  ],
+  "cover": {
+    "headline": "France, and AI",
+    "accent": "and AI",
+    "sub": "European growth funding, September 2026.",
+    "visual": {
+      "type": "split",
+      "cells": [
+        {
+          "value": "3.37bn",
+          "label": "euros raised in France, the most of any country"
+        },
+        {
+          "value": "3.80bn",
+          "label": "euros raised by AI companies"
+        }
+      ]
+    }
+  },
+  "intro": [
+    "September 2026 was the largest month for European growth capital up to that point in the year: 9.05bn euros of equity, 24% more than September 2025, from 293 rounds, 19% fewer. It closed a third quarter that raised 19.01bn euros from 706 rounds.",
+    "Two things stood out. French companies raised more than any other country, and AI companies took 42% of all the capital raised."
+  ],
+  "sections": {
+    "market": {
+      "title": "Capital: the most concentrated month yet",
+      "paras": [
+        "Seventeen rounds of 100m euros or more closed in September, against 13 a year before, and they took 75% of the month's capital, the highest share of the period so far. The rest of the market was active, with 92 seed and pre-seed rounds, but small.",
+        "When three-quarters of a month's money goes into seventeen rounds, the monthly total says more about a handful of companies than about the market. The useful reading is in the round count, down a fifth, and in where the large cheques landed."
+      ]
+    },
+    "intel": {
+      "title": "Where the money went: France and AI",
+      "paras": [
+        "France raised 3.37bn euros from 28 rounds, more than twice the UK's 1.39bn from 61. Germany raised 0.94bn from 44 and the Netherlands 0.73bn from 10. It was the only month in the period in which France led.",
+        "AI raised 3.80bn euros from 33 rounds. Space raised 0.73bn from 8, healthtech 0.69bn from 34 and fintech 0.65bn from 31. Software ran the most rounds, 65, for 0.53bn euros. Across the third quarter, AI raised 6.29bn euros, a third of all growth capital."
+      ],
+      "blocks": [
+        {
+          "table": {
+            "head": [
+              "Country",
+              "Capital",
+              "Rounds",
+              "Share of capital"
+            ],
+            "rows": [
+              [
+                "France",
+                "3.37bn",
+                "28",
+                "37%"
+              ],
+              [
+                "UK",
+                "1.39bn",
+                "61",
+                "15%"
+              ],
+              [
+                "Germany",
+                "0.94bn",
+                "44",
+                "10%"
+              ],
+              [
+                "Netherlands",
+                "0.73bn",
+                "10",
+                "8%"
+              ]
+            ],
+            "source": "Source: StrategyAI funding data. September 2026, equity rounds."
+          }
+        }
+      ]
+    },
+    "signal": {
+      "title": "Exits: the quarter's fall",
+      "paras": [
+        "StrategyAI recorded 40 completed exits in September, down 46% on a year before. Germany had 7, France 4. Across the third quarter there were 122 exits against 222 a year earlier, a fall of 45%.",
+        "Sixteen of September's 40 exits, 40%, went to a foreign buyer. Over the quarter the share was 39%, against 66% in the second quarter: the clearest change in the deal market this year."
+      ]
+    }
+  },
+  "outlook": {
+    "title": "What came next",
+    "paras": [
+      "October was the first month of the year in which capital fell below the same month of 2025, down 23%, with only eight mega rounds. The run of large cheques paused before returning in November."
+    ]
+  },
+  "method": "Written in December 2026 from StrategyAI's records of growth funding and exits for September 2026, before the daily desk began. Capital and rounds count equity rounds only; debt facilities and grants are left out. A mega round is one of 100m euros or more. Exits are completed acquisitions and mergers of growth companies as recorded; the latest months fill in as late deals are reported, so their exit counts are likely to rise. Year-on-year comparisons are with the same period of 2025. No company, investor or adviser is named."
+}
