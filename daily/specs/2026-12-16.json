@@ -1,0 +1,510 @@
+{
+  "date": "2026-12-16",
+  "articles": [
+    {
+      "track": "market",
+      "slug": "2026-12-16-market-energy-capital-concentrates",
+      "title": "Energy growth capital rose by a third on a third fewer rounds",
+      "accent": "a third fewer rounds",
+      "dek": "European energy and utilities companies raised 34% more over the last two quarters than the two before, across 31% fewer rounds. The average cheque nearly doubled. Nearly half the sector is now overdue to raise.",
+      "description": "Energy and utilities growth capital in Europe rose 34% to 3.47bn euros over the last two quarters while rounds fell from 182 to 126. The average round nearly doubled and 48% of active companies are overdue to raise. What concentration means for advisers.",
+      "sectors": [
+        "Energy & Infrastructure"
+      ],
+      "region": "Europe",
+      "cover": {
+        "headline": "Bigger cheques, fewer winners",
+        "accent": "fewer winners",
+        "sub": "Change in the average growth round, last two quarters against the two before.",
+        "alt": "Bar chart of the change in average growth round size by sector: Energy and utilities up 94%, Financial services up 61%, TMT up 51%, Healthcare up 40%, with a line marking Europe at 31%.",
+        "visual": {
+          "type": "bars",
+          "title": "Average round, change",
+          "unit": "%",
+          "line": {
+            "value": 31,
+            "label": "Europe 31%"
+          },
+          "rows": [
+            {
+              "label": "Energy",
+              "value": 94,
+              "hi": true
+            },
+            {
+              "label": "Fin. services",
+              "value": 61
+            },
+            {
+              "label": "TMT",
+              "value": 51
+            },
+            {
+              "label": "Healthcare",
+              "value": 40
+            }
+          ]
+        },
+        "layout": "split"
+      },
+      "tldr": [
+        "European energy and utilities growth companies raised <strong>3.47bn euros</strong> over the last two quarters, <strong>34% more</strong> than the 2.58bn of the two quarters before.",
+        "They did it across <strong>126 rounds</strong>, down from 182: <strong>31% fewer</strong>, against a 9% fall across Europe.",
+        "The average round nearly doubled, from <strong>14.2m to 27.5m euros</strong>, the sharpest rise of any major sector.",
+        "<strong>597 of 1,250</strong> active energy companies (48%) are overdue to raise, against 40% across Europe. Capital is choosing winners, and the rest are waiting."
+      ],
+      "body": [
+        {
+          "p": "Across Europe, growth capital is up. Companies tracked by StrategyAI raised 39.09bn euros over the last two quarters, 20% more than the 32.59bn of the two quarters before, on 9% fewer rounds. More money on fewer deals is the pattern of a market concentrating. In energy and utilities, that pattern is at its most extreme."
+        },
+        {
+          "p": "Energy and utilities growth companies raised 3.47bn euros over the last two quarters, up 34% on the 2.58bn before. The number of rounds fell from 182 to 126, a drop of 31%. No other major sector lost so many rounds while raising so much more. The average energy round went from 14.2m euros to 27.5m, an increase of 94%."
+        },
+        {
+          "chart": {
+            "type": "bars",
+            "title": "Change in the average growth round, by sector",
+            "sub": "LAST TWO QUARTERS AGAINST THE TWO BEFORE",
+            "data": {
+              "unit": "%",
+              "rows": [
+                {
+                  "label": "Energy & Utilities (14.2m to 27.5m)",
+                  "value": 94,
+                  "hi": true
+                },
+                {
+                  "label": "Financial Services (15.9m to 25.5m)",
+                  "value": 61
+                },
+                {
+                  "label": "TMT (17.4m to 26.3m)",
+                  "value": 51
+                },
+                {
+                  "label": "Healthcare (17.4m to 24.4m)",
+                  "value": 40
+                },
+                {
+                  "label": "Europe (19.4m to 25.4m)",
+                  "value": 31
+                },
+                {
+                  "label": "Business Services (11.5m to 11.8m)",
+                  "value": 3
+                }
+              ]
+            },
+            "source": "Source: StrategyAI market view. Average round is capital raised divided by the number of rounds in each period, in euros."
+          }
+        },
+        {
+          "h2": "Concentration, not a boom"
+        },
+        {
+          "p": "It would be easy to read a 34% rise in capital as a sector in favour. The round count says something different. Investors are not backing more energy companies; they are backing fewer, harder. The capital is going to businesses that have already proved a technology or a project pipeline and now need scale: larger plants, grid connections, fleets, storage sites. The cheque that used to fund two companies now funds one."
+        },
+        {
+          "pull": "Investors are not backing more energy companies. They are backing fewer, harder."
+        },
+        {
+          "p": "The other side of that is visible in the pressure figures. Overdue to raise means it has been longer since a company's last round than the usual gap for companies at the same stage. Across Europe, 40% of active growth companies are in that position. In energy and utilities it is 48%: 597 of 1,250 companies. That is one of the highest shares of any sector StrategyAI tracks, alongside Consumer & Retail, Proptech, Financial Services and Industrials."
+        },
+        {
+          "table": {
+            "head": [
+              "Measure",
+              "Energy & Utilities",
+              "Europe, all sectors"
+            ],
+            "rows": [
+              [
+                "Capital, last two quarters",
+                "3.47bn",
+                "39.09bn"
+              ],
+              [
+                "Change on the two before",
+                "+34%",
+                "+20%"
+              ],
+              [
+                "Rounds, last two quarters",
+                "126 (was 182)",
+                "1,538 (was 1,681)"
+              ],
+              [
+                "Average round",
+                "27.5m (was 14.2m)",
+                "25.4m (was 19.4m)"
+              ],
+              [
+                "Overdue to raise",
+                "48%",
+                "40%"
+              ],
+              [
+                "Exit-ready",
+                "123 companies (10%)",
+                "1,192 companies (10%)"
+              ]
+            ],
+            "source": "Source: StrategyAI market view. Exit-ready means the top 10% on StrategyAI's exit-readiness score."
+          }
+        },
+        {
+          "p": "Exits tell the same story from the other end. Ten energy and utilities companies were sold over the last two quarters, up from seven in the two before. Those are small numbers, but they rose while rounds fell, which is what happens when a sector starts to sort itself. Some companies are being funded to lead; others are being bought by those that were."
+        },
+        {
+          "h2": "Two books of work in one sector"
+        },
+        {
+          "p": "Concentration splits a sector into two groups with very different needs. The funded few have just taken in a large round and are expected to deploy it quickly. That is where scale-up work forms: operating model, project delivery, procurement, and the build-out of finance and risk functions that a business twice the size needs. These are the companies most likely to appoint advisers in the next two to three quarters."
+        },
+        {
+          "p": "The overdue majority face a different set of choices. A company that has missed its usual funding window has three routes: raise on harder terms, find a buyer, or cut to extend its runway. Each route needs advice. With 123 energy companies also exit-ready, the top 10% on StrategyAI's exit-readiness score, some of those conversations will end in a sale, and buyers will include the newly funded leaders looking to consolidate."
+        },
+        {
+          "callout": {
+            "title": "Where the work forms",
+            "items": [
+              "<strong>Scale-up at the winners.</strong> Operating model, project delivery and finance build-out for companies that have just raised a large round.",
+              "<strong>Options for the overdue.</strong> Refinancing, cost and runway work for the 597 companies past their usual funding window.",
+              "<strong>Sell-side.</strong> Vendor due diligence and equity story for the 123 exit-ready companies, many of them natural targets for better-funded peers.",
+              "<strong>Buy-side consolidation.</strong> Target screening and integration for funded leaders buying capacity rather than building it."
+            ]
+          }
+        },
+        {
+          "p": "The lesson for a Partner is not to treat energy as one market. A sector that raised a third more money on a third fewer rounds has winners that need help growing and a long tail that needs help choosing. Advisers who cover only the headline capital figure will see the first group and miss the second, and the second is the larger of the two."
+        }
+      ],
+      "cta": "See the newly funded and the overdue energy companies in your coverage.",
+      "photo": {
+        "url": "https://images.unsplash.com/photo-1466611653911-95081537e5b7",
+        "credit": "Karsten Würth",
+        "link": "https://unsplash.com/photos/windmill-on-grass-field-during-golden-hour-0w-uTa0Xz7w"
+      }
+    },
+    {
+      "track": "intel",
+      "slug": "2026-12-16-intel-poland-big-cheques-thin-base",
+      "title": "Poland raised 3.09bn euros in just 36 rounds, and 57% of its growth companies are overdue",
+      "accent": "57% of its growth companies are overdue",
+      "dek": "Polish growth companies raised more than Belgium, Turkey or Italy over the last year, at an average of 86m euros a round. Yet 99 of its 174 active companies are overdue to raise, the highest share of any sizeable European market.",
+      "description": "Poland's growth companies raised 3.09bn euros across 36 rounds in the last twelve months, an average of 86m euros, while 57% of active companies are overdue to raise. Why the headline figure hides a pressured base, and where the advisory work is.",
+      "sectors": [
+        "Private Equity"
+      ],
+      "region": "Europe",
+      "cover": {
+        "headline": "Big cheques, thin base",
+        "accent": "thin base",
+        "sub": "Polish growth companies, last twelve months.",
+        "alt": "Two panels: Polish growth companies raised an average of 86m euros a round, and 57% of its active growth companies are overdue to raise.",
+        "visual": {
+          "type": "split",
+          "cells": [
+            {
+              "value": "86m",
+              "label": "average round in euros, across 36 rounds"
+            },
+            {
+              "value": "57%",
+              "label": "of active companies overdue to raise"
+            }
+          ]
+        },
+        "layout": "photo"
+      },
+      "tldr": [
+        "Polish growth companies raised <strong>3.09bn euros</strong> over the last twelve months, more than Belgium, Turkey or Italy, across only <strong>36 rounds</strong>.",
+        "That is an average of <strong>86m euros a round</strong>, against 30m in the Netherlands and 15m in Spain, which raised similar totals across 124 and 245 rounds.",
+        "<strong>99 of Poland's 174</strong> active growth companies (57%) are overdue to raise, the highest share of any European market with more than 80 tracked companies. Europe is at 40%.",
+        "Only <strong>13</strong> Polish companies (7%) are exit-ready, against 10% across Europe. The capital went to a few; the pressure sits with the many."
+      ],
+      "body": [
+        {
+          "p": "On the headline figure, Poland had a strong year. Its growth companies raised 3.09bn euros over the last twelve months, seventh in Europe and ahead of Switzerland, Belgium, Turkey and Italy. It is close to the Netherlands at 3.71bn and Spain at 3.55bn. But the way that money arrived is very different. Poland's total came from 36 rounds. The Netherlands needed 124 rounds to raise a similar amount, and Spain 245."
+        },
+        {
+          "p": "That makes Poland's average round 86m euros, nearly three times the Dutch average of 30m and six times the Spanish 15m. Three of the 36 rounds fall into StrategyAI's largest size class, its mega rounds. A handful of very large deals, rather than a broad base of funded companies, carries the Polish number."
+        },
+        {
+          "chart": {
+            "type": "bars",
+            "title": "Share of active growth companies overdue to raise",
+            "sub": "MARKETS WITH MORE THAN 80 TRACKED COMPANIES, HIGHEST SHARES, LAST TWELVE MONTHS",
+            "data": {
+              "unit": "%",
+              "rows": [
+                {
+                  "label": "Poland (99 of 174)",
+                  "value": 57,
+                  "hi": true
+                },
+                {
+                  "label": "Ukraine (45 of 94)",
+                  "value": 48
+                },
+                {
+                  "label": "Norway (61 of 133)",
+                  "value": 46
+                },
+                {
+                  "label": "Netherlands (353 of 781)",
+                  "value": 45
+                },
+                {
+                  "label": "Estonia (61 of 139)",
+                  "value": 44
+                },
+                {
+                  "label": "Germany (704 of 1,712)",
+                  "value": 41
+                },
+                {
+                  "label": "UK (1,043 of 2,594)",
+                  "value": 40
+                },
+                {
+                  "label": "Europe (4,589 of 11,394)",
+                  "value": 40
+                }
+              ]
+            },
+            "source": "Source: StrategyAI market view, by the company's headquarters country."
+          }
+        },
+        {
+          "h2": "The pressure sits underneath"
+        },
+        {
+          "p": "Overdue to raise means it has been longer since a company's last round than the usual gap for companies at the same stage. Across Europe, 40% of active growth companies are in that position. In Poland the figure is 57%, 99 of 174 companies, the highest of any market where StrategyAI tracks more than 80 companies. Ukraine is next at 48%, then Norway at 46% and the Netherlands at 45%."
+        },
+        {
+          "pull": "The capital went to a few. The pressure sits with the many."
+        },
+        {
+          "p": "Put the two figures together and the picture is of a market with a few well-funded leaders and a long tail of companies that have not raised on time. Exit readiness points the same way. Exit-ready means a company is in the top 10% on StrategyAI's exit-readiness score. Across Europe, 10% of active companies qualify. In Poland it is 7%, 13 companies. The market also saw few exits: 6 Polish growth companies were sold over the year, while Polish buyers made 5 acquisitions."
+        },
+        {
+          "table": {
+            "head": [
+              "Country",
+              "Capital",
+              "Rounds",
+              "Average round",
+              "Overdue",
+              "Exit-ready"
+            ],
+            "rows": [
+              [
+                "Poland",
+                "3.09bn",
+                "36",
+                "86m",
+                "57%",
+                "7%"
+              ],
+              [
+                "Netherlands",
+                "3.71bn",
+                "124",
+                "30m",
+                "45%",
+                "8%"
+              ],
+              [
+                "Spain",
+                "3.55bn",
+                "245",
+                "15m",
+                "40%",
+                "9%"
+              ],
+              [
+                "Turkey",
+                "1.87bn",
+                "119",
+                "16m",
+                "40%",
+                "3%"
+              ],
+              [
+                "Belgium",
+                "1.71bn",
+                "71",
+                "24m",
+                "32%",
+                "9%"
+              ]
+            ],
+            "source": "Source: StrategyAI market view, last twelve months, in euros. Shares are of active growth companies."
+          }
+        },
+        {
+          "p": "There is a practical consequence for anyone who advises Polish companies. Large rounds bring international investors, who ask for reporting, governance and controls at a standard many local businesses have not yet built. The companies that took those rounds now have to meet it, while the overdue majority are being judged against peers that have. Both sit on the same short list of questions: how to fund the next eighteen months, and who might want to own the business at the end of them."
+        },
+        {
+          "h2": "What a Partner should do with it"
+        },
+        {
+          "p": "A team that reads Poland through its capital total will plan for a growth market and staff accordingly. The data suggests two narrower books. The first is the small group of companies that took the large rounds: they now have to turn that capital into scale, often across borders, and that is operating-model, finance and expansion work. The second is the much larger group that has missed its funding window. For them the conversations are about cost, refinancing, partners and, for some, a sale on terms they would not have chosen a year ago."
+        },
+        {
+          "p": "With few exit-ready companies and only 6 exits in a year, Poland is not yet a deep sell-side market. That makes early positioning more valuable, not less: the advisers who help overdue companies through their options now are the ones in the room if those options turn into a sale."
+        },
+        {
+          "callout": {
+            "title": "Where the work forms",
+            "items": [
+              "<strong>Scale-up after the large rounds.</strong> Operating model, finance function and international expansion for the few companies that raised big.",
+              "<strong>Options for the overdue.</strong> Cost, runway and refinancing work for the 99 companies past their usual funding window.",
+              "<strong>Strategic partnerships and sale.</strong> Partner search and sell-side preparation for overdue companies whose best route is a buyer.",
+              "<strong>Buy-side entry.</strong> Target screening for foreign acquirers who see a pressured market as an entry point."
+            ]
+          }
+        },
+        {
+          "p": "Twelve months of data with 36 rounds is a small sample, and a single large round next year could change the average. The overdue share is the steadier signal: it describes 174 companies, not three deals, and it says most of Poland's growth base needs a decision soon."
+        }
+      ],
+      "cta": "See the overdue and newly funded companies in your Central European coverage.",
+      "photo": {
+        "url": "https://images.unsplash.com/photo-1709015171508-d8863894cb26",
+        "credit": "Jakub Żerdzicki",
+        "link": "https://unsplash.com/photos/a-city-with-tall-buildings-and-a-crane-in-the-foreground-ckmnkSZTFVo"
+      }
+    },
+    {
+      "track": "signal",
+      "slug": "2026-12-16-signal-logistics-hub-secured-to-year-end",
+      "title": "A German retail logistics hub enters self-administration, its operations secured only to year-end",
+      "accent": "secured only to year-end",
+      "dek": "When a retailer fails, the logistics operator that serves it often follows. This one has. Its operations are funded to the end of December, and its anchor customer has just signalled a far smaller store estate.",
+      "description": "A German logistics hub serving an insolvent retailer opened self-administered insolvency proceedings in late October, with operations secured to year-end. In early December the retailer's administrator signalled a far smaller store estate. Why the next weeks decide the hub's future.",
+      "sectors": [
+        "Industrials",
+        "Consumer & Retail"
+      ],
+      "region": "Europe",
+      "cover": {
+        "headline": "Secured to year-end. Then what?",
+        "accent": "Then what?",
+        "sub": "A German retail logistics hub, and the customer it depends on.",
+        "alt": "Timeline: the hub's anchor retail customer becomes insolvent; in late October the companies running the hub open self-administered insolvency proceedings; operations are secured to year-end; in early December the customer's administrator signals a far smaller store estate.",
+        "visual": {
+          "type": "timeline",
+          "title": "The sequence",
+          "steps": [
+            {
+              "when": "Before",
+              "what": "Anchor retailer insolvent"
+            },
+            {
+              "when": "Late October",
+              "what": "Hub enters self-administration"
+            },
+            {
+              "when": "To year-end",
+              "what": "Operations secured"
+            },
+            {
+              "when": "Early December",
+              "what": "Far smaller store estate signalled"
+            }
+          ]
+        },
+        "layout": "panel"
+      },
+      "tldr": [
+        "The companies running a <strong>German retail logistics hub</strong>, with more than a thousand jobs, opened <strong>self-administered insolvency proceedings in late October</strong>.",
+        "They followed the insolvency of the hub's <strong>anchor retail customer</strong>. The operator has <strong>secured operations to year-end</strong>.",
+        "In <strong>early December</strong>, the customer's administrator signalled plans for a <strong>far smaller store estate</strong>.",
+        "The hub's future depends on volumes it does not control. Restructuring, new-customer and site work has to be scoped in <strong>weeks, not quarters</strong>."
+      ],
+      "body": [
+        {
+          "p": "Large retail logistics hubs are usually built around one customer. The site, the systems and the workforce are designed for that retailer's range, store network and delivery rhythm. That makes them efficient while the customer is healthy and exposed when it is not. In Germany this autumn, one such hub has followed its customer into insolvency."
+        },
+        {
+          "timeline": {
+            "title": "How the hub's position changed",
+            "sub": "REPORTED EVENTS, IN ORDER",
+            "steps": [
+              {
+                "when": "Before late October",
+                "what": "Anchor retailer insolvent",
+                "note": "The national retailer the hub serves enters insolvency."
+              },
+              {
+                "when": "Late October",
+                "what": "Hub operators enter self-administration",
+                "note": "The companies running the hub, with more than a thousand jobs, open self-administered insolvency proceedings."
+              },
+              {
+                "when": "To year-end",
+                "what": "Operations secured",
+                "note": "The contract-logistics group behind the hub secures operations until the end of December."
+              },
+              {
+                "when": "Early December",
+                "what": "Customer plans a far smaller estate",
+                "note": "The retailer's administrator signals plans for a much smaller store network."
+              }
+            ],
+            "source": "Source: StrategyAI judged signal, built from public reports. The companies are not named."
+          }
+        },
+        {
+          "h2": "What self-administration means"
+        },
+        {
+          "p": "Self-administration is a German insolvency route in which management stays in control of the business under the oversight of a court-appointed supervisor, rather than handing it to an administrator. It is designed for companies with a credible chance of restructuring, and it buys time. Here, the time is short: the operator has secured the hub's operations only to the end of the year."
+        },
+        {
+          "p": "The difficulty is that the hub's future is not in its own hands. Its volumes depend on how many stores its customer keeps. In early December, the customer's administrator signalled a far smaller store estate. Fewer stores means fewer pallets, fewer shifts and less of the site in use. A plan that worked for the old network will not work for the new one."
+        },
+        {
+          "pull": "The hub's future depends on volumes it does not control, and its customer has just said they will shrink."
+        },
+        {
+          "p": "The timing matters as much as the content. A restructuring plan normally needs a stable view of revenue before lenders or a court will back it. Here, the revenue depends on a store network that is being redrawn by someone else, on a timetable the hub does not set. That leaves the operator planning against a range rather than a number, and every week of uncertainty makes it harder to keep staff, renegotiate the lease or court a new customer."
+        },
+        {
+          "p": "For the contract-logistics group behind the hub, there is a portfolio question too. Placing the operating companies into self-administration ring-fences the problem, but the group still has to decide whether this site fits its network once the customer has shrunk. That decision may end in a reshaped operation, a partner taking part of the space, or an exit from the site, and each of those is a separate piece of advisory work."
+        },
+        {
+          "h2": "Three questions for the next weeks"
+        },
+        {
+          "p": "Whoever is shaping the restructuring now has to answer three questions quickly. First, what volume will the smaller store estate actually generate, and on what contract terms? Second, can the site win other customers to fill the space, and how fast? A hub built for one retailer can be converted for multi-user work, but that takes new systems, a sales effort and often investment. Third, what size of workforce and site does the realistic plan support? With more than a thousand jobs involved, the answer will need careful handling with employee representatives."
+        },
+        {
+          "p": "There is also a wider pattern. When a retailer restructures, the pressure moves down its supply chain: logistics operators, property owners, suppliers. Each faces the same question in a different form. Advisers who follow the retailer's restructuring closely can usually see the next set of affected businesses before they file."
+        },
+        {
+          "callout": {
+            "title": "Where the work forms",
+            "items": [
+              "<strong>Restructuring plan.</strong> A volume-based business plan for the hub under the smaller store estate, for the supervisor, lenders and the court.",
+              "<strong>New-customer strategy.</strong> Market assessment and commercial work to convert a single-user site to multi-user operation.",
+              "<strong>Workforce and site.</strong> Capacity planning and the people side of a reduced operation, with employee representatives.",
+              "<strong>Supply-chain exposure.</strong> Reviews for other logistics providers, landlords and suppliers to the same retailer."
+            ]
+          }
+        },
+        {
+          "p": "StrategyAI reads this as a sequence, not a single event: the customer failed, the hub followed, and the customer has now set the terms the hub must plan around. The year-end date is the next marker. What is announced around it, an extension, a new customer, or a smaller operation, will show which route the restructuring has taken."
+        }
+      ],
+      "cta": "See the suppliers and service providers exposed to retail restructurings in your coverage.",
+      "photo": {
+        "url": "https://images.unsplash.com/photo-1627309366653-2dedc084cdf1",
+        "credit": "Jacques Dillies",
+        "link": "https://unsplash.com/photos/warehouse-shelving-with-cardboard-boxes-jcav1COVvOc"
+      }
+    }
+  ]
+}
