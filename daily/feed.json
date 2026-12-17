@@ -1,6 +1,69 @@
 {
- "updated": "2026-12-16T09:35:28.446Z",
+ "updated": "2026-12-17T09:35:36.714Z",
  "articles": [
+  {
+   "slug": "2026-12-17-market-consumer-cheques-shrink",
+   "date": "2026-12-17",
+   "track": "market",
+   "trackLabel": "Market",
+   "title": "Consumer growth companies are still raising. The cheques have shrunk by a third.",
+   "dek": "European consumer and retail growth companies closed almost as many rounds over the last two quarters as the two before, but raised 37% less. The average round fell from 21.1m to 13.9m euros, and 55% of the sector is overdue to raise, the highest share of any sector.",
+   "sectors": [
+    "Consumer & Retail"
+   ],
+   "region": "Europe",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1481437156560-3205f6a55735?w=1400&q=80&auto=format&fit=crop",
+    "credit": "Heidi Fin",
+    "link": "https://unsplash.com/photos/person-walking-inside-building-near-glass-2TLREZi7BUg"
+   },
+   "readMin": 4,
+   "url": "https://strategyai.co.uk/research/2026-12-17-market-consumer-cheques-shrink",
+   "share": "https://research.strategyai.co.uk/daily/2026-12-17-market-consumer-cheques-shrink/",
+   "cover": "https://research.strategyai.co.uk/daily/2026-12-17-market-consumer-cheques-shrink/cover.png"
+  },
+  {
+   "slug": "2026-12-17-intel-dach-exits-go-abroad",
+   "date": "2026-12-17",
+   "track": "intel",
+   "trackLabel": "Intel",
+   "title": "In DACH, the exit buyer usually comes from abroad",
+   "dek": "Over the last year, 15 of 16 Austrian growth-company exits and 26 of 34 Swiss exits went to a buyer from another country. Germany sold 45 growth companies across borders, more than any other European country, while buying more than any other itself.",
+   "sectors": [
+    "Private Equity"
+   ],
+   "region": "Europe",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1733522688659-b8a33c406a37?w=1400&q=80&auto=format&fit=crop",
+    "credit": "Robert Schmölzer",
+    "link": "https://unsplash.com/photos/a-winding-road-in-the-mountains-with-snow-capped-mountains-in-the-background-jmxrosugbQU"
+   },
+   "readMin": 4,
+   "url": "https://strategyai.co.uk/research/2026-12-17-intel-dach-exits-go-abroad",
+   "share": "https://research.strategyai.co.uk/daily/2026-12-17-intel-dach-exits-go-abroad/",
+   "cover": "https://research.strategyai.co.uk/daily/2026-12-17-intel-dach-exits-go-abroad/cover.png"
+  },
+  {
+   "slug": "2026-12-17-signal-field-services-banks-buy-time",
+   "date": "2026-12-17",
+   "track": "signal",
+   "trackLabel": "Signal",
+   "title": "A Luxembourg-based services group buys time from its banks after seven weeks of bad news",
+   "dek": "Job cuts, a going-concern warning, a regulator's report sent to the financial prosecutor, and now amended credit lines. In seven weeks a business services group has moved from cost pressure to a negotiation with its lenders.",
+   "sectors": [
+    "Business Services"
+   ],
+   "region": "Europe",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1744868562210-fffb7fa882d9?w=1400&q=80&auto=format&fit=crop",
+    "credit": "Albert Stoynov",
+    "link": "https://unsplash.com/photos/yellow-and-green-cables-are-neatly-connected-yhJVLxcquEY"
+   },
+   "readMin": 4,
+   "url": "https://strategyai.co.uk/research/2026-12-17-signal-field-services-banks-buy-time",
+   "share": "https://research.strategyai.co.uk/daily/2026-12-17-signal-field-services-banks-buy-time/",
+   "cover": "https://research.strategyai.co.uk/daily/2026-12-17-signal-field-services-banks-buy-time/cover.png"
+  },
   {
    "slug": "2026-12-16-market-energy-capital-concentrates",
    "date": "2026-12-16",
