@@ -1,0 +1,537 @@
+{
+  "date": "2026-12-17",
+  "articles": [
+    {
+      "track": "market",
+      "slug": "2026-12-17-market-consumer-cheques-shrink",
+      "title": "Consumer growth companies are still raising. The cheques have shrunk by a third.",
+      "accent": "shrunk by a third",
+      "dek": "European consumer and retail growth companies closed almost as many rounds over the last two quarters as the two before, but raised 37% less. The average round fell from 21.1m to 13.9m euros, and 55% of the sector is overdue to raise, the highest share of any sector.",
+      "description": "Consumer and retail growth capital in Europe fell 37% to 1.11bn euros over the last two quarters on 80 rounds against 83. The average round fell 34% to 13.9m euros while 55% of active companies are overdue to raise. What a repricing, not a freeze, means for advisers.",
+      "sectors": [
+        "Consumer & Retail"
+      ],
+      "region": "Europe",
+      "cover": {
+        "headline": "Same rounds, smaller cheques",
+        "accent": "smaller cheques",
+        "sub": "Average growth round by sector, last two quarters, euros.",
+        "alt": "Bar chart of the average growth round over the last two quarters: Space 62.1m euros, Industrials 56.8m, Energy 27.5m, TMT 26.3m and Consumer 13.9m, highlighted, with a line marking the European average of 25.4m.",
+        "visual": {
+          "type": "bars",
+          "title": "Average round, EUR m",
+          "unit": "m",
+          "line": {
+            "value": 25.4,
+            "label": "Europe 25.4m"
+          },
+          "rows": [
+            {
+              "label": "Space",
+              "value": 62.1
+            },
+            {
+              "label": "Industrials",
+              "value": 56.8
+            },
+            {
+              "label": "Energy",
+              "value": 27.5
+            },
+            {
+              "label": "TMT",
+              "value": 26.3
+            },
+            {
+              "label": "Consumer",
+              "value": 13.9,
+              "hi": true
+            }
+          ]
+        },
+        "layout": "photo"
+      },
+      "tldr": [
+        "European consumer and retail growth companies raised <strong>1.11bn euros</strong> over the last two quarters, <strong>37% less</strong> than the 1.75bn of the two quarters before.",
+        "The number of rounds barely moved: <strong>80, against 83</strong>. The average round fell from <strong>21.1m to 13.9m euros</strong>, down 34%, while across Europe it rose 31%.",
+        "<strong>462 of 838</strong> active consumer companies (55%) are overdue to raise, the highest share of any sector. Europe is at 40%.",
+        "Yet <strong>103</strong> consumer companies (12%) are exit-ready, above the European 10%. Exits have not moved: 12, against 13."
+      ],
+      "body": [
+        {
+          "p": "Read only the headline figure and European consumer and retail looks like a sector that investors have walked away from. Growth companies in the sector raised 1.11bn euros over the last two quarters, down 37% on the 1.75bn of the two quarters before. Across Europe, capital rose 20% over the same period, to 39.09bn euros. Consumer is moving the other way."
+        },
+        {
+          "p": "The round count tells a different story. Consumer companies closed 80 rounds over the last two quarters, against 83 in the two before, a fall of 4%. Europe as a whole lost 9% of its rounds. Investors are still writing consumer cheques at almost the same rate. They are writing much smaller ones."
+        },
+        {
+          "p": "The average consumer round fell from 21.1m euros to 13.9m, a drop of 34%. That is the steepest fall of any sector StrategyAI tracks, and it runs against the European trend: the average round across all sectors rose 31%, from 19.4m to 25.4m. In most of Europe, capital is concentrating into fewer, larger rounds. In consumer, the rounds are holding and the size is going."
+        },
+        {
+          "h2": "A repricing, not a freeze"
+        },
+        {
+          "p": "A sector that investors have abandoned loses rounds. A sector that investors are repricing keeps its rounds and shrinks them. Consumer looks like the second. Rounds of this size are often extensions, insider-led top-ups and bridges to a next milestone, rather than fresh growth rounds at a higher valuation. They keep companies running. They rarely fund the step change that a new round used to pay for."
+        },
+        {
+          "pull": "Investors are still writing consumer cheques at almost the same rate. They are writing much smaller ones."
+        },
+        {
+          "p": "The pressure figures support that reading. Overdue to raise means it has been longer since a company's last round than the usual gap for companies at the same stage. Across Europe, 40% of active growth companies are in that position. In consumer and retail it is 55%: 462 of 838 companies. No other sector is higher."
+        },
+        {
+          "chart": {
+            "type": "bars",
+            "title": "Share of active growth companies overdue to raise",
+            "sub": "BY SECTOR, CURRENT",
+            "data": {
+              "unit": "%",
+              "rows": [
+                {
+                  "label": "Consumer & Retail (462 of 838)",
+                  "value": 55,
+                  "hi": true
+                },
+                {
+                  "label": "Proptech (107 of 202)",
+                  "value": 53
+                },
+                {
+                  "label": "Financial Services (573 of 1,166)",
+                  "value": 49
+                },
+                {
+                  "label": "Industrials (300 of 616)",
+                  "value": 49
+                },
+                {
+                  "label": "Energy & Utilities (600 of 1,249)",
+                  "value": 48
+                },
+                {
+                  "label": "Europe (4,584 of 11,384)",
+                  "value": 40
+                },
+                {
+                  "label": "TMT (1,637 of 4,926)",
+                  "value": 33
+                },
+                {
+                  "label": "Healthcare (425 of 1,374)",
+                  "value": 31
+                }
+              ]
+            },
+            "source": "Source: StrategyAI market view. Overdue to raise means longer since the last round than the usual gap for companies at the same stage."
+          }
+        },
+        {
+          "h2": "Saleable companies, a slow sale market"
+        },
+        {
+          "p": "The surprise is at the other end. Exit-ready means a company is in the top 10% on StrategyAI's exit-readiness score. Across Europe, 10% of active growth companies qualify. In consumer and retail it is 12%, 103 companies. So the sector has more than its share of saleable businesses at the same time as it has the largest share of companies short of capital."
+        },
+        {
+          "table": {
+            "head": [
+              "Measure",
+              "Consumer & Retail",
+              "Europe, all sectors"
+            ],
+            "rows": [
+              [
+                "Capital, last two quarters",
+                "1.11bn",
+                "39.09bn"
+              ],
+              [
+                "Change on the two before",
+                "-37%",
+                "+20%"
+              ],
+              [
+                "Rounds, last two quarters",
+                "80 (was 83)",
+                "1,538 (was 1,681)"
+              ],
+              [
+                "Average round",
+                "13.9m (was 21.1m)",
+                "25.4m (was 19.4m)"
+              ],
+              [
+                "Overdue to raise",
+                "55%",
+                "40%"
+              ],
+              [
+                "Exit-ready",
+                "103 companies (12%)",
+                "1,189 companies (10%)"
+              ],
+              [
+                "Exits, last two quarters",
+                "12 (was 13)",
+                "236 (was 320)"
+              ]
+            ],
+            "source": "Source: StrategyAI market view, in euros. Exit-ready means the top 10% on StrategyAI's exit-readiness score."
+          }
+        },
+        {
+          "p": "Those two groups overlap. A consumer business with a strong brand and good unit economics can score well on exit readiness and still have missed its funding window, because the next round on offer is smaller than the one it planned for. For that company, a sale or a strategic partner starts to look better than a down round. Yet exits have not moved: 12 consumer companies were sold over the last two quarters, against 13 in the two before. The supply of saleable companies is there. The transactions have not caught up."
+        },
+        {
+          "h2": "What a Partner should do with it"
+        },
+        {
+          "p": "The mistake would be to treat consumer as a closed market and wait for capital to return. The sector is active; it is simply being funded on harder terms. Every one of those smaller rounds is a board deciding how far a reduced cheque has to go, and every overdue company is a board deciding between a bridge, a cut, a partner and a sale. Those are advisory decisions, and they are being taken now."
+        },
+        {
+          "callout": {
+            "title": "Where the work forms",
+            "items": [
+              "<strong>Runway and cost.</strong> Cash, cost and margin work for companies that raised less than they planned and have to make it last.",
+              "<strong>Options for the overdue.</strong> Refinancing, partner search and down-round preparation for the 462 companies past their usual funding window.",
+              "<strong>Sell-side.</strong> Equity story and vendor due diligence for the 103 exit-ready companies, where a sale may now beat a smaller round.",
+              "<strong>Buy-side.</strong> Target screening for consumer groups and investors who can buy brands at reset prices."
+            ]
+          }
+        },
+        {
+          "p": "The signal to watch is the gap between exit-ready companies and completed exits. If consumer sales start to rise while rounds stay small, the repricing will have turned into consolidation, and the advisers already working with the overdue companies will be the ones running the processes."
+        }
+      ],
+      "cta": "See the overdue and exit-ready consumer companies in your coverage.",
+      "photo": {
+        "url": "https://images.unsplash.com/photo-1481437156560-3205f6a55735",
+        "credit": "Heidi Fin",
+        "link": "https://unsplash.com/photos/person-walking-inside-building-near-glass-2TLREZi7BUg"
+      }
+    },
+    {
+      "track": "intel",
+      "slug": "2026-12-17-intel-dach-exits-go-abroad",
+      "title": "In DACH, the exit buyer usually comes from abroad",
+      "accent": "comes from abroad",
+      "dek": "Over the last year, 15 of 16 Austrian growth-company exits and 26 of 34 Swiss exits went to a buyer from another country. Germany sold 45 growth companies across borders, more than any other European country, while buying more than any other itself.",
+      "description": "In the last twelve months 15 of 16 Austrian and 26 of 34 Swiss growth-company exits went to foreign buyers, and Germany sold 45 of 80 abroad. Two in three DACH exits were cross-border. Why sell-side work in the region is really cross-border work.",
+      "sectors": [
+        "Private Equity"
+      ],
+      "region": "Europe",
+      "cover": {
+        "headline": "The buyer is elsewhere",
+        "accent": "elsewhere",
+        "sub": "Growth-company exits to a foreign buyer, last twelve months.",
+        "alt": "Two panels: 15 of 16 Austrian growth-company exits and 26 of 34 Swiss exits in the last twelve months went to a buyer from another country.",
+        "visual": {
+          "type": "split",
+          "cells": [
+            {
+              "value": "15 of 16",
+              "label": "Austrian exits to a foreign buyer"
+            },
+            {
+              "value": "26 of 34",
+              "label": "Swiss exits to a foreign buyer"
+            }
+          ]
+        },
+        "layout": "panel"
+      },
+      "tldr": [
+        "Over the last twelve months, <strong>15 of 16</strong> Austrian growth-company exits and <strong>26 of 34</strong> Swiss exits went to a buyer from another country.",
+        "Germany sold <strong>45 of its 80</strong> exits across borders, more cross-border sales than any other European country. The UK sold 36 of 71 abroad, France 23 of 41.",
+        "Across DACH, <strong>86 of 130</strong> exits (66%) were cross-border, against 53% for the UK and France together.",
+        "German buyers made <strong>84 acquisitions</strong> of growth companies, more than buyers from any other European country. The region is a big buyer and an even bigger exporter of targets."
+      ],
+      "body": [
+        {
+          "p": "Sell-side advisers tend to organise around where the target is. A team in Vienna, Zurich or Munich covers the companies in its market and expects to run the sale from there. StrategyAI's data on growth-company exits over the last twelve months suggests that model misses where the buyer actually sits. In the DACH region, two exits in three went to a buyer from another country."
+        },
+        {
+          "chart": {
+            "type": "bars",
+            "title": "Share of growth-company exits that went to a foreign buyer",
+            "sub": "LAST TWELVE MONTHS, BY THE TARGET'S HOME COUNTRY",
+            "data": {
+              "unit": "%",
+              "rows": [
+                {
+                  "label": "Austria (15 of 16)",
+                  "value": 94,
+                  "hi": true
+                },
+                {
+                  "label": "Switzerland (26 of 34)",
+                  "value": 76,
+                  "hi": true
+                },
+                {
+                  "label": "Netherlands (11 of 15)",
+                  "value": 73
+                },
+                {
+                  "label": "Spain (13 of 20)",
+                  "value": 65
+                },
+                {
+                  "label": "Germany (45 of 80)",
+                  "value": 56,
+                  "hi": true
+                },
+                {
+                  "label": "France (23 of 41)",
+                  "value": 56
+                },
+                {
+                  "label": "UK (36 of 71)",
+                  "value": 51
+                },
+                {
+                  "label": "Sweden (6 of 14)",
+                  "value": 43
+                }
+              ]
+            },
+            "source": "Source: StrategyAI market view. Exits of venture and growth-backed companies, by the country of the company sold."
+          }
+        },
+        {
+          "h2": "Austria and Switzerland: almost every buyer is foreign"
+        },
+        {
+          "p": "Austria is the extreme case. Sixteen Austrian growth companies were sold over the year, and fifteen of them went to a buyer based in another country. Switzerland is not far behind: 26 of 34 exits, or 76%, were cross-border. These are small, open economies with strong technical companies and few domestic acquirers large enough to pay for them. The natural owner is usually a bigger group somewhere else."
+        },
+        {
+          "p": "The Netherlands, at 73%, shows the same pattern outside DACH, which makes the point general: the smaller and more specialised a national market, the less likely the buyer is local. What sets DACH apart is that the pattern holds across a whole region, and that its largest market sits right next to the two smallest."
+        },
+        {
+          "pull": "Sell-side work in DACH is really cross-border work."
+        },
+        {
+          "h2": "Germany: Europe's largest exporter of targets"
+        },
+        {
+          "p": "Germany's share looks more ordinary. At 56%, it matches France and sits a little above the UK at 51%. The absolute number is what stands out. Germany sold 45 growth companies to foreign buyers over the year, more than any other European country. The UK, with far more capital and companies, sold 36 abroad. Switzerland sold 26, France 23."
+        },
+        {
+          "p": "The buyers came from everywhere. Buyers from outside Europe took 17 German companies and 8 Swiss ones, the largest single group in both markets. Inside Europe, Dutch and Austrian buyers each took 5 German companies, and British and French buyers 3 each. Germany's own buyers moved the other way: they took 5 Swiss companies, 5 French and 3 Austrian."
+        },
+        {
+          "table": {
+            "head": [
+              "Country",
+              "Exits",
+              "To a foreign buyer",
+              "Share",
+              "Acquisitions by its buyers"
+            ],
+            "rows": [
+              [
+                "Germany",
+                "80",
+                "45",
+                "56%",
+                "84"
+              ],
+              [
+                "Switzerland",
+                "34",
+                "26",
+                "76%",
+                "20"
+              ],
+              [
+                "Austria",
+                "16",
+                "15",
+                "94%",
+                "12"
+              ],
+              [
+                "UK",
+                "71",
+                "36",
+                "51%",
+                "78"
+              ],
+              [
+                "France",
+                "41",
+                "23",
+                "56%",
+                "52"
+              ]
+            ],
+            "source": "Source: StrategyAI market view, last twelve months. Acquisitions count every purchase by buyers based in the country, at home and abroad."
+          }
+        },
+        {
+          "p": "That makes Germany both sides of the market at once. Its buyers made 84 acquisitions of growth companies, more than buyers from any other European country, ahead of the UK at 78 and France at 52. Yet more than half of the German companies that were sold went abroad. The German buyer and the German seller are, more often than not, in different deals."
+        },
+        {
+          "p": "There is a timing point too. A foreign buyer usually needs longer to get comfortable: it has to understand a different legal system, labour rules and, in Switzerland, a different currency and regulatory regime. Sellers who prepare for those questions before a process starts shorten it. Sellers who do not tend to find the buyer's advisers setting the pace, and often the price."
+        },
+        {
+          "h2": "What a Partner should do with it"
+        },
+        {
+          "p": "If the buyer is usually foreign, the work that decides a DACH sale happens outside DACH. The acquirer's corporate development team, its diligence advisers and its integration lead sit in another country, often on another continent. A sell-side adviser who can speak to that buyer early, explain the target in its terms and anticipate its diligence questions has the edge over one who only knows the local market."
+        },
+        {
+          "callout": {
+            "title": "Where the work forms",
+            "items": [
+              "<strong>Cross-border sell-side.</strong> Buyer mapping beyond the home market, and an equity story written for a foreign acquirer's board.",
+              "<strong>Vendor due diligence.</strong> Reporting, tax and legal work prepared to the standard a foreign buyer expects, before the process starts.",
+              "<strong>Carve-out and integration.</strong> Separation planning for targets moving into a larger group's systems in another country.",
+              "<strong>Outbound buy-side.</strong> Target screening for German acquirers looking across borders, especially into Switzerland, France and Austria."
+            ]
+          }
+        },
+        {
+          "p": "The counts are small in Austria and over a single year, so one or two deals could move its share. The direction is consistent across all three DACH markets, though, and across the larger ones the numbers are substantial: 86 of 130 regional exits went abroad. Coverage plans that stop at the border will miss most of the buyers."
+        }
+      ],
+      "cta": "See the exit-ready DACH companies and the foreign buyers most active in your sectors.",
+      "photo": {
+        "url": "https://images.unsplash.com/photo-1733522688659-b8a33c406a37",
+        "credit": "Robert Schmölzer",
+        "link": "https://unsplash.com/photos/a-winding-road-in-the-mountains-with-snow-capped-mountains-in-the-background-jmxrosugbQU"
+      }
+    },
+    {
+      "track": "signal",
+      "slug": "2026-12-17-signal-field-services-banks-buy-time",
+      "title": "A Luxembourg-based services group buys time from its banks after seven weeks of bad news",
+      "accent": "buys time from its banks",
+      "dek": "Job cuts, a going-concern warning, a regulator's report sent to the financial prosecutor, and now amended credit lines. In seven weeks a business services group has moved from cost pressure to a negotiation with its lenders.",
+      "description": "A Luxembourg-based business services group amended its credit lines with its banks in mid-December, after job cuts at a French site, a going-concern warning and a market regulator's report on its financial reporting passed to the financial prosecutor. What lenders usually ask for next, and where the work forms.",
+      "sectors": [
+        "Business Services"
+      ],
+      "region": "Europe",
+      "cover": {
+        "headline": "Seven weeks",
+        "accent": "weeks",
+        "sub": "A Luxembourg-based business services group, from job cuts to its banks.",
+        "alt": "Timeline: in late October job cuts are planned at a French site; at the start of November going-concern risk is flagged; in early December the market regulator's report on its financial reporting goes to the financial prosecutor; in mid-December credit lines are amended with its banks.",
+        "visual": {
+          "type": "timeline",
+          "title": "The sequence",
+          "steps": [
+            {
+              "when": "Late October",
+              "what": "Job cuts at a French site"
+            },
+            {
+              "when": "Early November",
+              "what": "Going-concern risk flagged"
+            },
+            {
+              "when": "Early December",
+              "what": "Regulator's report to prosecutor"
+            },
+            {
+              "when": "Mid-December",
+              "what": "Credit lines amended"
+            }
+          ]
+        },
+        "layout": "split"
+      },
+      "tldr": [
+        "A <strong>Luxembourg-based business services group</strong> planned job cuts at one French site in <strong>late October</strong>.",
+        "At the <strong>start of November</strong>, a report flagged <strong>going-concern risk</strong> as revenue and profitability fell.",
+        "In <strong>early December</strong>, France's market regulator sent its investigation report on the group's financial reporting to the <strong>financial prosecutor</strong>.",
+        "Less than two weeks later, in <strong>mid-December</strong>, the group signed an agreement with its banks to <strong>amend its credit lines</strong>. The restructuring work starts now."
+      ],
+      "body": [
+        {
+          "p": "Most companies that end up in a negotiation with their lenders get there slowly. This one got there in seven weeks. Between late October and mid-December, a Luxembourg-based business services group with operations in France moved through four events, each of which would be serious on its own. Read together, they describe a business whose lenders have just taken a much closer interest in how it is run."
+        },
+        {
+          "timeline": {
+            "title": "How the position changed",
+            "sub": "REPORTED EVENTS, IN ORDER",
+            "steps": [
+              {
+                "when": "Late October",
+                "what": "Job cuts planned",
+                "note": "A plan to cut jobs at one of the group's French sites is reported."
+              },
+              {
+                "when": "Start of November",
+                "what": "Going-concern risk flagged",
+                "note": "A report flags going-concern risks as revenue and profitability fall."
+              },
+              {
+                "when": "Early December",
+                "what": "Regulator's report to the prosecutor",
+                "note": "France's market regulator sends its investigation report on the group's financial reporting to the financial prosecutor."
+              },
+              {
+                "when": "Mid-December",
+                "what": "Credit lines amended",
+                "note": "The group signs an agreement with its banks to amend its credit lines."
+              }
+            ],
+            "source": "Source: StrategyAI judged signal, built from public reports. The company is not named."
+          }
+        },
+        {
+          "h2": "From cost pressure to the lenders"
+        },
+        {
+          "p": "The first two events are about trading. Job cuts at a site are a cost response to falling volume or margin. A going-concern flag is a statement that, on current trading and financing, there is material doubt about the company's ability to keep operating without change. Revenue and profitability were both falling. That combination puts pressure on the covenants in any credit facility, because covenants are usually set against earnings."
+        },
+        {
+          "p": "The third event is different in kind. When a market regulator passes its report on a company's financial reporting to the prosecutor, the question is no longer only whether the business is performing, but whether its reported numbers can be relied on. That matters to every stakeholder who lends against those numbers. Lenders who were already watching a going-concern risk now also have a reporting question to resolve."
+        },
+        {
+          "pull": "A bank amendment buys time. It rarely comes without conditions."
+        },
+        {
+          "p": "The fourth event, the agreement with the banks, came less than two weeks after the third. Amending credit lines is the usual way to avoid a default when covenants are under pressure: the lenders relax or reset the tests, extend the timetable, or change the facility, and the company gets room to stabilise. It is a sign that the banks are willing to support the business. It is not a sign that the problem is solved."
+        },
+        {
+          "h2": "What lenders usually ask for"
+        },
+        {
+          "p": "The terms of this amendment have not been reported, so the specifics are not known. In general, though, lenders who agree to amend facilities for a company with a going-concern flag and an open reporting question tend to ask for some combination of the same things. An independent business review, to test the plan the company is presenting. A short-term cash-flow forecast, often weekly, with regular reporting to the lending group. Milestones on cost reduction or asset sales. And, where confidence in reporting is in question, changes to the finance function or extra assurance over the numbers."
+        },
+        {
+          "p": "Each of those conditions is a piece of advisory work, and each has a deadline set by the lenders rather than by the company. That is what makes the weeks after an amendment so active. The board has to show progress quickly, while also dealing with the regulatory process and a workforce that has already seen cuts."
+        },
+        {
+          "h2": "The questions for the next quarter"
+        },
+        {
+          "p": "Three questions will shape what follows. First, is the plan behind the amendment credible on current trading, or does it need deeper cost or portfolio action? Second, how quickly can the group restore confidence in its reporting, and what does that require of its finance team, systems and controls? Third, does the business need new money, from existing holders or a new investor, before the amended facilities next come up for review?"
+        },
+        {
+          "callout": {
+            "title": "Where the work forms",
+            "items": [
+              "<strong>Independent business review.</strong> A view for the lending group on the plan, the cash position and the downside cases.",
+              "<strong>Cash and liquidity.</strong> A short-term cash-flow forecast and the reporting discipline the lenders will expect.",
+              "<strong>Forensic and reporting work.</strong> Support on the regulatory process, and controls work to restore confidence in the numbers.",
+              "<strong>Interim finance and transformation.</strong> Interim finance leadership, cost programmes and any disposals the plan requires."
+            ]
+          }
+        },
+        {
+          "p": "StrategyAI reads this as a sequence, not four separate headlines: trading weakened, the going-concern question followed, the reporting question arrived, and the banks have now set the terms. The next markers are the conditions attached to the amendment and the progress of the regulatory process. Advisers who are in the room now will be the ones shaping both."
+        }
+      ],
+      "cta": "See the companies in your coverage moving from cost pressure to their lenders.",
+      "photo": {
+        "url": "https://images.unsplash.com/photo-1744868562210-fffb7fa882d9",
+        "credit": "Albert Stoynov",
+        "link": "https://unsplash.com/photos/yellow-and-green-cables-are-neatly-connected-yhJVLxcquEY"
+      }
+    }
+  ]
+}
