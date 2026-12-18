@@ -1,0 +1,536 @@
+{
+  "date": "2026-12-18",
+  "articles": [
+    {
+      "track": "market",
+      "slug": "2026-12-18-market-space-capital-rises",
+      "title": "Space growth capital rose 78%. The rest of the industrial economy lost a third.",
+      "accent": "rose 78%",
+      "dek": "European space companies raised 1.92bn euros over the last two quarters, up from 1.08bn, the fastest rise of any sector. Over the same period growth capital into industrials fell 32%. Space now takes almost a third of the growth money going into the industrial economy, up from 15%.",
+      "description": "Space growth capital in Europe rose 78% to 1.92bn euros over the last two quarters on 31 rounds, while industrials fell 32% to 4.14bn. A quarter of space companies are overdue to raise, the lowest share of any sector. What the shift means for advisers.",
+      "sectors": [
+        "Industrials"
+      ],
+      "region": "Europe",
+      "cover": {
+        "headline": "Space pulls ahead",
+        "accent": "pulls ahead",
+        "sub": "Change in growth capital, last two quarters on the two before.",
+        "alt": "Bar chart of the change in growth capital over the last two quarters against the two before: Space up 78%, highlighted, TMT up 51%, Financial Services up 43%, Energy up 34% and Healthcare up 22%, with a line marking the European rise of 20%.",
+        "visual": {
+          "type": "bars",
+          "title": "Capital change, %",
+          "unit": "%",
+          "line": {
+            "value": 20,
+            "label": "Europe +20%"
+          },
+          "rows": [
+            {
+              "label": "Space",
+              "value": 78,
+              "hi": true
+            },
+            {
+              "label": "TMT",
+              "value": 51
+            },
+            {
+              "label": "Fin. Services",
+              "value": 43
+            },
+            {
+              "label": "Energy",
+              "value": 34
+            },
+            {
+              "label": "Healthcare",
+              "value": 22
+            }
+          ]
+        },
+        "layout": "panel"
+      },
+      "tldr": [
+        "European space companies raised <strong>1.92bn euros</strong> over the last two quarters, <strong>78% more</strong> than the 1.08bn of the two before. No sector rose faster.",
+        "Rounds barely moved, <strong>31 against 28</strong>, so the average round rose from <strong>38.7m to 62.1m euros</strong>. Across Europe the average is 25.4m.",
+        "Industrials went the other way: <strong>4.14bn euros, down 32%</strong>, on 73 rounds against 84. Space now takes <strong>32%</strong> of the growth capital in the two combined, up from 15%.",
+        "Only <strong>25%</strong> of space companies are overdue to raise, the lowest share of any sector, and <strong>34 of 130</strong> raised in the last six months."
+      ],
+      "body": [
+        {
+          "p": "European growth capital rose 20% over the last two quarters, to 39.09bn euros. Most of that story belongs to software, which we covered earlier this month. The sharpest move in any sector, though, came from one of the smallest. Space companies raised 1.92bn euros over the last two quarters, up 78% on the 1.08bn of the two quarters before. No other sector StrategyAI tracks came close."
+        },
+        {
+          "p": "The sector is small. StrategyAI tracks 130 active European space growth companies, about 1% of the 11,401 it follows across all sectors. Yet over the last two quarters those 130 companies took 4.9% of all European growth capital, up from 3.3% in the two quarters before. Investors are putting a growing share of their money into a very narrow group of businesses."
+        },
+        {
+          "chart": {
+            "type": "bars",
+            "title": "Change in growth capital, last two quarters on the two before",
+            "sub": "SECTORS THAT GREW, EUROPE",
+            "data": {
+              "unit": "%",
+              "rows": [
+                {
+                  "label": "Space (1.08bn to 1.92bn)",
+                  "value": 78,
+                  "hi": true
+                },
+                {
+                  "label": "TMT (14.10bn to 21.22bn)",
+                  "value": 51
+                },
+                {
+                  "label": "Financial Services (2.49bn to 3.57bn)",
+                  "value": 43
+                },
+                {
+                  "label": "Energy & Utilities (2.58bn to 3.47bn)",
+                  "value": 34
+                },
+                {
+                  "label": "Healthcare (3.55bn to 4.34bn)",
+                  "value": 22
+                },
+                {
+                  "label": "Europe, all sectors (32.59bn to 39.09bn)",
+                  "value": 20
+                }
+              ]
+            },
+            "source": "Source: StrategyAI market view, in euros."
+          }
+        },
+        {
+          "h2": "Bigger cheques, not more of them"
+        },
+        {
+          "p": "The rise did not come from more deals. Space companies closed 31 rounds over the last two quarters, against 28 in the two before. The average round rose from 38.7m euros to 62.1m, up 60%, and is now more than double the European average of 25.4m. Rounds of that size pay for launch capacity, manufacturing lines and the first serious commercial contracts. They are scale-up money, not seed money."
+        },
+        {
+          "pull": "Space now takes almost a third of the growth capital going into the industrial economy. Six months ago it took 15%."
+        },
+        {
+          "h2": "The money moved inside industrials"
+        },
+        {
+          "p": "The contrast with the wider industrial economy is stark. Growth capital into industrials fell 32% over the same period, from 6.05bn euros to 4.14bn, on 73 rounds against 84. Put the two together and the industrial economy raised 6.07bn euros over the last two quarters, against 7.13bn in the two before. Space took 32% of that total, up from 15%. Investors with an appetite for hardware have not left. They have concentrated on one part of it."
+        },
+        {
+          "table": {
+            "head": [
+              "Measure",
+              "Space",
+              "Industrials",
+              "Europe, all sectors"
+            ],
+            "rows": [
+              [
+                "Capital, last two quarters",
+                "1.92bn",
+                "4.14bn",
+                "39.09bn"
+              ],
+              [
+                "Change on the two before",
+                "+78%",
+                "-32%",
+                "+20%"
+              ],
+              [
+                "Rounds, last two quarters",
+                "31 (was 28)",
+                "73 (was 84)",
+                "1,538 (was 1,680)"
+              ],
+              [
+                "Average round",
+                "62.1m (was 38.7m)",
+                "56.8m (was 72.0m)",
+                "25.4m (was 19.4m)"
+              ],
+              [
+                "Overdue to raise",
+                "25%",
+                "49%",
+                "40%"
+              ],
+              [
+                "Exit-ready",
+                "10 companies (8%)",
+                "83 companies (13%)",
+                "1,184 companies (10%)"
+              ],
+              [
+                "Exits, last two quarters",
+                "2 (was 0)",
+                "7 (was 11)",
+                "236 (was 320)"
+              ]
+            ],
+            "source": "Source: StrategyAI market view, in euros. Overdue to raise means longer since the last round than the usual gap for companies at the same stage. Exit-ready means the top 10% on StrategyAI's exit-readiness score."
+          }
+        },
+        {
+          "p": "The pressure figures show the split clearly. Overdue to raise means it has been longer since a company's last round than the usual gap for companies at the same stage. In industrials, 49% of active growth companies are in that position. In space it is 25%, 32 of 130, the lowest share of any sector. And 34 space companies, 26% of the sector, raised in the last six months, twice the European share of 13%."
+        },
+        {
+          "h2": "Funded, but not yet saleable"
+        },
+        {
+          "p": "The other side of the picture is the exit market. Exit-ready means a company is in the top 10% on StrategyAI's exit-readiness score. Only 10 space companies qualify, 8% of the sector, below the European 10%. Two space companies were sold over the last two quarters, against none in the two before. This is a sector that investors are building, not one they are selling. Industrials is the reverse: capital is leaving, but 83 companies, 13% of the sector, are exit-ready."
+        },
+        {
+          "callout": {
+            "title": "Where the work forms",
+            "items": [
+              "<strong>Scale-up and operations.</strong> Manufacturing ramp-up, supply chain and quality systems for companies moving from prototypes to production on rounds of 60m euros and more.",
+              "<strong>Finance build-out.</strong> Project accounting, contract-level reporting and the controls that large institutional and public-sector customers expect.",
+              "<strong>Strategy for the industrial base.</strong> Industrial suppliers looking to win space work need market entry, partnership and capability assessments.",
+              "<strong>Sell-side in industrials.</strong> The 83 exit-ready industrial companies face thinner growth capital. A sale or a strategic partner is the likelier next step for many of them."
+            ]
+          }
+        },
+        {
+          "p": "For a Partner, the lesson is that sector labels hide the movement. A coverage plan built around industrials as one block will read a 32% fall and see a weak market. Inside it, one segment is raising bigger cheques than almost anyone in Europe, and its companies will spend the next year turning that money into factories, contracts and teams. The work is with the funded few in space, and with the saleable companies in the rest of industrials that capital is passing by."
+        }
+      ],
+      "cta": "See which space and industrial companies in your coverage have just raised, and which are overdue.",
+      "photo": {
+        "url": "https://images.unsplash.com/photo-1708738793054-32b71e3fc822",
+        "credit": "Kevin Stadnyk",
+        "link": "https://unsplash.com/photos/satellites-orbiting-above-blue-earth-HsqBGASgXJA"
+      }
+    },
+    {
+      "track": "intel",
+      "slug": "2026-12-18-intel-italy-small-cheques",
+      "title": "Italy's growth companies raise as often as Germany's. The cheques are less than half the size.",
+      "accent": "less than half the size",
+      "dek": "Italian growth companies closed 123 rounds over the last year, about as many per company as Germany, Spain or the UK. But the average Italian round was 9.5m euros, against 22.3m in Germany and 37.5m in the UK. Belgium, with half as many companies, raised more.",
+      "description": "Italy's 433 active growth companies raised 1.17bn euros in 123 rounds over the last year, an average round of 9.5m euros, the smallest of Europe's large economies. Only 6% are exit-ready and seven were sold, while Italian buyers made 14 acquisitions. What small, frequent rounds mean for advisers.",
+      "sectors": [
+        "Private Equity"
+      ],
+      "region": "Europe",
+      "cover": {
+        "headline": "Same pace, smaller cheques",
+        "accent": "smaller cheques",
+        "sub": "Average growth round over the last year, euros.",
+        "alt": "Two large figures side by side: 9.5m euros, the average Italian growth round over the last year, and 22.3m euros, the average German round.",
+        "visual": {
+          "type": "split",
+          "cells": [
+            {
+              "value": "9.5m",
+              "label": "Average Italian growth round"
+            },
+            {
+              "value": "22.3m",
+              "label": "Average German growth round"
+            }
+          ]
+        },
+        "layout": "split"
+      },
+      "tldr": [
+        "Italian growth companies raised <strong>1.17bn euros in 123 rounds</strong> over the last year. That is about 28 rounds per 100 companies, in line with Germany (29), Spain (29) and the UK (30).",
+        "The average Italian round was <strong>9.5m euros</strong>, against <strong>22.3m</strong> in Germany, 14.5m in Spain and 37.5m in the UK. Belgium raised <strong>1.71bn</strong> with about half as many companies.",
+        "Only <strong>32%</strong> of Italian growth companies are overdue to raise, against 40% across Europe. Only <strong>6%</strong> are exit-ready, against 10%.",
+        "Seven Italian growth companies were sold, four of them to foreign buyers. Italian buyers made <strong>14 acquisitions</strong>, twice as many."
+      ],
+      "body": [
+        {
+          "p": "Italy is one of Europe's largest economies, but it barely registers in European growth capital. StrategyAI tracks 433 active Italian growth companies. Over the last year they raised 1.17bn euros. Spain raised three times as much, Germany nearly ten times as much. Belgium, with 224 active growth companies, about half as many, raised 1.71bn."
+        },
+        {
+          "p": "The easy explanation would be that Italian companies struggle to raise. The data says otherwise. Italian growth companies closed 123 rounds over the last year, about 28 for every 100 active companies. Germany managed 29, Spain 29 and the UK 30. France, at 23, was slower. Italian companies go back to investors as often as anyone in Europe. They come away with much less."
+        },
+        {
+          "chart": {
+            "type": "bars",
+            "title": "Average growth round over the last year",
+            "sub": "BY COUNTRY, EUROS",
+            "data": {
+              "unit": "m",
+              "rows": [
+                {
+                  "label": "France (235 rounds)",
+                  "value": 40.7
+                },
+                {
+                  "label": "UK (771 rounds)",
+                  "value": 37.5
+                },
+                {
+                  "label": "Netherlands (127 rounds)",
+                  "value": 29.5
+                },
+                {
+                  "label": "Belgium (71 rounds)",
+                  "value": 24.1
+                },
+                {
+                  "label": "Germany (500 rounds)",
+                  "value": 22.3
+                },
+                {
+                  "label": "Spain (245 rounds)",
+                  "value": 14.5
+                },
+                {
+                  "label": "Italy (123 rounds)",
+                  "value": 9.5,
+                  "hi": true
+                }
+              ]
+            },
+            "source": "Source: StrategyAI capital model on tech.eu Funding Explorer data (CC BY 4.0). Capital raised divided by rounds, last 365 days."
+          }
+        },
+        {
+          "h2": "Funded in steps, not leaps"
+        },
+        {
+          "p": "The average Italian round over the last year was 9.5m euros. In Germany it was 22.3m, in the UK 37.5m and in France 40.7m. Italian rounds are less than half the German size and about a quarter of the British. Spain, at 14.5m, is the nearest large economy, and it is still half as large again."
+        },
+        {
+          "p": "Small, frequent rounds have a clear effect. Overdue to raise means it has been longer since a company's last round than the usual gap for companies at the same stage. Across Europe 40% of growth companies are in that position. In Italy it is 32%, 140 of 433. Italian companies are rarely left waiting for money. They raise little and often, which keeps them going from one step to the next."
+        },
+        {
+          "pull": "Italian companies go back to investors as often as anyone in Europe. They come away with much less."
+        },
+        {
+          "p": "The cost shows up at the other end. Exit-ready means a company is in the top 10% on StrategyAI's exit-readiness score. Across Europe, 10% of growth companies qualify. In Italy it is 6%, 27 companies. In Germany and the UK it is 12%, in France 13%. A company funded in steps of 10m euros rarely reaches the scale a buyer pays for."
+        },
+        {
+          "table": {
+            "head": [
+              "Country",
+              "Active",
+              "Rounds",
+              "Capital",
+              "Average round",
+              "Overdue",
+              "Exit-ready",
+              "Exits"
+            ],
+            "rows": [
+              [
+                "UK",
+                "2,594",
+                "771",
+                "28.88bn",
+                "37.5m",
+                "40%",
+                "12%",
+                "71"
+              ],
+              [
+                "France",
+                "1,014",
+                "235",
+                "9.57bn",
+                "40.7m",
+                "42%",
+                "13%",
+                "41"
+              ],
+              [
+                "Germany",
+                "1,715",
+                "500",
+                "11.14bn",
+                "22.3m",
+                "41%",
+                "12%",
+                "80"
+              ],
+              [
+                "Spain",
+                "847",
+                "245",
+                "3.54bn",
+                "14.5m",
+                "40%",
+                "9%",
+                "19"
+              ],
+              [
+                "Italy",
+                "433",
+                "123",
+                "1.17bn",
+                "9.5m",
+                "32%",
+                "6%",
+                "7"
+              ]
+            ],
+            "source": "Source: StrategyAI capital model on tech.eu Funding Explorer data (CC BY 4.0), last 365 days, euros. Exit-ready means the top 10% on StrategyAI's exit-readiness score."
+          }
+        },
+        {
+          "h2": "A buyer, not a seller"
+        },
+        {
+          "p": "Seven Italian growth companies were sold over the last year, under 2% of the active base, against 5% in Germany and 4% in France. Four of the seven went to foreign buyers. Yet Italian acquirers made 14 acquisitions in the same period, twice as many as the country sold. Among the five largest European economies, no other comes close to that ratio: German buyers made 84 acquisitions against 80 German companies sold, and Spanish buyers 18 against 19."
+        },
+        {
+          "p": "Put together, the picture is of a market where growth companies stay small for longer and established Italian groups are active buyers, often of businesses outside Italy. That is a different advisory market from the UK or Germany. The large sell-side processes are rarer. The work sits earlier: helping companies raise the round that changes their scale, and helping Italian acquirers find and integrate targets."
+        },
+        {
+          "callout": {
+            "title": "Where the work forms",
+            "items": [
+              "<strong>Scale capital.</strong> Preparing Italian growth companies for a larger round, including the reporting, governance and international investor case that a 30m euro raise requires.",
+              "<strong>Buy-and-build.</strong> Consolidating small, well-funded Italian companies into platforms that reach the scale buyers pay for.",
+              "<strong>Buy-side support.</strong> Target screening, due diligence and integration for Italian acquirers, who are buying twice as often as their market sells.",
+              "<strong>Cross-border sale preparation.</strong> Four of seven Italian exits went abroad: vendor due diligence and positioning for foreign buyers."
+            ]
+          }
+        },
+        {
+          "p": "For a Partner, Italy is easy to dismiss on the headline figure. It should not be. The companies are active, raising regularly and under less capital pressure than most of Europe. What they lack is scale. The adviser who helps an Italian company take its next step in size, or helps an Italian group buy several of them, is working where this market actually moves."
+        }
+      ],
+      "cta": "See the Italian growth companies in your coverage, their last round and their exit-readiness score.",
+      "photo": {
+        "url": "https://images.unsplash.com/photo-1578731397127-52e569dcb46d",
+        "credit": "Gregory Smirnov",
+        "link": "https://unsplash.com/photos/aerial-photo-of-city-buildings-g8lIWcjbdgU"
+      }
+    },
+    {
+      "track": "signal",
+      "slug": "2026-12-18-signal-nordic-industrial-three-moves",
+      "title": "A Nordic industrial group has made three portfolio moves in under four months. It is shrinking to its core.",
+      "accent": "shrinking to its core",
+      "dek": "A large Nordic-listed industrial manufacturer announced a major job-cut programme in September, handed a division to its shareholders as a separate company in November and agreed in mid-December to sell a further business, booking an impairment. One move is news. Three in a row is a programme.",
+      "description": "A large Nordic-listed industrial manufacturer cut jobs in September, distributed a division to shareholders in November and agreed to sell another unit in mid-December. What a portfolio programme like this leaves behind, and where the advisory work forms.",
+      "sectors": [
+        "Industrials"
+      ],
+      "region": "Europe",
+      "cover": {
+        "headline": "Three moves. One programme.",
+        "accent": "One programme.",
+        "sub": "A Nordic-listed industrial group, September to December.",
+        "alt": "A timeline of four steps: a large job-cut programme in September, a division distributed to shareholders in November, an agreement to sell a further business in mid-December, and the sale still to complete.",
+        "visual": {
+          "type": "timeline",
+          "title": "The sequence",
+          "steps": [
+            {
+              "when": "September",
+              "what": "Large job-cut programme"
+            },
+            {
+              "when": "November",
+              "what": "Division handed to shareholders"
+            },
+            {
+              "when": "Mid-December",
+              "what": "Further unit to be sold"
+            },
+            {
+              "when": "Next",
+              "what": "Sale to complete"
+            }
+          ]
+        },
+        "layout": "photo"
+      },
+      "tldr": [
+        "A <strong>large Nordic-listed industrial manufacturer</strong> has made <strong>three portfolio moves</strong> in under four months.",
+        "<strong>September:</strong> a large job-cut programme. <strong>November:</strong> a division distributed to shareholders as a separate company. <strong>Mid-December:</strong> agreement to sell a further business, with an impairment booked.",
+        "The group says the moves sharpen its <strong>industrial focus</strong>. The sale has been agreed but has still to complete.",
+        "The work is in <strong>separation, stranded cost and the operating model</strong> of what remains, and on the buyer's side of the sale."
+      ]
+      ,
+      "body": [
+        {
+          "p": "A job-cut announcement from a large industrial group is common enough. A spin-off is rarer. A disposal on top of both, inside four months, is a pattern. That is what StrategyAI's signals show at a large Nordic-listed industrial manufacturer. Since September the group has cut jobs, handed one division to its shareholders as a separate company and, in mid-December, agreed to sell a further business. Each move on its own could be routine portfolio housekeeping. In sequence they describe a group deliberately shrinking to a narrower industrial core."
+        },
+        {
+          "timeline": {
+            "title": "How the group changed shape",
+            "sub": "REPORTED EVENTS, IN ORDER",
+            "steps": [
+              {
+                "when": "September",
+                "what": "Large job-cut programme",
+                "note": "The group announces a large programme of job cuts."
+              },
+              {
+                "when": "November",
+                "what": "Division distributed to shareholders",
+                "note": "A division leaves the group and becomes a separate company, owned directly by the group's shareholders."
+              },
+              {
+                "when": "Mid-December",
+                "what": "Agreement to sell a further business",
+                "note": "The group agrees to divest another business as part of its industrial focus, and books an impairment on it."
+              },
+              {
+                "when": "Next",
+                "what": "Sale to complete",
+                "note": "The agreed sale has still to close."
+              }
+            ],
+            "source": "Source: StrategyAI judged signal, built from public reports. The company is not named."
+          }
+        },
+        {
+          "h2": "Why the sequence matters more than any one move"
+        },
+        {
+          "p": "Groups rarely announce a portfolio programme as a programme. They announce the pieces: a cost plan here, a separation there, a disposal some weeks later. An adviser who reads them one at a time sees three unrelated stories. Read together, they show a board that has decided what the group should be and is removing everything else. That decision tends to produce more moves, not fewer, until the portfolio matches the plan."
+        },
+        {
+          "pull": "One move is news. Three in a row is a programme, and programmes produce more moves, not fewer."
+        },
+        {
+          "p": "The impairment is a useful detail. A group books an impairment on a business it is selling when the agreed terms value that business below what the group carried it at. Management has accepted a lower value in order to exit. That says the priority is focus, not price, and it suggests the remaining non-core units would be sold on similar terms if the right buyer appears."
+        },
+        {
+          "h2": "What the moves leave behind"
+        },
+        {
+          "p": "Each step creates its own work, and the work overlaps. A spin-off leaves a parent with head-office functions sized for a larger group: finance, IT, procurement and shared services that used to be paid for by a division that has gone. That is stranded cost. A disposal adds more of it, and usually a set of transitional service agreements under which the seller keeps running systems or services for the buyer for a period. Meanwhile the job-cut programme is still being delivered across the business that remains."
+        },
+        {
+          "p": "The group that comes out of this is smaller and more focused, but its operating model was designed for the larger group it used to be. Reporting lines, the cost base, the finance function and the systems estate all need to be redrawn around the core. That work does not finish when the sale closes; it starts there."
+        },
+        {
+          "h2": "The wider market"
+        },
+        {
+          "p": "The move fits a broader pattern in European industrials. Growth capital into the sector fell 32% over the last two quarters, to 4.14bn euros, and only seven industrial growth companies were sold, against eleven in the two quarters before. With less fresh money and fewer exits, large groups are reshaping themselves through separations and disposals rather than waiting for the market to come to them."
+        },
+        {
+          "callout": {
+            "title": "Where the work forms",
+            "items": [
+              "<strong>Separation and carve-out.</strong> Standalone financials, transitional service agreements and the day-one readiness the disposal needs before it closes.",
+              "<strong>Stranded cost.</strong> Resizing central functions for a group that has lost a division and is about to lose another business.",
+              "<strong>Operating model for the core.</strong> Redesigning the organisation, finance function and systems estate around the narrower industrial focus.",
+              "<strong>Buy-side work.</strong> The acquirer of the business being sold needs integration planning and support taking over services from the seller.",
+              "<strong>Further disposals.</strong> A board that has accepted an impairment to exit one business may sell others. Portfolio reviews and vendor due diligence follow."
+            ]
+          }
+        },
+        {
+          "p": "For a Partner, the timing is the point. The agreed sale has still to complete, and the operating-model work for the remaining group has hardly started. The advisers who arrive now, with a view on stranded cost and the shape of the core business, are early. The ones who wait for the next announcement will be responding to a programme that someone else is already helping to run."
+        }
+      ],
+      "cta": "See the industrial groups in your coverage making their second and third portfolio move.",
+      "photo": {
+        "url": "https://images.unsplash.com/photo-1764185800646-f75f7e16e465",
+        "credit": "MGR P",
+        "link": "https://unsplash.com/photos/industrial-factory-floor-with-machinery-and-yellow-lines-HNLlzPGbTBM"
+      }
+    }
+  ]
+}
