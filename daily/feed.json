@@ -1,6 +1,69 @@
 {
- "updated": "2026-12-17T09:35:36.714Z",
+ "updated": "2026-12-18T09:35:54.370Z",
  "articles": [
+  {
+   "slug": "2026-12-18-market-space-capital-rises",
+   "date": "2026-12-18",
+   "track": "market",
+   "trackLabel": "Market",
+   "title": "Space growth capital rose 78%. The rest of the industrial economy lost a third.",
+   "dek": "European space companies raised 1.92bn euros over the last two quarters, up from 1.08bn, the fastest rise of any sector. Over the same period growth capital into industrials fell 32%. Space now takes almost a third of the growth money going into the industrial economy, up from 15%.",
+   "sectors": [
+    "Industrials"
+   ],
+   "region": "Europe",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1708738793054-32b71e3fc822?w=1400&q=80&auto=format&fit=crop",
+    "credit": "Kevin Stadnyk",
+    "link": "https://unsplash.com/photos/satellites-orbiting-above-blue-earth-HsqBGASgXJA"
+   },
+   "readMin": 4,
+   "url": "https://strategyai.co.uk/research/2026-12-18-market-space-capital-rises",
+   "share": "https://research.strategyai.co.uk/daily/2026-12-18-market-space-capital-rises/",
+   "cover": "https://research.strategyai.co.uk/daily/2026-12-18-market-space-capital-rises/cover.png"
+  },
+  {
+   "slug": "2026-12-18-intel-italy-small-cheques",
+   "date": "2026-12-18",
+   "track": "intel",
+   "trackLabel": "Intel",
+   "title": "Italy's growth companies raise as often as Germany's. The cheques are less than half the size.",
+   "dek": "Italian growth companies closed 123 rounds over the last year, about as many per company as Germany, Spain or the UK. But the average Italian round was 9.5m euros, against 22.3m in Germany and 37.5m in the UK. Belgium, with half as many companies, raised more.",
+   "sectors": [
+    "Private Equity"
+   ],
+   "region": "Europe",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1578731397127-52e569dcb46d?w=1400&q=80&auto=format&fit=crop",
+    "credit": "Gregory Smirnov",
+    "link": "https://unsplash.com/photos/aerial-photo-of-city-buildings-g8lIWcjbdgU"
+   },
+   "readMin": 4,
+   "url": "https://strategyai.co.uk/research/2026-12-18-intel-italy-small-cheques",
+   "share": "https://research.strategyai.co.uk/daily/2026-12-18-intel-italy-small-cheques/",
+   "cover": "https://research.strategyai.co.uk/daily/2026-12-18-intel-italy-small-cheques/cover.png"
+  },
+  {
+   "slug": "2026-12-18-signal-nordic-industrial-three-moves",
+   "date": "2026-12-18",
+   "track": "signal",
+   "trackLabel": "Signal",
+   "title": "A Nordic industrial group has made three portfolio moves in under four months. It is shrinking to its core.",
+   "dek": "A large Nordic-listed industrial manufacturer announced a major job-cut programme in September, handed a division to its shareholders as a separate company in November and agreed in mid-December to sell a further business, booking an impairment. One move is news. Three in a row is a programme.",
+   "sectors": [
+    "Industrials"
+   ],
+   "region": "Europe",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1764185800646-f75f7e16e465?w=1400&q=80&auto=format&fit=crop",
+    "credit": "MGR P",
+    "link": "https://unsplash.com/photos/industrial-factory-floor-with-machinery-and-yellow-lines-HNLlzPGbTBM"
+   },
+   "readMin": 4,
+   "url": "https://strategyai.co.uk/research/2026-12-18-signal-nordic-industrial-three-moves",
+   "share": "https://research.strategyai.co.uk/daily/2026-12-18-signal-nordic-industrial-three-moves/",
+   "cover": "https://research.strategyai.co.uk/daily/2026-12-18-signal-nordic-industrial-three-moves/cover.png"
+  },
   {
    "slug": "2026-12-17-market-consumer-cheques-shrink",
    "date": "2026-12-17",
