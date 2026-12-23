@@ -1,6 +1,69 @@
 {
- "updated": "2026-12-18T09:35:54.370Z",
+ "updated": "2026-12-23T09:35:07.742Z",
  "articles": [
+  {
+   "slug": "2026-12-23-market-france-fewer-bigger-rounds",
+   "date": "2026-12-23",
+   "track": "market",
+   "trackLabel": "Market",
+   "title": "France raised 85% of Germany's growth capital on fewer than half the rounds",
+   "dek": "French growth companies raised 9.50bn euros over the last year, against 11.24bn in Germany. France needed 232 rounds to do it. Germany needed 503. The totals look alike, but the two markets need covering in different ways.",
+   "sectors": [
+    "Private Equity"
+   ],
+   "region": "Europe",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1776625722949-b70e0367dbce?w=1400&q=80&auto=format&fit=crop",
+    "credit": "Howard Walsh",
+    "link": "https://unsplash.com/photos/a-wide-avenue-lined-with-trees-leading-to-modern-skyscrapers-QTU8S9By4Y8"
+   },
+   "readMin": 4,
+   "url": "https://strategyai.co.uk/research/2026-12-23-market-france-fewer-bigger-rounds",
+   "share": "https://research.strategyai.co.uk/daily/2026-12-23-market-france-fewer-bigger-rounds/",
+   "cover": "https://research.strategyai.co.uk/daily/2026-12-23-market-france-fewer-bigger-rounds/cover.png"
+  },
+  {
+   "slug": "2026-12-23-intel-netherlands-waiting-not-selling",
+   "date": "2026-12-23",
+   "track": "intel",
+   "trackLabel": "Intel",
+   "title": "The Netherlands has more companies waiting to raise and fewer ready to sell",
+   "dek": "45% of Dutch growth companies are overdue to raise, the highest share of any large European market. Only 8% are ready for an exit. When neither a round nor a sale is close, the advisory work starts earlier.",
+   "sectors": [
+    "Private Equity"
+   ],
+   "region": "Europe",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1526505917130-857817501277?w=1400&q=80&auto=format&fit=crop",
+    "credit": "Stijn Hanegraaf",
+    "link": "https://unsplash.com/photos/aerial-view-photography-of-city-MnVF9RoStbw"
+   },
+   "readMin": 4,
+   "url": "https://strategyai.co.uk/research/2026-12-23-intel-netherlands-waiting-not-selling",
+   "share": "https://research.strategyai.co.uk/daily/2026-12-23-intel-netherlands-waiting-not-selling/",
+   "cover": "https://research.strategyai.co.uk/daily/2026-12-23-intel-netherlands-waiting-not-selling/cover.png"
+  },
+  {
+   "slug": "2026-12-23-signal-consumer-group-new-finance-chief",
+   "date": "2026-12-23",
+   "track": "signal",
+   "trackLabel": "Signal",
+   "title": "A European consumer group with a covenant breach behind it is changing its finance chief",
+   "dek": "Loan covenants were breached in 2025 and net debt ended that year higher. This month a significant shareholder wrote down its holding and a new finance chief was named. The appointment starts in February, and the weeks before it matter.",
+   "sectors": [
+    "Consumer & Retail"
+   ],
+   "region": "Europe",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1582653291997-079a1c04e5a1?w=1400&q=80&auto=format&fit=crop",
+    "credit": "Danielle Cerullo",
+    "link": "https://unsplash.com/photos/white-and-gray-office-rolling-chairs-bIZJRVBLfOM"
+   },
+   "readMin": 4,
+   "url": "https://strategyai.co.uk/research/2026-12-23-signal-consumer-group-new-finance-chief",
+   "share": "https://research.strategyai.co.uk/daily/2026-12-23-signal-consumer-group-new-finance-chief/",
+   "cover": "https://research.strategyai.co.uk/daily/2026-12-23-signal-consumer-group-new-finance-chief/cover.png"
+  },
   {
    "slug": "2026-12-18-market-space-capital-rises",
    "date": "2026-12-18",
