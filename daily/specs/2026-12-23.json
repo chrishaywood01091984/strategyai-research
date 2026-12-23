@@ -1,0 +1,282 @@
+{
+  "date": "2026-12-23",
+  "articles": [
+    {
+      "track": "market",
+      "slug": "2026-12-23-market-france-fewer-bigger-rounds",
+      "title": "France raised 85% of Germany's growth capital on fewer than half the rounds",
+      "accent": "fewer than half the rounds",
+      "dek": "French growth companies raised 9.50bn euros over the last year, against 11.24bn in Germany. France needed 232 rounds to do it. Germany needed 503. The totals look alike, but the two markets need covering in different ways.",
+      "description": "France raised 9.50bn euros of growth capital in 232 rounds over the last year. Germany raised 11.24bn in 503. The average French round was 40.9m euros, against 22.3m in Germany. What that difference means for advisers covering both markets.",
+      "sectors": ["Private Equity"],
+      "region": "Europe",
+      "cover": {
+        "headline": "Similar money. Different market.",
+        "accent": "Different market.",
+        "sub": "Average growth round over the last year, in euros.",
+        "alt": "Bar chart of the average growth round over the last year in euros: France 40.9m, UK 37.3m, Sweden 30.2m, Germany 22.3m and Spain 14.5m.",
+        "visual": {
+          "type": "bars",
+          "title": "Average growth round",
+          "unit": "m",
+          "rows": [
+            { "label": "France", "value": 40.9, "hi": true },
+            { "label": "UK", "value": 37.3 },
+            { "label": "Sweden", "value": 30.2 },
+            { "label": "Germany", "value": 22.3 },
+            { "label": "Spain", "value": 14.5 }
+          ]
+        },
+        "layout": "split"
+      },
+      "tldr": [
+        "French growth companies raised <strong>9.50bn euros in 232 rounds</strong> over the last year. German companies raised <strong>11.24bn in 503</strong>.",
+        "The average French round was <strong>40.9m euros</strong>, against <strong>22.3m</strong> in Germany and 37.3m in the UK.",
+        "<strong>12%</strong> of French rounds were mega rounds, StrategyAI's largest size class. In Germany it was <strong>6%</strong>.",
+        "Pressure is almost the same in both: <strong>42%</strong> of French and <strong>41%</strong> of German growth companies are overdue to raise."
+      ],
+      "body": [
+        { "p": "On the headline figure, France and Germany are close. French growth companies raised 9.50bn euros over the last year, 85% of the 11.24bn raised in Germany. A Partner planning European coverage could look at those two totals and give each country similar treatment. The round count says that would be a mistake." },
+        { "p": "Germany's total came from 503 rounds. France's came from 232, or 46% as many. The average French round was therefore 40.9m euros, nearly twice the German average of 22.3m and slightly above the UK at 37.3m. Among Europe's larger growth markets, France writes the biggest average cheque." },
+        {
+          "chart": {
+            "type": "bars",
+            "title": "Average growth round over the last year",
+            "sub": "SELECTED MARKETS, EUROS",
+            "data": {
+              "unit": "m",
+              "rows": [
+                { "label": "France (232 rounds)", "value": 40.9, "hi": true },
+                { "label": "UK (773 rounds)", "value": 37.3 },
+                { "label": "Sweden (167 rounds)", "value": 30.2 },
+                { "label": "Netherlands (131 rounds)", "value": 28.9 },
+                { "label": "Germany (503 rounds)", "value": 22.3 },
+                { "label": "Spain (244 rounds)", "value": 14.5 },
+                { "label": "Switzerland (233 rounds)", "value": 9.7 }
+              ]
+            },
+            "source": "Source: StrategyAI market view, last 365 days. Average round is capital raised divided by the number of rounds."
+          }
+        },
+        { "h2": "It is not only a question of size" },
+        { "p": "Germany has more growth companies, so some of the gap is simple arithmetic. StrategyAI tracks 1,711 active growth companies there and 1,011 in France. But the gap remains after adjusting for that. Over the last year Germany closed about 29 rounds for every 100 active companies. France closed about 23. French companies went to investors less often, and came away with more when they did." },
+        { "p": "The largest rounds explain part of it. France recorded 28 mega rounds, StrategyAI's largest size class, against 31 in Germany. The counts are nearly level, but those 28 make up 12% of all French rounds, while Germany's 31 make up 6%. In France, about one round in eight is a very large one. In Germany it is about one in sixteen." },
+        { "pull": "French companies went to investors less often, and came away with more when they did." },
+        { "p": "Spain and Switzerland make the point from the other side. Each closed about as many rounds as France, 244 and 233. Spain raised 3.54bn euros from them and Switzerland 2.25bn. A similar number of deals produced roughly a third and a quarter of the French total. Round counts alone would put the three countries level. Capital alone would put France beside Germany. A coverage plan needs both." },
+        {
+          "table": {
+            "head": ["Measure, last year", "France", "Germany"],
+            "rows": [
+              ["Active growth companies", "1,011", "1,711"],
+              ["Capital raised", "9.50bn", "11.24bn"],
+              ["Rounds", "232", "503"],
+              ["Average round", "40.9m", "22.3m"],
+              ["Rounds per 100 active companies", "23", "29"],
+              ["Mega rounds", "28", "31"],
+              ["Overdue to raise", "426 (42%)", "702 (41%)"],
+              ["Exit-ready", "130 (13%)", "202 (12%)"],
+              ["Companies sold", "41", "82"]
+            ],
+            "source": "Source: StrategyAI market view, last 365 days, euros. Exit-ready means the top 10% on StrategyAI's exit-readiness score."
+          }
+        },
+        { "h2": "The pressure is the same" },
+        { "p": "The surprise is what does not differ. Overdue to raise means it has been longer since a company's last round than the usual gap for companies at the same stage. In France that describes 426 of 1,011 growth companies, or 42%. In Germany it describes 702 of 1,711, or 41%. The European figure is 40%. Bigger cheques at the top of the French market have not left the rest of it in better shape." },
+        { "p": "Exit readiness is close too. Exit-ready means a company sits in the top 10% on StrategyAI's exit-readiness score. In France 13% of growth companies qualify, and in Germany 12%. Sales are more frequent in Germany: 82 companies over the year, twice the French 41, or about 5% of the active base against 4%. Foreign buyers took just over half in each country, 23 of 41 in France and 47 of 82 in Germany." },
+        { "p": "So the two markets share a long tail with the same needs, and differ at the top. That is a useful distinction for anyone deciding where to put senior time. In France, a short list of well-funded companies accounts for much of the scale-up opportunity, and most serious advisers will know the same names. In Germany the opportunity is spread across more, smaller raises, which rewards breadth, a sector view and an offer priced for a company that has just raised 20m euros rather than 100m." },
+        {
+          "callout": {
+            "title": "Where the work forms",
+            "items": [
+              "<strong>Scale-up in France.</strong> Operating model, finance build-out and international expansion for a short list of companies that have just taken in a large round.",
+              "<strong>Repeatable offers in Germany.</strong> Smaller, well-defined pieces of growth and finance work that suit many mid-sized raises.",
+              "<strong>Refinancing and cost in both.</strong> Runway, lender and cost work for the 1,128 companies across the two countries that are overdue to raise.",
+              "<strong>Cross-border sale preparation.</strong> Vendor due diligence and equity story for exit-ready companies whose buyer is more likely than not to come from abroad."
+            ]
+          }
+        },
+        { "p": "For a Partner, the practical step is to stop comparing the two countries on capital raised. In France, ask which funded companies you already know and who is advising them. In Germany, ask how many you can reach at all. The money is similar. The way to win work from it is not." }
+      ],
+      "cta": "See the newly funded and the overdue companies in France and Germany.",
+      "photo": {
+        "url": "https://images.unsplash.com/photo-1776625722949-b70e0367dbce",
+        "credit": "Howard Walsh",
+        "link": "https://unsplash.com/photos/a-wide-avenue-lined-with-trees-leading-to-modern-skyscrapers-QTU8S9By4Y8"
+      }
+    },
+    {
+      "track": "intel",
+      "slug": "2026-12-23-intel-netherlands-waiting-not-selling",
+      "title": "The Netherlands has more companies waiting to raise and fewer ready to sell",
+      "accent": "fewer ready to sell",
+      "dek": "45% of Dutch growth companies are overdue to raise, the highest share of any large European market. Only 8% are ready for an exit. When neither a round nor a sale is close, the advisory work starts earlier.",
+      "description": "350 of 780 active Dutch growth companies are overdue to raise, 45% against 40% across Europe, while only 8% are exit-ready against 11%. The Netherlands also closes the fewest rounds per company of any large European market. What that means for advisers.",
+      "sectors": ["Private Equity"],
+      "region": "Europe",
+      "cover": {
+        "headline": "Waiting, not selling",
+        "accent": "not selling",
+        "sub": "Dutch growth companies, December 2026.",
+        "alt": "Two large figures side by side: 45% of Dutch growth companies are overdue to raise, against 40% across Europe, and 8% are exit-ready, against 11% across Europe.",
+        "visual": {
+          "type": "split",
+          "cells": [
+            { "value": "45%", "label": "overdue to raise (Europe 40%)" },
+            { "value": "8%", "label": "exit-ready (Europe 11%)" }
+          ]
+        },
+        "layout": "photo"
+      },
+      "tldr": [
+        "<strong>350 of 780</strong> active Dutch growth companies (<strong>45%</strong>) are overdue to raise, against 40% across Europe.",
+        "Only <strong>61</strong> (<strong>8%</strong>) are exit-ready, against 11% across Europe. That is nearly six overdue companies for each exit-ready one.",
+        "Dutch companies closed about <strong>17 rounds per 100 companies</strong> over the last year, the fewest of any market with more than 200 active companies. Germany and the UK managed 29 and 30.",
+        "Just <strong>14</strong> Dutch growth companies were sold in the year, 10 of them to foreign buyers."
+      ],
+      "body": [
+        { "p": "A growth company that needs money has two obvious routes: raise a round or find a buyer. In the Netherlands, more companies than usual are short of both. StrategyAI tracks 780 active Dutch growth companies. Of those, 350 are overdue to raise, meaning it has been longer since their last round than the usual gap for companies at the same stage. That is 45%, against 40% across Europe." },
+        { "p": "At the same time only 61 are exit-ready, meaning they sit in the top 10% on StrategyAI's exit-readiness score. That is 8% of the Dutch total, against 11% across Europe. Either figure alone would be unremarkable. Together they describe a market with more companies under pressure and fewer with an easy way out." },
+        {
+          "chart": {
+            "type": "bars",
+            "title": "Share of growth companies overdue to raise",
+            "sub": "SELECTED MARKETS WITH MORE THAN 200 ACTIVE COMPANIES",
+            "data": {
+              "unit": "%",
+              "rows": [
+                { "label": "Netherlands (350 of 780)", "value": 45, "hi": true },
+                { "label": "Austria (96 of 219)", "value": 44 },
+                { "label": "France (426 of 1,011)", "value": 42 },
+                { "label": "Germany (702 of 1,711)", "value": 41 },
+                { "label": "UK (1,036 of 2,595)", "value": 40 },
+                { "label": "Switzerland (255 of 717)", "value": 36 },
+                { "label": "Sweden (169 of 475)", "value": 36 }
+              ]
+            },
+            "source": "Source: StrategyAI market view, December 2026. Europe as a whole is at 40%."
+          }
+        },
+        { "h2": "The money is there. The rounds are not." },
+        { "p": "This is not a country starved of capital. Dutch growth companies raised 3.78bn euros over the last year, more than Spain, which has more active companies. The average Dutch round was 28.9m euros, larger than Germany's 22.3m and twice Spain's 14.5m." },
+        { "p": "What is missing is frequency. Dutch companies closed 131 rounds in the year, about 17 for every 100 active companies. Germany and Spain closed about 29, the UK 30 and Sweden 35. Of the 13 European markets with more than 200 active growth companies, the Netherlands has the lowest rate. Healthy cheques are reaching relatively few companies, and the queue behind them is getting older." },
+        { "pull": "Healthy cheques are reaching relatively few companies, and the queue behind them is getting older." },
+        {
+          "table": {
+            "head": ["Country", "Active", "Overdue", "Exit-ready", "Rounds per 100", "Average round", "Sold"],
+            "rows": [
+              ["Netherlands", "780", "45%", "8%", "17", "28.9m", "14"],
+              ["France", "1,011", "42%", "13%", "23", "40.9m", "41"],
+              ["Germany", "1,711", "41%", "12%", "29", "22.3m", "82"],
+              ["Spain", "843", "40%", "9%", "29", "14.5m", "19"],
+              ["UK", "2,595", "40%", "12%", "30", "37.3m", "68"],
+              ["Sweden", "475", "36%", "16%", "35", "30.2m", "12"]
+            ],
+            "source": "Source: StrategyAI market view. Rounds, average round (euros) and companies sold cover the last 365 days."
+          }
+        },
+        { "h2": "Why a sale is not the easy answer" },
+        { "p": "In most markets, some of the overdue companies resolve the problem by selling. The ratio between the two groups shows how realistic that is. Across Europe there are just under four overdue companies for each exit-ready one. In Germany and the UK it is a little over three, and in Sweden just over two. In the Netherlands it is nearly six." },
+        { "p": "The sales record fits. Fourteen Dutch growth companies were sold over the last year, under 2% of the active base, against about 5% in Germany and 4% in France. Ten of the 14 went to buyers from abroad. Dutch companies do find buyers, but not often, and when they do the buyer usually needs to be persuaded from another country." },
+        { "p": "One way to size the gap: if the Netherlands matched the European average, about 37 fewer companies would be overdue and about 21 more would be exit-ready. Those are not large numbers. They are, however, a workable target list for a single practice." },
+        { "h2": "Earlier work, and longer" },
+        { "p": "For advisers this changes the order of the conversation. A sell-side mandate assumes a company that a buyer already wants. Many Dutch growth companies are a stage before that. They need time, which means refinancing and cost work, and then they need to become the kind of business a buyer or a new investor will back: cleaner reporting, a clearer margin story, fewer side projects. That is slower work than a sale process, but it begins sooner and there is less competition for it." },
+        {
+          "callout": {
+            "title": "Where the work forms",
+            "items": [
+              "<strong>Runway and refinancing.</strong> Cash planning, lender discussions and cost work for the 350 companies past their usual funding window.",
+              "<strong>Exit preparation.</strong> Reporting, margin improvement and equity story for companies one or two steps short of being saleable.",
+              "<strong>Cross-border buyer work.</strong> Finding and preparing for foreign acquirers, who bought 10 of the 14 Dutch companies sold.",
+              "<strong>Scale-up at the funded few.</strong> Operating model and finance build-out for the companies behind the year's 131 rounds."
+            ]
+          }
+        },
+        { "p": "A Partner who waits for Dutch companies to come to market will see a thin flow of sales. One who starts with the overdue list, and offers to help a company become ready rather than to sell it, is talking to a much larger group. If the sale comes later, that adviser will already be in the room." }
+      ],
+      "cta": "See which Dutch growth companies are overdue to raise, and which are ready to sell.",
+      "photo": {
+        "url": "https://images.unsplash.com/photo-1526505917130-857817501277",
+        "credit": "Stijn Hanegraaf",
+        "link": "https://unsplash.com/photos/aerial-view-photography-of-city-MnVF9RoStbw"
+      }
+    },
+    {
+      "track": "signal",
+      "slug": "2026-12-23-signal-consumer-group-new-finance-chief",
+      "title": "A European consumer group with a covenant breach behind it is changing its finance chief",
+      "accent": "changing its finance chief",
+      "dek": "Loan covenants were breached in 2025 and net debt ended that year higher. This month a significant shareholder wrote down its holding and a new finance chief was named. The appointment starts in February, and the weeks before it matter.",
+      "description": "A European consumer group breached its loan covenants in 2025, ended the year with higher net debt, and has now named a new finance chief to start in February 2027. Why the weeks before a CFO starts are when the advisory work takes shape.",
+      "sectors": ["Consumer & Retail"],
+      "region": "Europe",
+      "cover": {
+        "headline": "The first 100 days start now",
+        "accent": "start now",
+        "sub": "A European consumer group, 2025 to February 2027.",
+        "alt": "A timeline of four steps: loan covenants breached in 2025, net debt higher at the end of 2025, a shareholder write-down and a new CFO named in December 2026, and the new CFO starting in February 2027.",
+        "visual": {
+          "type": "timeline",
+          "title": "The sequence",
+          "steps": [
+            { "when": "2025", "what": "Loan covenants breached" },
+            { "when": "End of 2025", "what": "Net debt higher" },
+            { "when": "December 2026", "what": "Stake written down, new CFO named" },
+            { "when": "February 2027", "what": "New CFO starts" }
+          ]
+        },
+        "layout": "panel"
+      },
+      "tldr": [
+        "A <strong>European consumer group</strong> breached its <strong>loan covenants in 2025</strong> and ended that year with <strong>higher net debt</strong>.",
+        "In <strong>December 2026</strong> a significant shareholder <strong>wrote down the value of its stake</strong>. In the same month the group <strong>named a new CFO</strong> to replace a long-serving predecessor.",
+        "The new CFO starts in <strong>February 2027</strong>, which leaves a short window in which priorities are being formed and few advisers are in the conversation.",
+        "The work is in <strong>cash control, a plan lenders will accept and the cost base</strong>."
+      ],
+      "body": [
+        { "p": "A change of finance chief is one of the most common signals an adviser sees, and on its own one of the weakest. People retire, move on and get promoted. What makes an appointment worth acting on is what came before it. At one European consumer group, what came before it was a covenant breach, rising debt and a shareholder marking down its investment." },
+        {
+          "timeline": {
+            "title": "How the pressure built",
+            "sub": "REPORTED EVENTS, IN ORDER",
+            "steps": [
+              { "when": "2025", "what": "Loan covenants breached", "note": "The group breaches the conditions attached to its borrowing." },
+              { "when": "End of 2025", "what": "Net debt higher", "note": "Net debt, excluding leases, has risen by the end of the year." },
+              { "when": "December 2026", "what": "Shareholder writes down its stake", "note": "A significant shareholder reduces the value at which it carries its holding." },
+              { "when": "December 2026", "what": "New CFO named", "note": "The group appoints a finance chief from outside to replace a long-serving predecessor." },
+              { "when": "February 2027", "what": "New CFO starts", "note": "The appointment takes effect." }
+            ],
+            "source": "Source: StrategyAI judged signal, built from public reports. The company is not named."
+          }
+        },
+        { "h2": "What each step tells you" },
+        { "p": "Covenants are the conditions a lender attaches to a loan, often a limit on debt relative to earnings. Breaching one does not mean a company has run out of money. It means the lender gains a say. Waivers, tighter reporting and amended terms usually follow, and from then on the finance team is working to a lender's timetable as well as its own." },
+        { "p": "Net debt that is higher at the end of the same year narrows the choices. A group can ease pressure on its covenants by earning more, owing less or renegotiating the terms. If debt is rising, the burden falls on earnings and on negotiation, and both need a plan that stands up to scrutiny." },
+        { "p": "The write-down adds a different kind of information. A shareholder that reduces the carrying value of its stake is saying, in its own accounts, that it expects less from the investment than it did before. It does not change the group's cash position. It does change the tone of the next conversation about funding, particularly where shareholders have already put in more money, as they have here." },
+        { "pull": "A CFO appointment on its own is a weak signal. After a covenant breach, rising debt and a write-down, it is a strong one." },
+        { "h2": "Why the weeks before the start date matter" },
+        { "p": "The predecessor had been in the role for many years. That matters more than it sounds. A long-serving finance chief carries a great deal that is not written down: how the cash forecast is really built, which lenders are patient, which numbers need a second look. A successor from outside inherits the obligations without the memory, and usually wants an independent view early." },
+        { "p": "The start date is February 2027. By then the new CFO will have had weeks to read, ask questions and decide what to look at first. Some of those decisions will be made before the first day in the office. An adviser who makes contact in March with a general introduction will be one of many. One who arrives in January with a clear view of the first 100 days has a reason to be remembered." },
+        { "p": "The market adds urgency. Among the European consumer and retail growth companies StrategyAI tracks, 55% are overdue to raise, meaning it has been longer since their last round than the usual gap for their stage. Capital raised in the sector fell 37% over the last two quarters. Those figures describe growth companies rather than established groups, but they point the same way for any consumer business seeking patience from its backers: money for the sector is harder to come by." },
+        {
+          "callout": {
+            "title": "Where the work forms",
+            "items": [
+              "<strong>Cash and liquidity control.</strong> A short-term cash forecast the new CFO can trust, and a clear view of headroom against the loan terms.",
+              "<strong>A plan for lenders.</strong> An independently tested business plan to support covenant discussions or a wider refinancing.",
+              "<strong>Store and cost restructuring.</strong> A review of the retail estate and central costs, with savings that show up in earnings.",
+              "<strong>Shareholder options.</strong> Scenarios for owners deciding whether to support the group further, and on what terms.",
+              "<strong>CFO transition.</strong> Handover, finance team review and a first 100 days plan, before knowledge leaves with the predecessor."
+            ]
+          }
+        },
+        { "p": "For a Partner, the lesson goes beyond one company. Most firms track CFO changes. Fewer check each one against the two years before it. Doing so takes minutes, and it separates a routine succession from a new finance chief who will need help from the first week. This is the second kind, and the calendar is already running." }
+      ],
+      "cta": "See the finance chief changes in your coverage that follow a covenant breach or a refinancing.",
+      "photo": {
+        "url": "https://images.unsplash.com/photo-1582653291997-079a1c04e5a1",
+        "credit": "Danielle Cerullo",
+        "link": "https://unsplash.com/photos/white-and-gray-office-rolling-chairs-bIZJRVBLfOM"
+      }
+    }
+  ]
+}
