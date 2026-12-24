@@ -1,6 +1,72 @@
 {
- "updated": "2026-12-23T09:35:07.742Z",
+ "updated": "2026-12-24T11:09:13.775Z",
  "articles": [
+  {
+   "slug": "2026-12-24-market-average-round-up-81-percent",
+   "date": "2026-12-24",
+   "track": "market",
+   "trackLabel": "Market",
+   "title": "Europe's average growth round is up 81% in under two years. There are far fewer of them.",
+   "dek": "In the last quarter of 2024 the average European growth round was 14.9m euros. In the third quarter of 2026 it was 27.0m. Over the same period the number of rounds fell from 869 to 704. Raising has become harder to do and bigger when it happens.",
+   "sectors": [
+    "TMT",
+    "Energy & Infrastructure",
+    "Financial Services"
+   ],
+   "region": "Europe",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1768207450151-30c0bf8e8091?w=1400&q=80&auto=format&fit=crop",
+    "credit": "Kamil",
+    "link": "https://unsplash.com/photos/stacks-of-coins-increasing-in-height-from-left-to-right-894I850Hyl0"
+   },
+   "readMin": 4,
+   "url": "https://strategyai.co.uk/research/2026-12-24-market-average-round-up-81-percent",
+   "share": "https://research.strategyai.co.uk/daily/2026-12-24-market-average-round-up-81-percent/",
+   "cover": "https://research.strategyai.co.uk/daily/2026-12-24-market-average-round-up-81-percent/cover.png"
+  },
+  {
+   "slug": "2026-12-24-intel-healthcare-exit-candidates-few-exits",
+   "date": "2026-12-24",
+   "track": "intel",
+   "trackLabel": "Intel",
+   "title": "Healthcare has the exit candidates. Business services has the exits.",
+   "dek": "European healthcare has 164 growth companies that look ready to sell and recorded 10 exits in two quarters. Business services has under twice as many candidates and nearly six times the exits. The gap says where preparation work is needed now.",
+   "sectors": [
+    "Healthcare",
+    "Business Services"
+   ],
+   "region": "Europe",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1518152006812-edab29b069ac?w=1400&q=80&auto=format&fit=crop",
+    "credit": "Ousa Chea",
+    "link": "https://unsplash.com/photos/white-microscope-on-top-of-black-table-gKUC4TMhOiY"
+   },
+   "readMin": 4,
+   "url": "https://strategyai.co.uk/research/2026-12-24-intel-healthcare-exit-candidates-few-exits",
+   "share": "https://research.strategyai.co.uk/daily/2026-12-24-intel-healthcare-exit-candidates-few-exits/",
+   "cover": "https://research.strategyai.co.uk/daily/2026-12-24-intel-healthcare-exit-candidates-few-exits/cover.png"
+  },
+  {
+   "slug": "2026-12-24-signal-property-group-two-top-seats",
+   "date": "2026-12-24",
+   "track": "signal",
+   "trackLabel": "Signal",
+   "title": "A listed European property group confirmed a new CFO. Two weeks later its CEO said they would leave.",
+   "dek": "Two asset sales, a finance chief confirmed at the second attempt and a chief executive with a leaving date. Both top seats will have changed hands within about a year, and the months in between are when the next strategy takes shape.",
+   "sectors": [
+    "Real Estate"
+   ],
+   "region": "Europe",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1497366811353-6870744d04b2?w=1400&q=80&auto=format&fit=crop",
+    "credit": "Nastuh Abootalebi",
+    "link": "https://unsplash.com/photos/photo-of-dining-table-and-chairs-inside-room-eHD8Y1Znfpk"
+   },
+   "readMin": 4,
+   "url": "https://strategyai.co.uk/research/2026-12-24-signal-property-group-two-top-seats",
+   "share": "https://research.strategyai.co.uk/daily/2026-12-24-signal-property-group-two-top-seats/",
+   "cover": "https://research.strategyai.co.uk/daily/2026-12-24-signal-property-group-two-top-seats/cover.png"
+  },
   {
    "slug": "2026-12-23-market-france-fewer-bigger-rounds",
    "date": "2026-12-23",
