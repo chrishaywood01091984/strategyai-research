@@ -1,0 +1,227 @@
+{
+  "date": "2026-12-24",
+  "articles": [
+    {
+      "track": "market",
+      "slug": "2026-12-24-market-average-round-up-81-percent",
+      "title": "Europe's average growth round is up 81% in under two years. There are far fewer of them.",
+      "accent": "far fewer of them",
+      "dek": "In the last quarter of 2024 the average European growth round was 14.9m euros. In the third quarter of 2026 it was 27.0m. Over the same period the number of rounds fell from 869 to 704. Raising has become harder to do and bigger when it happens.",
+      "description": "The average European growth round rose from 14.9m euros to 27.0m in seven quarters, while rounds fell from 869 to 704. Where cheques grew, where they shrank, and what it means for advisers.",
+      "sectors": ["TMT", "Energy & Infrastructure", "Financial Services"],
+      "region": "Europe",
+      "cover": {
+        "headline": "Bigger rounds. Fewer winners.",
+        "accent": "Fewer winners.",
+        "sub": "Average European growth round by quarter, in millions of euros.",
+        "alt": "Bar chart of the average European growth round by quarter in millions of euros: Q3 2025 17.3, Q4 2025 16.6, Q1 2026 22.2, Q2 2026 24.1, Q3 2026 27.0.",
+        "visual": {
+          "type": "bars",
+          "title": "Average growth round",
+          "unit": "m",
+          "rows": [
+            { "label": "Q3 2025", "value": 17.3 },
+            { "label": "Q4 2025", "value": 16.6 },
+            { "label": "Q1 2026", "value": 22.2 },
+            { "label": "Q2 2026", "value": 24.1 },
+            { "label": "Q3 2026", "value": 27.0, "hi": true }
+          ]
+        },
+        "layout": "photo"
+      },
+      "tldr": [
+        "The average European growth round was <strong>27.0m euros in Q3 2026</strong>, up from <strong>14.9m in Q4 2024</strong>.",
+        "Rounds fell from <strong>869 to 704</strong> a quarter, the fewest in the eight quarters we compared.",
+        "The average cheque <strong>nearly doubled in energy and utilities</strong> and rose by 60% in financial services. It <strong>fell by 21% in industrials</strong> and barely moved in business services.",
+        "<strong>1,481 companies raised in the last six months. 4,573 are overdue to raise.</strong> That is about three waiting for every one funded."
+      ],
+      "body": [
+        { "p": "There are two ways to describe European growth funding at the end of 2026, and both are true. Money is flowing: 39.1bn euros went into growth companies over the last two quarters, 20% more than in the two before. And raising is getting rarer: 1,538 rounds against 1,680. Put the two together and you get the number that matters most to anyone advising these companies, which is the size of the average round." },
+        { "chart": { "type": "bars", "title": "The average round has grown in five of the last seven quarters", "sub": "AVERAGE EUROPEAN GROWTH ROUND, EUR M", "data": { "unit": "m", "rows": [
+          { "label": "Q4 2024 (869 rounds)", "value": 14.9 },
+          { "label": "Q1 2025 (887)", "value": 16.1 },
+          { "label": "Q2 2025 (935)", "value": 12.8 },
+          { "label": "Q3 2025 (891)", "value": 17.3 },
+          { "label": "Q4 2025 (845)", "value": 16.6 },
+          { "label": "Q1 2026 (835)", "value": 22.2 },
+          { "label": "Q2 2026 (834)", "value": 24.1 },
+          { "label": "Q3 2026 (704)", "value": 27.0, "hi": true }
+        ] }, "source": "Source: StrategyAI market view. Capital raised divided by number of rounds. Rounds reported late can still add to the most recent quarter." } },
+        { "p": "The change came in two steps. Early in 2026 the money grew while the number of rounds held steady at around 835 a quarter. Then, in the third quarter, the count itself dropped by 130. Capital slipped by only 5%. Investors did not leave. They made fewer decisions and put more behind each one." },
+        { "h2": "The average hides a split between sectors" },
+        { "p": "A rising average does not mean that every company can raise more. Comparing the last two quarters with the two before, the direction depends heavily on the sector." },
+        { "table": { "head": ["Sector", "Average round, last two quarters", "Two quarters before", "Change", "Rounds"], "rows": [
+          ["Energy & utilities", "27.5m", "14.2m", "+94%", "126 vs 182"],
+          ["Financial services", "25.5m", "15.9m", "+60%", "140 vs 157"],
+          ["TMT", "26.3m", "17.4m", "+51%", "807 vs 811"],
+          ["Healthcare", "24.4m", "17.4m", "+40%", "178 vs 204"],
+          ["Business services", "11.8m", "11.5m", "+2%", "450 vs 495"],
+          ["Industrials", "56.8m", "72.0m", "-21%", "73 vs 84"],
+          ["Consumer & retail", "13.9m", "21.1m", "-34%", "80 vs 83"],
+          ["Europe", "25.4m", "19.4m", "+31%", "1,538 vs 1,680"]
+        ], "source": "Source: StrategyAI market view, euros. A company can sit in more than one sector, so the sectors do not add up to the European total." } },
+        { "p": "TMT is the only one of these sectors where rounds grew and the number of them held steady. In energy, financial services and healthcare, the bigger cheque came with fewer chances of getting one. Energy is the extreme case: the average nearly doubled as almost a third of the rounds disappeared." },
+        { "p": "Business services is the quiet surprise. It is the second-busiest sector by number of rounds, yet its average has hardly changed and is less than half the European figure. Industrials and consumer are the reverse of the headline: fewer rounds and smaller ones. A founder in either sector who plans a raise around the European average is planning around someone else's market." },
+        { "pull": "Investors did not leave. They made fewer decisions and put more behind each one." },
+        { "h2": "Three waiting for every one funded" },
+        { "p": "The other side of a concentrated market is the queue. Across Europe, 1,481 of the growth companies we track raised in the last six months. Another 4,573 are <strong>overdue to raise</strong>, meaning it has been longer since their last round than the usual gap for companies at the same stage. That is 40% of the 11,387 active companies." },
+        { "p": "The two groups need different things. A company that has just taken a round far larger than its last one has to put it to work: hiring, new markets, systems and reporting that suit a bigger business and a more demanding board. A company in the queue has to decide how long it can wait, and what it will do if the round does not come." },
+        { "p": "The year-on-year view shows how quickly the balance has shifted. Against the third quarter of 2025, capital in the third quarter of 2026 was up 23% while rounds were down 21%. If a management team last raised in 2024 or 2025, its memory of how many investors will take a meeting, and how many will write a cheque, comes from a market that no longer exists." },
+        { "h2": "What it means for advisers" },
+        { "callout": { "title": "Where the work forms", "items": [
+          "<strong>Scaling after a large round.</strong> Operating model, finance function and international expansion, above all in TMT, energy and financial services.",
+          "<strong>Raise readiness.</strong> With fewer rounds available, the plan, the numbers and the data room have to stand up the first time.",
+          "<strong>Cash and cost.</strong> Longer runways for the overdue, particularly in industrials and consumer, where the cheque is smaller too.",
+          "<strong>Alternatives to equity.</strong> Refinancing, a merger or a sale to a better-funded competitor."
+        ] } },
+        { "p": "The practical step is to sort a target list by which side of the line each company is on. The recently funded should hear from you within a quarter of the round closing, while the plan for the money is still being turned into projects. The overdue should hear from you before their options narrow. The same introductory pitch will not work for both." }
+      ],
+      "cta": "See who has just raised, and who is overdue, in your sectors.",
+      "photo": {
+        "url": "https://images.unsplash.com/photo-1768207450151-30c0bf8e8091",
+        "credit": "Kamil",
+        "link": "https://unsplash.com/photos/stacks-of-coins-increasing-in-height-from-left-to-right-894I850Hyl0"
+      }
+    },
+    {
+      "track": "intel",
+      "slug": "2026-12-24-intel-healthcare-exit-candidates-few-exits",
+      "title": "Healthcare has the exit candidates. Business services has the exits.",
+      "accent": "Business services has the exits.",
+      "dek": "European healthcare has 164 growth companies that look ready to sell and recorded 10 exits in two quarters. Business services has under twice as many candidates and nearly six times the exits. The gap says where preparation work is needed now.",
+      "description": "Healthcare has 164 exit-ready growth companies in Europe but only 10 exits in two quarters. Business services has 307 and 57. What the difference tells advisers about sell-side work in 2027.",
+      "sectors": ["Healthcare", "Business Services"],
+      "region": "Europe",
+      "cover": {
+        "headline": "Ready to sell. Not selling yet.",
+        "accent": "Not selling yet.",
+        "sub": "European healthcare growth companies: candidates against exits.",
+        "alt": "Two panels: 164 exit-ready healthcare growth companies in Europe, and 10 healthcare exits in the last two quarters.",
+        "visual": {
+          "type": "split",
+          "cells": [
+            { "value": "164", "label": "healthcare companies in the top 10% for exit readiness" },
+            { "value": "10", "label": "healthcare exits in the last two quarters" }
+          ]
+        },
+        "layout": "panel"
+      },
+      "tldr": [
+        "Healthcare has <strong>164 exit-ready companies</strong> and recorded <strong>10 exits</strong> in the last two quarters, against 9 in the two before.",
+        "Business services has <strong>307 exit-ready companies</strong> and <strong>57 exits</strong>, up from 38.",
+        "For every 100 exit-ready companies, healthcare recorded <strong>6 exits</strong>. That is the lowest rate of the seven largest sectors.",
+        "Owners are not under pressure: healthcare's average round is <strong>up 40%</strong>, and only 30% of its companies are overdue to raise."
+      ],
+      "body": [
+        { "p": "Earlier this month we wrote that European healthcare had plenty of companies ready for an exit and very few exits. The obvious follow-up question is whether that is simply how the whole market looks. It is not. Set beside other sectors, healthcare turns readiness into sales more slowly than any other large sector, and the contrast with business services is the clearest way to see it." },
+        { "p": "A company is <strong>exit-ready</strong> when it sits in the top 10% on StrategyAI's exit-readiness score. The score is about whether a business looks like the ones that get sold or listed. It does not say that the owner has decided to do either." },
+        { "table": { "head": ["", "Healthcare", "Business services"], "rows": [
+          ["Active growth companies", "1,373", "3,469"],
+          ["Exit-ready", "164 (12%)", "307 (9%)"],
+          ["Exits, last two quarters", "10", "57"],
+          ["Exits, two quarters before", "9", "38"],
+          ["Overdue to raise", "414 (30%)", "1,344 (39%)"],
+          ["Average round, last two quarters", "24.4m euros", "11.8m euros"]
+        ], "source": "Source: StrategyAI market view. Exits are sector totals and are not drawn only from the exit-ready list." } },
+        { "h2": "The slowest conversion of any large sector" },
+        { "p": "One simple measure is the number of exits recorded for every 100 exit-ready companies. The two groups are not the same companies, so this is a guide to pace and not a success rate. The ranking is still striking." },
+        { "chart": { "type": "bars", "title": "Exits for every 100 exit-ready companies", "sub": "BY SECTOR, EUROPE, LAST TWO QUARTERS", "data": { "rows": [
+          { "label": "Business services (57 exits)", "value": 18.6 },
+          { "label": "TMT (73)", "value": 17.3 },
+          { "label": "Consumer & retail (12)", "value": 11.8 },
+          { "label": "Industrials (7)", "value": 8.2 },
+          { "label": "Energy & utilities (10)", "value": 7.8 },
+          { "label": "Financial services (14)", "value": 7.7 },
+          { "label": "Healthcare (10)", "value": 6.1, "hi": true }
+        ] }, "source": "Source: StrategyAI market view. Exits in the last two quarters divided by exit-ready companies today, times 100." } },
+        { "p": "At the current pace, business services would record as many exits as it has exit-ready companies in under three years. Healthcare would take about eight. That is arithmetic and not a forecast, but few investors plan to hold for that long." },
+        { "h2": "It is not a lack of buyers" },
+        { "p": "The easy explanation would be that nobody is buying healthcare. The wider deal record does not support it. Since late June we have tracked 122 healthcare deals of all kinds across Europe, the Middle East and Africa, against 93 in business services. Companies in the sector are changing hands. It is the venture- and growth-backed ones that are mostly staying put." },
+        { "p": "Funding offers a better clue. Healthcare capital rose by 22% over the last two quarters to 4.34bn euros, on 178 rounds against 204, which lifts the average round by 40%. Only 30% of its companies are overdue to raise, the lowest share among the seven sectors above. An owner whose company has just been well funded has little reason to accept a price today that might be better in two years. In business services, where rounds are half the size and more companies are overdue, a sale is more often the natural next step." },
+        { "pull": "Healthcare owners are not short of buyers. They are short of a reason to hurry." },
+        { "h2": "What it means for advisers" },
+        { "p": "The two sectors call for different timing. In business services the sales are happening now, so the work is in live processes and in what follows them. In healthcare the work sits earlier. An owner with time is an owner who can still change the outcome, by fixing the reporting, proving the growth plan or tidying up the structure before a buyer looks at it." },
+        { "callout": { "title": "Where the work forms", "items": [
+          "<strong>Exit preparation in healthcare.</strong> Readiness reviews, equity story and vendor due diligence, started a year or more before a process.",
+          "<strong>Value creation in healthcare.</strong> Putting larger rounds to work so that the growth shows up in the numbers a buyer will test.",
+          "<strong>Buy-side support in healthcare.</strong> Helping acquirers approach good companies that are not formally for sale.",
+          "<strong>Separation and integration in business services.</strong> 57 exits in two quarters means a steady flow of businesses joining new owners."
+        ] } },
+        { "p": "For a Partner covering healthcare, the question to put to an owner is not when they plan to sell. It is what a buyer would find if one called tomorrow. With 164 companies in this position and 10 exits in half a year, most of those conversations are still open. The signs to watch for are a finance chief with deal experience, a new chair, or a tidier group structure. Any of them suggests that the owner has started to think about it as well." }
+      ],
+      "cta": "See the exit-ready healthcare companies, ranked, with the evidence.",
+      "photo": {
+        "url": "https://images.unsplash.com/photo-1518152006812-edab29b069ac",
+        "credit": "Ousa Chea",
+        "link": "https://unsplash.com/photos/white-microscope-on-top-of-black-table-gKUC4TMhOiY"
+      }
+    },
+    {
+      "track": "signal",
+      "slug": "2026-12-24-signal-property-group-two-top-seats",
+      "title": "A listed European property group confirmed a new CFO. Two weeks later its CEO said they would leave.",
+      "accent": "Two weeks later",
+      "dek": "Two asset sales, a finance chief confirmed at the second attempt and a chief executive with a leaving date. Both top seats will have changed hands within about a year, and the months in between are when the next strategy takes shape.",
+      "description": "A listed European property group sold two assets, confirmed a new CFO and then announced its CEO's departure. Why the gap before the next CEO arrives is the moment for advisers.",
+      "sectors": ["Real Estate"],
+      "region": "Europe",
+      "cover": {
+        "headline": "Two top seats. One year.",
+        "accent": "One year.",
+        "sub": "A listed European property group is changing its CEO and its CFO.",
+        "alt": "Timeline: May, the first choice of CFO leaves. September and October, two asset sales. Early December, a new CFO is confirmed. Late December, the CEO's departure is announced.",
+        "visual": {
+          "type": "timeline",
+          "title": "The sequence, 2026",
+          "steps": [
+            { "when": "May", "what": "First choice of CFO leaves" },
+            { "when": "September to October", "what": "Two asset sales" },
+            { "when": "Early December", "what": "New CFO confirmed" },
+            { "when": "Late December", "what": "CEO to leave in 2027" }
+          ]
+        },
+        "layout": "split"
+      },
+      "tldr": [
+        "A <strong>listed European property group</strong> will change both its CEO and its CFO within about a year.",
+        "The order: <strong>the first choice of CFO left in May, assets were sold in September and October, a new CFO was confirmed in early December, and the CEO's departure followed about two weeks later</strong>.",
+        "The CEO stays until the <strong>2027 annual meeting</strong>, so there is a planned handover and time to prepare for it.",
+        "The people shaping what comes next are <strong>the supervisory board and the new CFO</strong>, not the successor who has yet to arrive."
+      ],
+      "body": [
+        { "p": "A chief executive announcing a departure months in advance is usually read as good housekeeping. The company has time, the board can search properly, and nothing appears to be on fire. At one listed European property group that reading is fair as far as it goes. It leaves out what happened in the eight months before." },
+        { "timeline": { "title": "Eight months at the top of a property group", "sub": "IN THE ORDER IT HAPPENED, 2026", "steps": [
+          { "when": "May", "what": "The first choice of CFO leaves", "note": "The person designated for the finance role departs, and the search has to start again." },
+          { "when": "Mid-September", "what": "First asset sale", "note": "A property is sold, and the group says that the sale strengthens its balance sheet." },
+          { "when": "Late October", "what": "Second asset sale", "note": "Another property goes, this time to an investment fund." },
+          { "when": "Early December", "what": "New CFO confirmed", "note": "Shareholders approve the appointment, about seven months after the first choice left." },
+          { "when": "Late December", "what": "CEO's departure announced", "note": "The chief executive will step down at the 2027 annual meeting." }
+        ], "source": "Source: StrategyAI judged signal, built from the company's own announcements and press reports. The company is not named." } },
+        { "h2": "Why the order matters" },
+        { "p": "Take any one of these on its own and there is little to act on. Property groups sell buildings all the time. Finance chiefs are appointed every week. What changes the picture is that the portfolio and the leadership are moving together." },
+        { "p": "The finance seat came first. When a chosen CFO leaves before the role has properly begun, bigger decisions about funding and reporting tend to wait for whoever comes next. The group did not stand still in the meantime: it sold two assets and strengthened its balance sheet. But the person who now has to explain those choices to lenders and shareholders is new to the job." },
+        { "p": "Then came the chief executive's news, about two weeks after the CFO was confirmed. The new finance chief had hardly started before learning, at least in public, that the partnership at the top would be a short one. They will probably be the main source of continuity when the next CEO arrives, with only months in the role themselves." },
+        { "pull": "The next CEO will inherit a portfolio that is already being reshaped, by people who made the decisions before they arrived." },
+        { "h2": "The value of the gap" },
+        { "p": "Boards often treat the time between an announced departure and a new arrival as a waiting period. In practice a good deal gets settled in it. The supervisory board has to decide what kind of leader it wants, and it cannot do that well without a view on where the business is going. Should the next CEO keep selling assets, reinvest the proceeds or look at a larger combination? Each answer points to a different candidate." },
+        { "p": "That makes a review of strategy and portfolio more useful before the appointment than after it. Done early, it helps the board to write the brief and gives the incoming CEO a tested starting point. Done late, it becomes the new CEO's first big project, and the first six months go on finding out what the board could have known already." },
+        { "p": "There is a counter-argument. Some boards prefer to leave strategy to the new leader, and some candidates would rather not inherit one. That is a reason to frame the work as a clear set of options with facts behind them, not a finished plan." },
+        { "h2": "What it means for advisers" },
+        { "callout": { "title": "Where the work forms", "items": [
+          "<strong>Strategy and portfolio review.</strong> Which assets to keep, improve or sell, prepared for the board ahead of the CEO appointment.",
+          "<strong>CFO's first 100 days.</strong> Funding plan, forecasting and reporting for a finance chief who is new to the seat.",
+          "<strong>Transaction support.</strong> Valuation, sale preparation and separation work if the disposals continue.",
+          "<strong>Leadership transition.</strong> Handover planning, and an independent briefing for the incoming CEO."
+        ] } },
+        { "p": "The route in runs through two people. The chair of the supervisory board owns the search for the next CEO, and the new CFO owns the numbers behind any decision about the portfolio. A short, specific note on how similar groups handled asset sales during a change of leadership will be more welcome than a general introduction." },
+        { "p": "The wider lesson is about timing. Most advisers will make a note to call when the new CEO is named. By then the board will have settled what it wants, and the CFO will have chosen who to work with. The better moment is now, while both are still working it out." }
+      ],
+      "cta": "See the leadership changes in your sectors that follow a run of asset sales.",
+      "photo": {
+        "url": "https://images.unsplash.com/photo-1497366811353-6870744d04b2",
+        "credit": "Nastuh Abootalebi",
+        "link": "https://unsplash.com/photos/photo-of-dining-table-and-chairs-inside-room-eHD8Y1Znfpk"
+      }
+    }
+  ]
+}
