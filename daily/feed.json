@@ -1,6 +1,69 @@
 {
- "updated": "2026-12-24T11:09:13.775Z",
+ "updated": "2026-12-25T22:13:59.186Z",
  "articles": [
+  {
+   "slug": "2026-12-25-market-belgium-finland-nine-rounds",
+   "date": "2026-12-25",
+   "track": "market",
+   "trackLabel": "Market",
+   "title": "Belgium and Finland each raised more than Italy. Nine rounds made the difference.",
+   "dek": "On the annual totals, two smaller markets have overtaken a much larger one. Take the biggest rounds out of all three countries and the order reverses, which changes where an adviser should spend time.",
+   "sectors": [
+    "Private Equity"
+   ],
+   "region": "Europe",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1683119167545-c7ba61e6c6c6?w=1400&q=80&auto=format&fit=crop",
+    "credit": "Martti Salmi",
+    "link": "https://unsplash.com/photos/a-view-of-a-city-from-across-the-water-szcUYMZIClQ"
+   },
+   "readMin": 4,
+   "url": "https://strategyai.co.uk/research/2026-12-25-market-belgium-finland-nine-rounds",
+   "share": "https://research.strategyai.co.uk/daily/2026-12-25-market-belgium-finland-nine-rounds/",
+   "cover": "https://research.strategyai.co.uk/daily/2026-12-25-market-belgium-finland-nine-rounds/cover.png"
+  },
+  {
+   "slug": "2026-12-25-intel-proptech-no-exits",
+   "date": "2026-12-25",
+   "track": "intel",
+   "trackLabel": "Intel",
+   "title": "More than half of Europe's proptech companies are overdue to raise. We recorded no exits in two quarters.",
+   "dek": "The funding total looks steady. Behind it, one large round is hiding a sharp fall in what everyone else raised, and the other way out, a sale, has gone quiet.",
+   "sectors": [
+    "Real Estate"
+   ],
+   "region": "Europe",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1515449634394-7f0f1d7d6543?w=1400&q=80&auto=format&fit=crop",
+    "credit": "Pierre Châtel-Innocenti",
+    "link": "https://unsplash.com/photos/white-and-beige-building-windows-F4VHOj76D0o"
+   },
+   "readMin": 4,
+   "url": "https://strategyai.co.uk/research/2026-12-25-intel-proptech-no-exits",
+   "share": "https://research.strategyai.co.uk/daily/2026-12-25-intel-proptech-no-exits/",
+   "cover": "https://research.strategyai.co.uk/daily/2026-12-25-intel-proptech-no-exits/cover.png"
+  },
+  {
+   "slug": "2026-12-25-signal-healthcare-group-three-uk-deals",
+   "date": "2026-12-25",
+   "track": "signal",
+   "trackLabel": "Signal",
+   "title": "Three UK acquisitions in a year, and a fourth deal agreed next door. Now they have to work as one.",
+   "dek": "A continental European healthcare services group has built a UK business by buying one. The deals came quickly. The value depends on what happens between them.",
+   "sectors": [
+    "Healthcare"
+   ],
+   "region": "UK",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1791932925637-f3db7614d78c?w=1400&q=80&auto=format&fit=crop",
+    "credit": "Osman İçli",
+    "link": "https://unsplash.com/photos/person-walking-down-sunlit-hospital-corridor-H_ftZH-gOJY"
+   },
+   "readMin": 4,
+   "url": "https://strategyai.co.uk/research/2026-12-25-signal-healthcare-group-three-uk-deals",
+   "share": "https://research.strategyai.co.uk/daily/2026-12-25-signal-healthcare-group-three-uk-deals/",
+   "cover": "https://research.strategyai.co.uk/daily/2026-12-25-signal-healthcare-group-three-uk-deals/cover.png"
+  },
   {
    "slug": "2026-12-24-market-average-round-up-81-percent",
    "date": "2026-12-24",
