@@ -1,0 +1,277 @@
+{
+  "date": "2026-12-25",
+  "articles": [
+    {
+      "track": "market",
+      "slug": "2026-12-25-market-belgium-finland-nine-rounds",
+      "title": "Belgium and Finland each raised more than Italy. Nine rounds made the difference.",
+      "accent": "Nine rounds",
+      "dek": "On the annual totals, two smaller markets have overtaken a much larger one. Take the biggest rounds out of all three countries and the order reverses, which changes where an adviser should spend time.",
+      "description": "Belgium raised 1.68bn euros and Finland 1.32bn over the last year, against 1.17bn in Italy. Without rounds of 50m euros or more, Italy leads. What that means for advisers.",
+      "sectors": ["Private Equity"],
+      "region": "Europe",
+      "cover": {
+        "headline": "Nine rounds made the difference",
+        "accent": "Nine rounds",
+        "sub": "Growth capital raised over the last year, leaving out rounds of 50m euros or more.",
+        "alt": "Bar chart: growth capital over the last year without rounds of 50m euros or more. Italy 829m euros, Belgium 430m, Finland 320m.",
+        "visual": {
+          "type": "bars",
+          "title": "Without the largest rounds, euros",
+          "unit": "m",
+          "rows": [
+            { "label": "Italy", "value": 829, "hi": true },
+            { "label": "Belgium", "value": 430 },
+            { "label": "Finland", "value": 320 }
+          ]
+        },
+        "layout": "panel"
+      },
+      "tldr": [
+        "Over the last year Belgium raised <strong>1.68bn euros in 70 rounds</strong> and Finland <strong>1.32bn in 77</strong>. Italy raised <strong>1.17bn in 122</strong>.",
+        "Rounds of 50m euros or more explain the gap. Belgium had three and Finland six, and they supplied <strong>74% and 76%</strong> of the capital. In Italy, two such rounds supplied <strong>29%</strong>.",
+        "Without those rounds the order reverses: <strong>Italy 829m euros, Belgium 430m, Finland 320m</strong>.",
+        "The typical round is similar in all three: a median of <strong>3.7m euros in Belgium and Finland, and 3.2m in Italy</strong>."
+      ],
+      "body": [
+        { "p": "Rank these three countries by growth capital and the result is a surprise. Belgium raised 1.68bn euros over the last year and Finland 1.32bn. Italy, with far more growth companies than either, raised 1.17bn. It also needed more rounds to get there: 122, against 70 in Belgium and 77 in Finland." },
+        { "p": "The simple reading is that Belgian and Finnish companies raise bigger rounds. On the averages they do. Belgium works out at 24.1m euros a round, Finland at 17.1m and Italy at 9.6m. But an average can be pulled a long way by a few very large deals, and that is what has happened here." },
+        {
+          "chart": {
+            "type": "bars",
+            "title": "How much of each country's capital came from its largest rounds",
+            "sub": "SHARE OF CAPITAL FROM ROUNDS OF 50M EUROS OR MORE, LAST 365 DAYS",
+            "data": {
+              "unit": "%",
+              "rows": [
+                { "label": "Finland (6 of 77 rounds)", "value": 76, "hi": true },
+                { "label": "Belgium (3 of 70 rounds)", "value": 74, "hi": true },
+                { "label": "Italy (2 of 122 rounds)", "value": 29 }
+              ]
+            },
+            "source": "Source: StrategyAI market view, last 365 days."
+          }
+        },
+        { "h2": "Nine rounds, two countries" },
+        { "p": "Belgium had three rounds of 50m euros or more in the year, and one of them accounts for about half of everything the country raised. Finland had six. Together those nine rounds brought in 2.25bn euros. Everything else in the two countries, 138 rounds, came to about 750m." },
+        { "p": "Now leave out rounds of that size in all three countries. Italy keeps 829m euros, Belgium 430m and Finland 320m. The market that looked weakest on the total has the deepest pool of ordinary rounds, nearly twice Belgium's and more than two and a half times Finland's." },
+        {
+          "table": {
+            "head": ["Measure", "Belgium", "Finland", "Italy"],
+            "rows": [
+              ["Capital raised", "1.68bn", "1.32bn", "1.17bn"],
+              ["Rounds", "70", "77", "122"],
+              ["Average round", "24.1m", "17.1m", "9.6m"],
+              ["Median round", "3.7m", "3.7m", "3.2m"],
+              ["Capital without rounds of 50m or more", "430m", "320m", "829m"],
+              ["Active growth companies", "225", "257", "430"],
+              ["Overdue to raise", "31%", "35%", "33%"],
+              ["Exit-ready", "10%", "13%", "6%"]
+            ],
+            "source": "Source: StrategyAI market view, last 365 days, euros. The median is the middle round by size, among rounds with a disclosed amount."
+          }
+        },
+        { "p": "The median tells the same story. Line up every disclosed round by size and the one in the middle is 3.7m euros in Belgium and in Finland, and 3.2m in Italy. The typical founder in Brussels, Helsinki or Milan is raising much the same sort of money. What differs is whether the country also produced a handful of very large deals." },
+        { "pull": "The typical round is much the same size in all three countries. The headline ranking is set by a handful of deals." },
+        { "h2": "A ranking that will not sit still" },
+        { "p": "Totals built this way move sharply. Belgium raised 514m euros in the year before, so its figure has more than tripled, on slightly fewer rounds. Finland went the other way, from 2.73bn to 1.32bn, also on slightly fewer rounds. Neither change says much about the health of the wider market. It mostly says that very large rounds arrived in one year and not in the other." },
+        { "p": "Italy's change is different, and deserves more attention. Its rounds fell from 159 to 122, a drop of 23%, and capital fell by 25%. That is a broad slowdown and not the absence of one or two deals. The pool of ordinary rounds is still the largest of the three, but it is getting smaller." },
+        { "h2": "What it means for advisers" },
+        { "p": "These are two kinds of market and they need two kinds of coverage. In Belgium and Finland, most of the new money sits with nine deals. The companies behind them have to turn that capital into a larger organisation, and there are few enough to know individually. In Italy the opportunity is spread over many smaller companies, so it rewards a method for finding the right ones." },
+        {
+          "callout": {
+            "title": "Where the work forms",
+            "items": [
+              "<strong>Scale-up after a large round.</strong> Operating model, finance function and international expansion at the few Belgian and Finnish companies that raised 50m euros or more.",
+              "<strong>Exit preparation in Finland.</strong> 34 of 257 companies are exit-ready, meaning in the top 10% on StrategyAI's exit-readiness score. That is the highest share of the three.",
+              "<strong>Consolidation in Italy.</strong> Many small funded companies and few with the scale to sell: a setting for mergers and buy-and-build plans.",
+              "<strong>Runway and refinancing.</strong> Around a third of companies in each country are overdue to raise, meaning it is longer since their last round than the usual gap at the same stage."
+            ]
+          }
+        },
+        { "p": "The practical step is to ask one question of any country ranking before acting on it: how much of the total is left without the largest rounds? If most of it disappears, build a short list of names. If most of it stays, build a coverage plan." }
+      ],
+      "cta": "See which growth companies in your markets have just raised, and which are overdue.",
+      "photo": {
+        "url": "https://images.unsplash.com/photo-1683119167545-c7ba61e6c6c6",
+        "credit": "Martti Salmi",
+        "link": "https://unsplash.com/photos/a-view-of-a-city-from-across-the-water-szcUYMZIClQ"
+      }
+    },
+    {
+      "track": "intel",
+      "slug": "2026-12-25-intel-proptech-no-exits",
+      "title": "More than half of Europe's proptech companies are overdue to raise. We recorded no exits in two quarters.",
+      "accent": "no exits",
+      "dek": "The funding total looks steady. Behind it, one large round is hiding a sharp fall in what everyone else raised, and the other way out, a sale, has gone quiet.",
+      "description": "105 of 200 European proptech companies are overdue to raise, and no exits were recorded in the last two quarters. One round supplied 62% of the sector's capital. What boards need now.",
+      "sectors": ["Real Estate"],
+      "region": "Europe",
+      "cover": {
+        "headline": "Hard to raise. Hard to sell.",
+        "accent": "Hard to sell.",
+        "sub": "European proptech: more than half overdue to raise, and no exits recorded in two quarters.",
+        "alt": "Two large figures side by side: 53% of European proptech companies are overdue to raise, and 0 exits were recorded in the last two quarters.",
+        "visual": {
+          "type": "split",
+          "cells": [
+            { "value": "53%", "label": "of proptech companies overdue to raise, against 40% across Europe" },
+            { "value": "0", "label": "exits recorded in the last two quarters, against 3 in the two before" }
+          ]
+        },
+        "layout": "split"
+      },
+      "tldr": [
+        "<strong>105 of 200 active proptech companies in Europe (53%)</strong> are overdue to raise, against 40% across all sectors.",
+        "Capital looks steady at <strong>240m euros, against 271m</strong> in the two quarters before. But <strong>one round supplied 62% of it</strong>.",
+        "Leave out the largest round in each period and capital fell by <strong>47%, from 171m euros to 91m</strong>, across more rounds.",
+        "<strong>No exits</strong> were recorded in the last two quarters, although 25 companies are in the top 10% for exit readiness."
+      ],
+      "body": [
+        { "p": "Proptech, the companies that sell technology to property owners, agents, builders and tenants, is a small corner of European growth capital. StrategyAI tracks 200 active companies. It is worth a close look because both of the usual ways forward for a growth company, raising again or selling, have narrowed at the same time." },
+        { "p": "Start with raising. A company is overdue when it is longer since its last round than the usual gap for companies at the same stage. Across Europe 40% of growth companies are in that position. In proptech it is 53%, or 105 of 200. Only consumer and retail is higher, at 55%." },
+        {
+          "chart": {
+            "type": "bars",
+            "title": "Share of active companies overdue to raise",
+            "sub": "BY SECTOR, EUROPE, DECEMBER 2026",
+            "data": {
+              "unit": "%",
+              "rows": [
+                { "label": "Consumer & retail (461 of 834)", "value": 55 },
+                { "label": "Proptech (105 of 200)", "value": 53, "hi": true },
+                { "label": "Industrials (305 of 618)", "value": 49 },
+                { "label": "Financial services (571 of 1,165)", "value": 49 },
+                { "label": "Energy & utilities (601 of 1,252)", "value": 48 },
+                { "label": "Europe (4,582 of 11,393)", "value": 40 },
+                { "label": "Business services (1,346 of 3,470)", "value": 39 },
+                { "label": "TMT (1,646 of 4,940)", "value": 33 },
+                { "label": "Healthcare (414 of 1,374)", "value": 30 }
+              ]
+            },
+            "source": "Source: StrategyAI market view, December 2026."
+          }
+        },
+        { "h2": "A steady total that is not steady" },
+        { "p": "The funding figures look calm at first. Between April and September 2026 European proptech companies raised 240m euros in 22 rounds. In the two quarters before that they raised 271m in 19. That is 11% less money across slightly more rounds, which few people would call a crisis." },
+        { "p": "One round changes the reading. A single deal of about 150m euros supplied 62% of the capital in the latest period. The other 21 rounds shared 91m euros, or about 4.3m each. The earlier period had a large round too, of 100m. Take that out as well and the remaining 18 rounds shared 171m, about 9.5m each. For everyone except the biggest winner, the money available almost halved." },
+        {
+          "table": {
+            "head": ["European proptech", "October 2025 to March 2026", "April to September 2026"],
+            "rows": [
+              ["Capital raised", "271m", "240m"],
+              ["Rounds", "19", "22"],
+              ["Largest single round", "100m", "150m"],
+              ["Capital without the largest round", "171m", "91m"],
+              ["Average of the other rounds", "9.5m", "4.3m"],
+              ["Exits", "3", "0"]
+            ],
+            "source": "Source: StrategyAI market view, euros. Averages divide capital by the number of rounds, including a few with no disclosed amount."
+          }
+        },
+        { "pull": "For everyone except the biggest winner, the money available to European proptech almost halved." },
+        { "h2": "The other door is quiet too" },
+        { "p": "A company that cannot raise on good terms would normally look for a buyer. We recorded no proptech exits in the last two quarters, against three in the two before. Those are very small numbers, and one deal would change them. Even so, the direction is not encouraging, and it stands out against larger sectors: business services recorded 57 exits in the same two quarters and TMT 73." },
+        { "p": "It is not for lack of candidates. Exit-ready means a company is in the top 10% on StrategyAI's exit-readiness score. In proptech 25 of 200 qualify, or one in eight, a slightly better share than Europe as a whole. The sector has businesses that look ready to be sold. What it has not had lately is completed sales." },
+        { "h2": "What it means for advisers" },
+        { "p": "Put the two together and a board has fewer easy choices. It can raise a smaller round, cut costs to last longer, borrow, or combine with a competitor. For many of the 105 overdue companies a merger may be the most realistic of these, because two small businesses serving the same landlords can share a sales team, a product and a finance function." },
+        { "p": "The 25 exit-ready companies need something different. Their risk is waiting. A company that prepares for a sale while it still has cash can choose its moment and its buyers. One that starts when the money is running short usually cannot. For every exit-ready company in the sector there are about four that are overdue to raise, so a buyer has plenty of alternatives if a seller comes to market unprepared." },
+        {
+          "callout": {
+            "title": "Where the work forms",
+            "items": [
+              "<strong>Cash and cost.</strong> Runway planning, cost reduction and a tighter product range at companies that are past their usual raise window.",
+              "<strong>Mergers between peers.</strong> Finding the right partner, valuing two private companies fairly and planning the combined business.",
+              "<strong>Sale preparation.</strong> Vendor due diligence and buyer mapping for the 25 exit-ready companies, before the market reopens.",
+              "<strong>Buy-side.</strong> Target screening for property groups and software companies that would rather buy a product than build one."
+            ]
+          }
+        },
+        { "p": "The buyers may be the better place to begin. A property group, a facilities business or a larger software company has more time and more cash than most proptech founders do. A Partner who can bring that buyer a short, well-reasoned list of overdue companies with a good product is offering something useful to both sides." }
+      ],
+      "cta": "See which proptech companies are past their raise window, and which look ready to sell.",
+      "photo": {
+        "url": "https://images.unsplash.com/photo-1515449634394-7f0f1d7d6543",
+        "credit": "Pierre Châtel-Innocenti",
+        "link": "https://unsplash.com/photos/white-and-beige-building-windows-F4VHOj76D0o"
+      }
+    },
+    {
+      "track": "signal",
+      "slug": "2026-12-25-signal-healthcare-group-three-uk-deals",
+      "title": "Three UK acquisitions in a year, and a fourth deal agreed next door. Now they have to work as one.",
+      "accent": "work as one",
+      "dek": "A continental European healthcare services group has built a UK business by buying one. The deals came quickly. The value depends on what happens between them.",
+      "description": "A healthcare services group owned by infrastructure investors made three UK acquisitions in 2026 and agreed a fourth deal in a neighbouring market. Why integration is the conversation to have now.",
+      "sectors": ["Healthcare"],
+      "region": "UK",
+      "cover": {
+        "headline": "Four deals. One business?",
+        "accent": "One business?",
+        "sub": "A European healthcare services group bought its way into the UK in 2026.",
+        "alt": "Timeline: earlier in 2026, two UK operators bought. September, a majority stake agreed in a neighbouring market. Late December, a third UK operator bought.",
+        "visual": {
+          "type": "timeline",
+          "title": "The sequence, 2026",
+          "steps": [
+            { "when": "Earlier in 2026", "what": "Two UK operators bought" },
+            { "when": "September", "what": "Majority stake agreed next door" },
+            { "when": "Late December", "what": "Third UK operator bought" }
+          ]
+        },
+        "layout": "photo"
+      },
+      "tldr": [
+        "A <strong>continental European healthcare services group</strong>, owned by infrastructure investors, has made <strong>three UK acquisitions in 2026</strong>.",
+        "In September it also <strong>agreed to buy a majority of an operator in a neighbouring market</strong>.",
+        "The latest purchase, in late December, was made <strong>through a UK company it already owned</strong>, a sign that a local platform is taking shape.",
+        "The next questions are practical: <strong>one operating model, one set of systems, one view of contracts and performance</strong>."
+      ],
+      "body": [
+        { "p": "One acquisition in a new country is an entry. Two can be a coincidence of timing. Three in the same country within a year, with a further deal agreed next door, is a plan. That is the position of a continental European healthcare services group which has spent 2026 buying its way into the UK." },
+        {
+          "timeline": {
+            "title": "Four deals in one year",
+            "sub": "IN THE ORDER THEY WERE REPORTED, 2026",
+            "steps": [
+              { "when": "Earlier in 2026", "what": "Two UK operators bought", "note": "The group enters the UK by buying established local businesses." },
+              { "when": "September", "what": "A deal agreed in a neighbouring market", "note": "It agrees to buy a majority of an operator there, not the whole company." },
+              { "when": "Late December", "what": "A third UK operator bought", "note": "The purchase is made through a UK company the group already owns." }
+            ],
+            "source": "Source: StrategyAI judged signal, built from public reports. The company is not named."
+          }
+        },
+        { "h2": "What the sequence says" },
+        { "p": "Two details matter more than the number of deals. The first is who made the latest purchase. The group did not buy its third UK operator directly from head office. It used one of the UK businesses it already owned. That is how buy-and-build usually works: one company becomes the platform, and later purchases are added to it. It suggests that the group sees the UK as a business to grow, and not as a set of separate investments." },
+        { "p": "The second is the shape of the September deal. The group agreed to buy a majority and not the whole company. Other shareholders remain, and so do their rights. Bringing that business into a shared way of working will need agreement on matters that the group can simply decide elsewhere." },
+        { "p": "Then there is the owner. Infrastructure investors tend to like steady, contracted income and to hold their investments for a long time. Healthcare services can fit that well, provided that the contracts are sound and the service is delivered reliably. Owners like these will want to see that several local operators add up to one dependable business." },
+        { "pull": "Agreeing four deals can take a year. Making the businesses behave like one usually takes longer, and that is where the value is won or lost." },
+        { "h2": "The work that deals leave behind" },
+        { "p": "Each operator is likely to have arrived with its own systems, suppliers, contracts and habits. None of that is a problem on the day a deal closes. It becomes one when management wants a single answer to a simple question. Which contracts make money? Where are people and equipment underused? Which site has the best record on quality, and why?" },
+        { "p": "The order in which this is tackled matters. Groups that buy quickly are often tempted to leave integration until the buying stops. In healthcare services that carries a particular risk, because the customer is often a public body and the service cannot pause while systems are changed. Finance and reporting can usually be joined up first, with little effect on the front line. Scheduling, procurement and clinical governance need more care and a clear plan." },
+        { "p": "There is a fair case for going slowly. Local operators win work because of local relationships, and a heavy-handed integration can damage the thing that was bought. The better question is which few things must be common across the group, and which are best left alone." },
+        { "h2": "What it means for advisers" },
+        {
+          "callout": {
+            "title": "Where the work forms",
+            "items": [
+              "<strong>Integration planning.</strong> A single plan covering all of the UK operators, with a clear order of work and one team responsible for it.",
+              "<strong>Operating model.</strong> What the UK platform runs centrally, what stays local, and how the neighbouring business fits in.",
+              "<strong>Contract review.</strong> Margin, renewal dates and service terms across the combined set of customer contracts.",
+              "<strong>Finance and systems.</strong> One chart of accounts, one reporting cycle and a sensible path to shared operational systems.",
+              "<strong>The next deal.</strong> Target screening and due diligence, with an integration playbook ready before the group buys again."
+            ]
+          }
+        },
+        { "p": "There are two doors to knock on. The person running the UK business owns the integration day to day and will feel the strain first. The group's finance chief has to explain the combined numbers to the owners. A short note on how other multi-site healthcare groups put their first hundred days in order would be useful to both." },
+        { "p": "The timing is good. The third UK deal has only just been reported, and the shape of the combined business is unlikely to be settled. An adviser who waits for an integration programme to be announced will probably find that someone else helped to design it. The sequence is already visible, and it points to the conversation to have in January." }
+      ],
+      "cta": "See the buy-and-build sequences forming in your sectors.",
+      "photo": {
+        "url": "https://images.unsplash.com/photo-1791932925637-f3db7614d78c",
+        "credit": "Osman İçli",
+        "link": "https://unsplash.com/photos/person-walking-down-sunlit-hospital-corridor-H_ftZH-gOJY"
+      }
+    }
+  ]
+}
