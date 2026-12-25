@@ -1,12 +1,12 @@
 # The daily desk
 
-Three short articles every weekday on research.strategyai.co.uk (market, intel, signal), each with a branded cover
-for LinkedIn, plus a monthly report that gathers them. Started 9 Dec 2026 on Chris's instruction.
+Four articles every weekday on research.strategyai.co.uk (insight, market, intel, signal), each with a branded cover
+for LinkedIn, plus a monthly report that gathers them. Started 9 Dec 2026 on Chris's instruction; insight added 25 Dec 2026.
 
 ## How it runs
-1. 08:40 weekdays, laptop routine `linkedin-daily-options`: emails Chris three options and saves them to
+1. 08:40 weekdays, laptop routine `linkedin-daily-options`: emails Chris four options and saves them to
    `~/.claude/scheduled-tasks/linkedin-daily-options/options/YYYY-MM-DD.json`.
-2. 09:30 weekdays, laptop routine `research-daily-articles`: turns the options into three articles, writes
+2. 09:30 weekdays, laptop routine `research-daily-articles`: turns the options into four articles, writes
    `daily/specs/YYYY-MM-DD.json`, commits and pushes to main.
 3. GitHub Actions `build-daily.yml` (on push of a spec): checks the spec, builds the pages, covers, archive, feed and
    sitemap with `daily/build.mjs`, commits them and asks GitHub Pages to publish.
@@ -21,11 +21,12 @@ Routine prompts: `claude-setup/routines/research-daily-articles/` and `claude-se
 - Archive: `/daily/`. Feed for the Research page: `/daily/feed.json` (newest first, plus `monthly`).
 
 ## Spec format (copy `specs/2026-12-09.json`)
-Day file: `{ "date": "YYYY-MM-DD", "articles": [ article, article, article ] }`, one article per track.
+Day file: `{ "date": "YYYY-MM-DD", "articles": [ article, article, article, article ] }`, one article per track.
 
-Article fields: `track` (market | intel | signal), `slug` (`YYYY-MM-DD-<track>-short-words`), `title`, `accent`
-(a phrase of the title shown in purple), `dek`, `description` (optional, for search and link previews), `sectors` (chips),
-`region`, `cover`, `tldr` (3 to 4 bullets), `body` (blocks), `cta` (optional closing line).
+Article fields: `track` (insight | market | intel | signal), `slug` (`YYYY-MM-DD-<track>-short-words`), `title`, `accent`
+(a phrase of the title shown in purple), `dek`, `seo_title` (47 characters at most, the title Google shows; the build adds " | StrategyAI"), `description` (70 to 155
+characters, for search and link previews), `keywords` (3 to 6 search phrases), `sectors` (chips, from the fixed list in
+`build.mjs`), `region` (UK | Europe | Middle East | Africa), `cover`, `tldr` (3 to 4 bullets), `body` (blocks), `cta` (optional closing line).
 
 Cover: `headline`, `accent`, `sub`, `alt`, `visual`, one of
 `{type:"bars", title, unit, line:{value,label}, rows:[{label,value,hi}]}` (keep labels short, max 5 rows),
@@ -46,5 +47,10 @@ paras}, intel:{...}, signal:{...}}, outlook:{title, paras} }`. The month's artic
   `printf '%s' 'company name' | git hash-object --stdin >> daily/deny-hashes.txt` (lower case, letters and digits,
   single spaces). The names themselves never go in this public repo.
 - No em dashes, no spaced en dashes. Required fields present. Slugs well formed and unique.
+- From 28 Dec 2026: `seo_title`, `description`, `keywords`, listed `sectors`, `region` and cover `alt` on every article.
+
+## Search
+Readers who come from LinkedIn are sent to strategyai.co.uk/research/<slug>. Everyone else stays on the article page.
+Do not send everyone on: Google follows the redirect and indexes the website's home title instead of the article.
 
 Run locally: `cd daily && npm install && cd .. && node daily/build.mjs --channel msedge` (`--check` lints only).

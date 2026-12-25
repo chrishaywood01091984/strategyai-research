@@ -2,7 +2,7 @@
 /*
  * StrategyAI daily research desk: builds the daily articles and the monthly report from JSON specs.
  *
- *   daily/specs/YYYY-MM-DD.json     three articles a weekday (market, intel, signal)
+ *   daily/specs/YYYY-MM-DD.json     four articles a weekday (insight, market, intel, signal)
  *   daily/specs/monthly-YYYY-MM.json the month's report (its synthesis; the articles are pulled in automatically)
  *
  * Output (all under daily/, plus the daily block in sitemap.xml):
@@ -20,6 +20,7 @@
  *     (git blob hashes of names that must never appear, so the names themselves are never stored in this public repo)
  *   - no em dashes or spaced en dashes
  *   - every required field present; slugs well formed
+ *   - from 28 Dec 2026, every article is tagged and optimised for search: seo_title, description, keywords, listed sectors
  */
 import fs from 'node:fs';
 import path from 'node:path';
@@ -36,10 +37,15 @@ const NO_IMAGES = args.includes('--no-images') || CHECK;
 const CHANNEL = (args[args.indexOf('--channel') + 1] && args.includes('--channel')) ? args[args.indexOf('--channel') + 1] : (process.env.BROWSER_CHANNEL || 'chrome');
 
 const TRACKS = {
+  insight: { label: 'Insight', long: 'Sector insight', colour: '#5E6E7E', on: '#C7D0DC' },
   market: { label: 'Market', long: 'Market movement', colour: '#7A5CA8', on: '#C9B6F2' },
   intel: { label: 'Intel', long: 'Intelligence', colour: '#3E6491', on: '#9CC0EA' },
   signal: { label: 'Signal', long: 'Live signal', colour: '#1D9E75', on: '#7FDDB9' },
 };
+// The chips the Research page filters on, and the longer sector read each one links to.
+const SECTORS = { TMT: 'tmt', 'Financial Services': 'fig', Healthcare: 'healthcare-mandates-forming', Industrials: 'industrials', 'Business Services': 'business-services', 'Energy & Infrastructure': 'energy-infrastructure', 'Materials & Chemicals': 'materials-chemicals', 'Consumer & Retail': 'consumer-retail', 'Real Estate': null, 'Private Equity': 'private-equity' };
+const REGIONS = ['UK', 'Europe', 'Middle East', 'Africa'];
+const SEO_FROM = '2026-12-28';
 const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
 const MON = MONTHS.map((m) => m.slice(0, 3));
 const fmtDate = (d) => { const [y, m, dd] = d.split('-').map(Number); return `${dd} ${MON[m - 1]} ${y}`; };
@@ -100,10 +106,19 @@ for (const f of files) {
     (j.articles || []).forEach((a, i) => {
       const w = `${f} #${i + 1}`;
       need(w, a, ['track', 'slug', 'title', 'dek', 'tldr', 'body', 'cover', 'sectors']);
-      if (!TRACKS[a.track]) problems.push(`${w}: track must be market, intel or signal`);
-      if (!new RegExp(`^${j.date}-(market|intel|signal)-[a-z0-9]+(-[a-z0-9]+)*$`).test(a.slug || '')) problems.push(`${w}: slug must look like ${j.date}-${a.track}-short-words`);
+      if (!TRACKS[a.track]) problems.push(`${w}: track must be insight, market, intel or signal`);
+      if (!new RegExp(`^${j.date}-(insight|market|intel|signal)-[a-z0-9]+(-[a-z0-9]+)*$`).test(a.slug || '')) problems.push(`${w}: slug must look like ${j.date}-${a.track}-short-words`);
       if (a.slug && a.slug.length > 90) problems.push(`${w}: slug too long`);
       a.date = j.date;
+      if (a.seo_title && a.seo_title.length > 47) problems.push(`${w}: seo_title is ${a.seo_title.length} characters, 47 at most`);
+      if (a.description && (a.description.length < 70 || a.description.length > 155)) problems.push(`${w}: description is ${a.description.length} characters, must be 70 to 155`);
+      if (j.date >= SEO_FROM) {
+        need(w, a, ['seo_title', 'description', 'keywords', 'region']);
+        if (!Array.isArray(a.keywords) || a.keywords.length < 3 || a.keywords.length > 6) problems.push(`${w}: keywords needs 3 to 6 search phrases`);
+        for (const x of a.sectors || []) if (!(x in SECTORS)) problems.push(`${w}: sector "${x}" is not one of ${Object.keys(SECTORS).join(', ')}`);
+        if (a.region && !REGIONS.includes(a.region)) problems.push(`${w}: region must be one of ${REGIONS.join(', ')}`);
+        if (!a.cover || !a.cover.alt) problems.push(`${w}: cover needs alt text`);
+      }
       // Optional real photo (free Unsplash photos only, hotlinked as Unsplash asks) and cover layout.
       if (a.photo && (!/^https:\/\/images\.unsplash\.com\/photo-[\w-]+$/.test(a.photo.url || '') || !a.photo.credit || !/^https:\/\/unsplash\.com\//.test(a.photo.link || ''))) problems.push(`${w}: photo needs url (https://images.unsplash.com/photo-..., no query), credit and link (https://unsplash.com/...)`);
       const lay = a.cover && a.cover.layout;
@@ -135,9 +150,13 @@ months.sort((a, b) => (a.month + (a.kind === 'quarterly' ? '1' : '0')).localeCom
 const period = (m) => m.label || fmtMonth(m.month);
 const kindLabel = (m) => (m.kind === 'quarterly' ? 'Quarterly report' : 'Monthly report');
 const articles = days.flatMap((d) => d.articles).sort((a, b) => (b.date + order(b.track)).localeCompare(a.date + order(a.track)));
-function order(t) { return { market: '3', intel: '2', signal: '1' }[t] || '0'; }
+function order(t) { return { insight: '4', market: '3', intel: '2', signal: '1' }[t] || '0'; }
 const slugs = new Set();
-for (const a of articles) { if (slugs.has(a.slug)) problems.push(`duplicate slug ${a.slug}`); slugs.add(a.slug); }
+const seoTitles = new Set();
+for (const a of articles) {
+  if (slugs.has(a.slug)) problems.push(`duplicate slug ${a.slug}`); slugs.add(a.slug);
+  if (a.seo_title && seoTitles.has(a.seo_title)) problems.push(`${a.slug}: seo_title already used by another article`); seoTitles.add(a.seo_title);
+}
 
 if (problems.length) {
   console.error(`BUILD STOPPED: ${problems.length} problem(s). Nothing was written.\n - ${[...new Set(problems)].join('\n - ')}`);
@@ -160,14 +179,16 @@ const accent = (title, phrase) => {
   return i < 0 ? t : `${t.slice(0, i)}<em>${p}</em>${t.slice(i + p.length)}`;
 };
 
-function head({ title, desc, url, image, imageAlt, date, type = 'article' }) {
-  const ld = { '@context': 'https://schema.org', '@type': type === 'article' ? 'Article' : 'Report', headline: title, description: desc, image, datePublished: date, author: { '@type': 'Organization', name: 'StrategyAI' }, publisher: { '@type': 'Organization', name: 'StrategyAI' }, mainEntityOfPage: url };
+const ORG = { '@type': 'Organization', name: 'StrategyAI', url: 'https://strategyai.co.uk', logo: { '@type': 'ImageObject', url: `${SITE}/assets/brand/sai-icon-256.png` } };
+function head({ title, seoTitle, desc, url, image, imageAlt, date, type = 'article', section, tags = [], wordCount }) {
+  const ld = [{ '@context': 'https://schema.org', '@type': type === 'article' ? 'Article' : 'Report', headline: title, description: desc, image, datePublished: date, dateModified: date, inLanguage: 'en-GB', author: ORG, publisher: ORG, mainEntityOfPage: url, articleSection: section, keywords: tags.length ? tags.join(', ') : undefined, wordCount }];
+  if (section) ld.push({ '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [['Research', APP], ['Daily desk', `${SITE}/daily/`], [title, url]].map(([name, item], k) => ({ '@type': 'ListItem', position: k + 1, name, item })) });
   return `<!doctype html>
 <html lang="en-GB">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>${esc(title)} | StrategyAI Research</title>
+<title>${esc(seoTitle || title)} | StrategyAI</title>
 <meta name="description" content="${esc(desc)}">
 <link rel="canonical" href="${url}">
 <meta property="og:title" content="${esc(title)}">
@@ -179,21 +200,23 @@ function head({ title, desc, url, image, imageAlt, date, type = 'article' }) {
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="627">
 <meta property="og:image:alt" content="${esc(imageAlt)}">
 <meta property="article:published_time" content="${date}">
-<meta name="twitter:card" content="summary_large_image">
+${section ? `<meta property="article:section" content="${esc(section)}">\n` : ''}${tags.map((t) => `<meta property="article:tag" content="${esc(t)}">\n`).join('')}<meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="${esc(title)}">
 <meta name="twitter:description" content="${esc(desc)}">
 <meta name="twitter:image" content="${image}">
 <script type="application/ld+json">${JSON.stringify(ld).replace(/</g, '\\u003c')}</script>
 <script>if(new URLSearchParams(location.search).has('embed')||window.self!==window.top){document.documentElement.classList.add('embed')}</script>
-<script>/*linkedin-landing: readers land on the website article; crawlers read this page's tags*/(function(){try{var p=new URLSearchParams(location.search);if(window.self===window.top&&!p.has("embed")&&!p.has("raw")){var s=location.pathname.replace(/\\/+$/,"").split("/").pop();location.replace("${APP}"+(s&&s!=="daily"?"/"+s:"/daily"));}}catch(e){}})();</script>
-<link rel="stylesheet" href="/assets/style.css?v=10">
-<link rel="stylesheet" href="/daily/daily.css?v=2">
+<script>/*linkedin-landing: LinkedIn readers land on the website article; search engines and their readers stay on this page, or Google indexes the website's home title instead*/(function(){try{var p=new URLSearchParams(location.search);if(window.self===window.top&&/linkedin|lnkd\\.in/i.test(document.referrer)&&!p.has("embed")&&!p.has("raw")){var s=location.pathname.replace(/\\/+$/,"").split("/").pop();location.replace("${APP}"+(s&&s!=="daily"?"/"+s:"/daily"));}}catch(e){}})();</script>
+<link rel="stylesheet" href="/assets/style.css?v=11">
+<link rel="stylesheet" href="/daily/daily.css?v=3">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Gloock&family=Hanken+Grotesk:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
 </head>`;
 }
-const foot = () => `<script src="/assets/config.js?v=8"></script>
+// Inside the website's frame, links open the website's own article page.
+const foot = () => `<script>if(window.self!==window.top)document.querySelectorAll('a[data-r]').forEach(function(a){a.href='${APP}/'+a.dataset.r})</script>
+<script src="/assets/config.js?v=8"></script>
 <script src="/assets/charts.js?v=10"></script>
-<script src="/assets/app.js?v=12"></script>
+<script src="/assets/app.js?v=13"></script>
 </body>
 </html>
 `;
@@ -222,6 +245,7 @@ const readMin = (a) => Math.max(3, Math.round(words(a) / 220));
 const METHOD = {
   market: 'Figures come from StrategyAI\'s market view of venture- and growth-backed companies across Europe, rebuilt every morning. A company is <strong>overdue to raise</strong> when the time since its last round is longer than the usual gap for companies at the same stage. Capital and round counts compare the last two quarters with the two before. No company is named.',
   intel: 'Figures come from StrategyAI\'s market view of venture- and growth-backed companies across Europe, rebuilt every morning. <strong>Exit-ready</strong> means the top 10% of companies on StrategyAI\'s exit-readiness score; <strong>overdue to raise</strong> means the time since the last round is longer than the usual gap for companies at the same stage. No company is named.',
+  insight: 'Figures come from StrategyAI\'s market view of venture- and growth-backed companies across Europe, rebuilt every morning, and from its judged feed of live company signals. A company is <strong>overdue to raise</strong> when the time since its last round is longer than the usual gap for companies at the same stage; <strong>exit-ready</strong> means the top 10% on StrategyAI\'s exit-readiness score. No company is named.',
   signal: 'This is one live signal from StrategyAI\'s judged feed, described by size, sector and region only. The dates come from the company\'s own announcements and public filings. StrategyAI does not name the company, its advisers or its investors here; members see the full record, the people and the route in.',
 };
 
@@ -232,7 +256,12 @@ function articlePage(a, day) {
   const recent = articles.filter((x) => x.date < a.date).slice(0, 4 - siblings.length);
   const more = [...siblings, ...recent].map((x) => [x.slug, x.title, `${TRACKS[x.track].label} · ${fmtDate(x.date)}`]);
   const desc = plain(a.description || a.dek);
-  return `${head({ title: a.title, desc, url, image: img, imageAlt: a.cover.alt || a.title, date: a.date })}
+  // Plain links in the page itself: this is how a search engine finds the older pieces and the sector reads.
+  const shown = new Set(more.map((x) => x[0]));
+  const related = articles.filter((x) => x.slug !== a.slug && !shown.has(x.slug) && x.sectors.some((k) => a.sectors.includes(k))).slice(0, 3);
+  const reads = a.sectors.filter((k) => SECTORS[k]);
+  const tags = [...new Set([...a.sectors, a.region || 'EMEA', T.label, ...(a.keywords || [])])];
+  return `${head({ title: a.title, seoTitle: a.seo_title, desc, url, image: img, imageAlt: a.cover.alt || a.title, date: a.date, section: a.sectors[0], tags, wordCount: words(a) })}
 <body data-more='${esc(JSON.stringify(more))}' data-track="${a.track}">
 
 <article class="article daily">
@@ -268,6 +297,11 @@ function articlePage(a, day) {
   <h2>How to read this</h2>
   <p class="dl-method">${METHOD[a.track]}</p>
 
+  <h2>Related reading</h2>
+  <ul class="dl-related">
+    ${[...related.map((x) => `<li><a target="_top" data-r="${x.slug}" href="/daily/${x.slug}/">${esc(x.title)}</a></li>`), ...reads.map((k) => `<li><a target="_top" data-r="${SECTORS[k]}" href="/${SECTORS[k]}">${esc(k)}: the sector read</a></li>`), '<li><a target="_top" data-r="daily" href="/daily/">Every piece from the daily desk</a></li>'].join('\n    ')}
+  </ul>
+
   <div class="engage">
     <button class="like-btn" data-slug="${a.slug}"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21s-7.5-4.6-10-9.2C.4 8.3 2 5 5.2 5c2 0 3.3 1.1 4.1 2.3C10.1 6.1 11.4 5 13.4 5 16.6 5 18.2 8.3 16.6 11.8 14.1 16.4 12 21 12 21z"/></svg> <span class="count">0</span> Like this</button>
     ${linkedinBtn(url)}
@@ -296,7 +330,7 @@ function monthlyPage(m) {
     { value: String(sectors.size), label: 'sectors covered' },
     { value: String(byTrack('signal').length), label: 'live signals read, none named' },
   ];
-  const card = (a) => `<a class="dl-card" target="_top" href="${APP}/${a.slug}"><img src="../${a.slug}/cover.png" alt="" loading="lazy"><span class="dl-k">${fmtDate(a.date)}</span><b>${esc(a.title)}</b><span class="dl-d">${esc(plain(a.dek))}</span></a>`;
+  const card = (a) => `<a class="dl-card" target="_top" data-r="${a.slug}" href="/daily/${a.slug}/"><img src="../${a.slug}/cover.png" alt="" loading="lazy"><span class="dl-k">${fmtDate(a.date)}</span><b>${esc(a.title)}</b><span class="dl-d">${esc(plain(a.dek))}</span></a>`;
   const sec = (t) => {
     const s = m.sections[t] || {}; const list = byTrack(t);
     return `<h2>${esc(s.title || TRACKS[t].long)}</h2>
@@ -304,7 +338,7 @@ function monthlyPage(m) {
   ${(s.blocks || []).map(block).join('\n  ')}
   ${list.length ? `<div class="dl-grid">${list.map(card).join('')}</div>` : inMonth.length ? '<p class="dl-method">No pieces in this track in this period.</p>' : ''}`;
   };
-  return `${head({ title: m.title, desc: plain(m.dek), url, image: img, imageAlt: m.title, date: `${m.month}-01`, type: 'report' })}
+  return `${head({ title: m.title, seoTitle: `EMEA advisory market report, ${period(m)}`, desc: plain(m.dek), url, image: img, imageAlt: m.title, date: `${m.month}-01`, type: 'report' })}
 <body data-more='${esc(JSON.stringify(months.filter((x) => x.slug !== m.slug).slice(-3).map((x) => [x.slug, x.title, kindLabel(x)])))}'>
 
 <article class="article daily monthly">
@@ -312,7 +346,7 @@ function monthlyPage(m) {
   <div class="chips">
     <span class="chip-tag solid">${kindLabel(m)}</span>
     <span class="chip-tag">${esc(period(m))}</span>
-    <span class="chip-tag">Market · Intel · Signal</span>
+    <span class="chip-tag">Insight · Market · Intel · Signal</span>
     <span class="chip-tag">EMEA</span>
   </div>
   <h1>${accent(m.title, m.accent)}</h1>
@@ -336,7 +370,7 @@ function monthlyPage(m) {
 
   ${(m.intro || []).map((p) => `<p>${rich(p)}</p>`).join('\n  ')}
 
-  ${['market', 'intel', 'signal'].map(sec).join('\n\n  ')}
+  ${['insight', 'market', 'intel', 'signal'].filter((t) => t !== 'insight' || byTrack(t).length || m.sections[t]).map(sec).join('\n\n  ')}
 
   ${m.outlook ? `<h2>${esc(m.outlook.title || 'What to watch next month')}</h2>\n  ${(m.outlook.paras || []).map((p) => `<p>${rich(p)}</p>`).join('\n  ')}` : ''}
 
@@ -361,14 +395,14 @@ ${foot()}`;
 function archivePage() {
   const url = `${SITE}/daily/`;
   const byDay = new Map(); for (const a of articles) { if (!byDay.has(a.date)) byDay.set(a.date, []); byDay.get(a.date).push(a); }
-  const card = (a) => `<a class="dl-card" target="_top" href="${APP}/${a.slug}"><img src="${a.slug}/cover.png" alt="" loading="lazy"><span class="dl-k dl-${a.track}">${TRACKS[a.track].label}</span><b>${esc(a.title)}</b><span class="dl-d">${esc(plain(a.dek))}</span></a>`;
-  const monthCards = [...months].reverse().map((m) => `<a class="dl-card dl-month" target="_top" href="${APP}/${m.slug}"><img src="${m.slug}/cover.png" alt="" loading="lazy"><span class="dl-k">${kindLabel(m)} · ${esc(period(m))}</span><b>${esc(m.title)}</b><span class="dl-d">${esc(plain(m.dek))}</span></a>`).join('');
-  return `${head({ title: 'The daily desk: market, intel and signal, every weekday', desc: 'Three short reads every weekday from StrategyAI: one market movement, one piece of intelligence from our data, one live signal. No company names.', url, image: `${SITE}/assets/og/og-home.png`, imageAlt: 'StrategyAI daily desk', date: articles[0] ? articles[0].date : '' })}
+  const card = (a) => `<a class="dl-card" target="_top" data-r="${a.slug}" href="/daily/${a.slug}/"><img src="${a.slug}/cover.png" alt="" loading="lazy"><span class="dl-k dl-${a.track}">${TRACKS[a.track].label}</span><b>${esc(a.title)}</b><span class="dl-d">${esc(plain(a.dek))}</span></a>`;
+  const monthCards = [...months].reverse().map((m) => `<a class="dl-card dl-month" target="_top" data-r="${m.slug}" href="/daily/${m.slug}/"><img src="${m.slug}/cover.png" alt="" loading="lazy"><span class="dl-k">${kindLabel(m)} · ${esc(period(m))}</span><b>${esc(m.title)}</b><span class="dl-d">${esc(plain(m.dek))}</span></a>`).join('');
+  return `${head({ title: 'The daily desk: insight, market, intel and signal, every weekday', seoTitle: 'The daily desk: EMEA advisory market reads', desc: 'Four reads every weekday from StrategyAI: one sector insight, one market movement, one piece of intelligence from our data and one live signal.', url, image: `${SITE}/assets/og/og-home.png`, imageAlt: 'StrategyAI daily desk', date: articles[0] ? articles[0].date : '' })}
 <body>
 <article class="article daily archive">
   <div class="chips"><span class="chip-tag solid">Daily desk</span><span class="chip-tag">Every weekday</span><span class="chip-tag">EMEA</span></div>
-  <h1>Market, intel and signal, <em>every weekday.</em></h1>
-  <p class="a-dek">Three short reads from StrategyAI each weekday: one market movement, one piece of intelligence from our own data, and one live signal. No company is ever named.</p>
+  <h1>Insight, market, intel and signal, <em>every weekday.</em></h1>
+  <p class="a-dek">Four reads from StrategyAI each weekday: one sector insight, one market movement, one piece of intelligence from our own data, and one live signal. No company is ever named.</p>
   ${monthCards ? `<h2>Monthly reports</h2><div class="dl-grid">${monthCards}</div>` : ''}
   ${[...byDay.entries()].map(([d, list]) => `<h2>${fmtDate(d)}</h2><div class="dl-grid">${list.map(card).join('')}</div>`).join('\n  ')}
 </article>

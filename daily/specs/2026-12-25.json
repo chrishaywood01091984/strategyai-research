@@ -7,7 +7,9 @@
       "title": "Belgium and Finland each raised more than Italy. Nine rounds made the difference.",
       "accent": "Nine rounds",
       "dek": "On the annual totals, two smaller markets have overtaken a much larger one. Take the biggest rounds out of all three countries and the order reverses, which changes where an adviser should spend time.",
-      "description": "Belgium raised 1.68bn euros and Finland 1.32bn over the last year, against 1.17bn in Italy. Without rounds of 50m euros or more, Italy leads. What that means for advisers.",
+      "seo_title": "Belgium and Finland out-raise Italy",
+      "description": "Belgium and Finland each raised more growth capital than Italy this year, but nine large rounds made the difference. Without them the order reverses.",
+      "keywords": ["Belgium growth funding", "Finland growth funding", "Italy growth funding"],
       "sectors": ["Private Equity"],
       "region": "Europe",
       "cover": {
@@ -104,7 +106,9 @@
       "title": "More than half of Europe's proptech companies are overdue to raise. We recorded no exits in two quarters.",
       "accent": "no exits",
       "dek": "The funding total looks steady. Behind it, one large round is hiding a sharp fall in what everyone else raised, and the other way out, a sale, has gone quiet.",
-      "description": "105 of 200 European proptech companies are overdue to raise, and no exits were recorded in the last two quarters. One round supplied 62% of the sector's capital. What boards need now.",
+      "seo_title": "Proptech in Europe: overdue, and no exits",
+      "description": "More than half of Europe's proptech companies are overdue to raise, and we recorded no exits in two quarters. One large round hides a fall elsewhere.",
+      "keywords": ["proptech funding Europe", "proptech exits", "real estate technology"],
       "sectors": ["Real Estate"],
       "region": "Europe",
       "cover": {
@@ -202,7 +206,9 @@
       "title": "Three UK acquisitions in a year, and a fourth deal agreed next door. Now they have to work as one.",
       "accent": "work as one",
       "dek": "A continental European healthcare services group has built a UK business by buying one. The deals came quickly. The value depends on what happens between them.",
-      "description": "A healthcare services group owned by infrastructure investors made three UK acquisitions in 2026 and agreed a fourth deal in a neighbouring market. Why integration is the conversation to have now.",
+      "seo_title": "Healthcare integration: three UK deals, one job",
+      "description": "A continental European healthcare services group has made three UK acquisitions in a year and agreed a fourth deal next door. The value is in integration.",
+      "keywords": ["healthcare integration", "UK healthcare acquisitions", "post-merger integration"],
       "sectors": ["Healthcare"],
       "region": "UK",
       "cover": {

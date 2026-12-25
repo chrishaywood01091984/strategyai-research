@@ -7,7 +7,9 @@
       "title": "France raised 85% of Germany's growth capital on fewer than half the rounds",
       "accent": "fewer than half the rounds",
       "dek": "French growth companies raised 9.50bn euros over the last year, against 11.24bn in Germany. France needed 232 rounds to do it. Germany needed 503. The totals look alike, but the two markets need covering in different ways.",
-      "description": "France raised 9.50bn euros of growth capital in 232 rounds over the last year. Germany raised 11.24bn in 503. The average French round was 40.9m euros, against 22.3m in Germany. What that difference means for advisers covering both markets.",
+      "seo_title": "France growth funding: fewer, bigger rounds",
+      "description": "French growth companies raised 9.50bn euros in 232 rounds over the last year, against 11.24bn in 503 rounds in Germany. The two need covering differently.",
+      "keywords": ["France growth funding", "Germany growth funding", "European rounds"],
       "sectors": ["Private Equity"],
       "region": "Europe",
       "cover": {
@@ -110,7 +112,9 @@
       "title": "The Netherlands has more companies waiting to raise and fewer ready to sell",
       "accent": "fewer ready to sell",
       "dek": "45% of Dutch growth companies are overdue to raise, the highest share of any large European market. Only 8% are ready for an exit. When neither a round nor a sale is close, the advisory work starts earlier.",
-      "description": "350 of 780 active Dutch growth companies are overdue to raise, 45% against 40% across Europe, while only 8% are exit-ready against 11%. The Netherlands also closes the fewest rounds per company of any large European market. What that means for advisers.",
+      "seo_title": "Dutch growth companies: waiting, not selling",
+      "description": "45% of Dutch growth companies are overdue to raise, the highest share of any large European market, and only 8% are ready for an exit.",
+      "keywords": ["Netherlands growth companies", "companies overdue to raise", "Dutch M&A"],
       "sectors": ["Private Equity"],
       "region": "Europe",
       "cover": {
@@ -206,7 +210,9 @@
       "title": "A European consumer group with a covenant breach behind it is changing its finance chief",
       "accent": "changing its finance chief",
       "dek": "Loan covenants were breached in 2025 and net debt ended that year higher. This month a significant shareholder wrote down its holding and a new finance chief was named. The appointment starts in February, and the weeks before it matter.",
-      "description": "A European consumer group breached its loan covenants in 2025, ended the year with higher net debt, and has now named a new finance chief to start in February 2027. Why the weeks before a CFO starts are when the advisory work takes shape.",
+      "seo_title": "A new finance chief after a covenant breach",
+      "description": "A European consumer group that breached its loan covenants in 2025 has named a new finance chief for February. Why the weeks before the start date matter.",
+      "keywords": ["covenant breach", "new CFO", "consumer restructuring"],
       "sectors": ["Consumer & Retail"],
       "region": "Europe",
       "cover": {

@@ -7,7 +7,9 @@
       "title": "Half of Europe's proptech, financial services and industrials companies are now overdue to raise",
       "accent": "overdue to raise",
       "dek": "More money is going into European growth companies, but it is going into fewer of them. In four sectors, around half of the companies we track have now gone longer without a round than their peers usually do.",
-      "description": "Capital into European growth companies is up 20% on fewer rounds. In proptech, financial services, industrials and energy, around half of companies are overdue to raise.",
+      "seo_title": "Half of growth companies are overdue to raise",
+      "description": "In proptech, financial services, industrials and energy, around half of Europe's growth companies have gone longer than usual without a funding round.",
+      "keywords": ["European growth funding", "companies overdue to raise", "proptech funding", "industrials funding"],
       "sectors": [
         "Proptech",
         "Financial Services",
@@ -196,7 +198,9 @@
       "title": "In healthcare, exit readiness, not capital pressure, is setting the agenda",
       "accent": "exit readiness",
       "dek": "Most European sectors carry both a pipeline of exit-ready companies and a heavy load of companies overdue to raise. Healthcare has the better balance of the two, and that changes the kind of work it will need.",
-      "description": "European healthcare has 168 exit-ready companies and a below-average share overdue to raise, with no capital-pressure flag. The work forming is sell-side and value creation, not rescue.",
+      "seo_title": "Healthcare exit readiness in Europe",
+      "description": "Healthcare has a better balance than most European sectors between companies ready to sell and companies overdue to raise. What that means for advisers.",
+      "keywords": ["healthcare exit readiness", "healthcare M&A Europe", "exit-ready companies"],
       "sectors": [
         "Healthcare"
       ],
@@ -376,7 +380,9 @@
       "title": "Restructure, profit warning, acquisition, new CFO: four moves in one quarter at a FTSE 250 technology business",
       "accent": "four moves in one quarter",
       "dek": "Any one of these events on its own is ordinary. Four of them in a single quarter, in this order, is a pattern, and it usually means the hardest decisions are still to come.",
-      "description": "A FTSE 250 technology business restructured, warned on profit, made an acquisition and appointed a new CFO within one quarter. Why the sequence matters more than any single event.",
+      "seo_title": "A FTSE 250 tech business in restructuring",
+      "description": "Restructure, profit warning, acquisition and a new CFO in one quarter at a FTSE 250 technology business. What the sequence usually means for advisers.",
+      "keywords": ["FTSE 250 restructuring", "new CFO", "profit warning", "technology advisory"],
       "sectors": [
         "Technology (TMT)"
       ],
