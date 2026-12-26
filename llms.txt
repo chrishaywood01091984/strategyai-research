@@ -1,0 +1,24 @@
+# StrategyAI Research
+
+> Original EMEA deal, sector and leadership analysis from StrategyAI, a predictive mandate origination and behavioural intelligence platform for consulting and advisory professionals.
+
+## Reports
+- [Market outlook](https://research.strategyai.co.uk/market-outlook)
+- [European deal monitor](https://research.strategyai.co.uk/european-deal-monitor)
+- [Healthcare mandates forming](https://research.strategyai.co.uk/healthcare-mandates-forming)
+- [Private equity](https://research.strategyai.co.uk/private-equity)
+
+## Sectors
+- [Technology, media and telecoms](https://research.strategyai.co.uk/tmt)
+- [Financial services](https://research.strategyai.co.uk/fig)
+- [Business services](https://research.strategyai.co.uk/business-services)
+- [Energy and infrastructure](https://research.strategyai.co.uk/energy-infrastructure)
+- [Consumer and retail](https://research.strategyai.co.uk/consumer-retail)
+- [Industrials](https://research.strategyai.co.uk/industrials)
+- [Materials and chemicals](https://research.strategyai.co.uk/materials-chemicals)
+
+## Regular pieces
+- [Daily desk](https://research.strategyai.co.uk/daily/): short analysis each weekday, with monthly and quarterly reports
+
+## About
+- [StrategyAI](https://strategyai.co.uk/)
