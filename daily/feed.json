@@ -1,6 +1,73 @@
 {
- "updated": "2026-12-25T22:13:59.186Z",
+ "updated": "2026-12-26T09:26:48.318Z",
  "articles": [
+  {
+   "slug": "2026-12-26-insight-find-mandates-before-rfp",
+   "date": "2026-12-26",
+   "track": "insight",
+   "trackLabel": "Insight",
+   "title": "How to find consulting mandates before an RFP",
+   "dek": "The company events that tend to come before advisory work, how to read them in order, and how to check a lead before you call.",
+   "sectors": [
+    "Business Services",
+    "Private Equity"
+   ],
+   "region": "Europe",
+   "readMin": 3,
+   "url": "https://strategyai.co.uk/research/2026-12-26-insight-find-mandates-before-rfp",
+   "share": "https://research.strategyai.co.uk/daily/2026-12-26-insight-find-mandates-before-rfp/",
+   "cover": "https://research.strategyai.co.uk/daily/2026-12-26-insight-find-mandates-before-rfp/cover.png"
+  },
+  {
+   "slug": "2026-12-26-insight-pe-backed-companies-approaching-exit",
+   "date": "2026-12-26",
+   "track": "insight",
+   "trackLabel": "Insight",
+   "title": "How to identify PE-backed companies approaching an exit",
+   "dek": "Six signs that a private equity owner is getting ready to sell, what each one is worth, and which advisory work comes first.",
+   "sectors": [
+    "Private Equity"
+   ],
+   "region": "Europe",
+   "readMin": 3,
+   "url": "https://strategyai.co.uk/research/2026-12-26-insight-pe-backed-companies-approaching-exit",
+   "share": "https://research.strategyai.co.uk/daily/2026-12-26-insight-pe-backed-companies-approaching-exit/",
+   "cover": "https://research.strategyai.co.uk/daily/2026-12-26-insight-pe-backed-companies-approaching-exit/cover.png"
+  },
+  {
+   "slug": "2026-12-26-insight-companies-needing-merger-integration",
+   "date": "2026-12-26",
+   "track": "insight",
+   "trackLabel": "Insight",
+   "title": "How to find companies that need post-merger integration support",
+   "dek": "Which deals create integration work, when to call, and who holds the budget.",
+   "sectors": [
+    "Private Equity",
+    "Business Services"
+   ],
+   "region": "Europe",
+   "readMin": 3,
+   "url": "https://strategyai.co.uk/research/2026-12-26-insight-companies-needing-merger-integration",
+   "share": "https://research.strategyai.co.uk/daily/2026-12-26-insight-companies-needing-merger-integration/",
+   "cover": "https://research.strategyai.co.uk/daily/2026-12-26-insight-companies-needing-merger-integration/cover.png"
+  },
+  {
+   "slug": "2026-12-26-insight-spot-carve-outs-early",
+   "date": "2026-12-26",
+   "track": "insight",
+   "trackLabel": "Insight",
+   "title": "How advisers spot corporate carve-outs before they are announced",
+   "dek": "The language, structure and people changes that tend to come before a divestment, using only public information.",
+   "sectors": [
+    "Industrials",
+    "Private Equity"
+   ],
+   "region": "Europe",
+   "readMin": 3,
+   "url": "https://strategyai.co.uk/research/2026-12-26-insight-spot-carve-outs-early",
+   "share": "https://research.strategyai.co.uk/daily/2026-12-26-insight-spot-carve-outs-early/",
+   "cover": "https://research.strategyai.co.uk/daily/2026-12-26-insight-spot-carve-outs-early/cover.png"
+  },
   {
    "slug": "2026-12-25-market-belgium-finland-nine-rounds",
    "date": "2026-12-25",
