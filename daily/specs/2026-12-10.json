@@ -7,7 +7,9 @@
       "title": "Healthcare has overtaken Industrials for growth capital in Europe",
       "accent": "overtaken Industrials",
       "dek": "Two quarters ago Industrials drew far more growth capital than Healthcare. Now the order has flipped, and the reasons on each side point to very different advisory work.",
-      "description": "European healthcare drew 4.34bn euros of growth capital in the last two quarters against 4.14bn for industrials, reversing the order of the two quarters before. What the crossover means for advisers.",
+      "seo_title": "Healthcare overtakes Industrials for capital",
+      "description": "Healthcare now draws more growth capital than Industrials in Europe, reversing the order of two quarters ago. The advisory work on each side is different.",
+      "keywords": ["healthcare growth capital", "industrials funding Europe", "European growth funding"],
       "sectors": [
         "Healthcare",
         "Industrials"
@@ -206,7 +208,9 @@
       "title": "Take TMT out and European growth capital went backwards",
       "accent": "went backwards",
       "dek": "European growth funding is up 20% on the two quarters before. All of that rise, and a little more, came from one sector. Outside it, capital fell, rounds fell further and exits dropped sharply.",
-      "description": "European growth capital rose 20% in the last two quarters, but TMT accounts for all of it. Outside TMT, capital fell 3%, rounds fell 16% and exits fell 40%.",
+      "seo_title": "European growth funding without TMT",
+      "description": "European growth funding is up 20% on the two quarters before, and all of the rise came from TMT. Outside it, capital, rounds and exits all fell.",
+      "keywords": ["TMT funding Europe", "European growth funding", "funding concentration"],
       "sectors": [
         "TMT"
       ],
@@ -380,7 +384,9 @@
       "title": "A contested London-listed business has just lost its chair. That is when the board needs outside help.",
       "accent": "lost its chair",
       "dek": "After years of hostile takeover pressure from a listed rival, a small London-listed business has seen its chair step down. What happens in the next few months will decide whether it sets a new course or prepares a defence.",
-      "description": "A small London-listed business that has faced years of hostile takeover pressure has lost its chair. Why the first months of a new chair are the advisory window.",
+      "seo_title": "A London-listed board loses its chair",
+      "description": "A small London-listed business has lost its chair after years of takeover pressure from a rival. Why the next few months matter to its advisers.",
+      "keywords": ["takeover defence", "board change", "London-listed company", "chair resignation"],
       "sectors": [
         "Business Services"
       ],

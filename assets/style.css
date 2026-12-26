@@ -424,3 +424,10 @@ html.embed .a-rail{top:84px}
 .upd-grid .wide{grid-column:1/-1}
 .upd .note{font-size:12.5px;color:var(--ink-soft);line-height:1.6;margin-top:12px;max-width:none}
 @media(max-width:760px){.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.upd-grid{grid-template-columns:1fr}}
+/* The bar at the top of an article opened on its own (from a search), not inside the website (Dec 2026) */
+.sa-top{background:#0F1B2D;font-family:"Hanken Grotesk",system-ui,sans-serif}
+.sa-top>div{max-width:1240px;margin:0 auto;padding:12px clamp(16px,4vw,40px);display:flex;align-items:center;justify-content:space-between;gap:16px}
+.sa-top a{color:#fff;text-decoration:none;font-size:14px;font-weight:600}
+.sa-top .b{display:flex;align-items:center;gap:12px}.sa-top img{width:36px;height:36px;border-radius:8px}
+.sa-top .g{background:#fff;color:#0F1B2D;border-radius:8px;padding:9px 14px;font-size:12.5px}
+@media print{.sa-top{display:none}}

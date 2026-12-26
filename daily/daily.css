@@ -2,6 +2,7 @@
 .daily .a-hero.dl-cover{min-height:0;aspect-ratio:1200/627;background:#0F1B2D}
 .daily .a-hero.dl-cover img{display:block;width:100%;height:100%;object-fit:cover}
 .daily h1 em{font-style:normal;color:var(--gold-ink)}
+.chip-tag.solid.dl-insight{background:#5E6E7E;border-color:#5E6E7E}
 .chip-tag.solid.dl-market{background:#7A5CA8;border-color:#7A5CA8}
 .chip-tag.solid.dl-intel{background:#3E6491;border-color:#3E6491}
 .chip-tag.solid.dl-signal{background:#1D9E75;border-color:#1D9E75}
@@ -54,3 +55,6 @@
 .daily .dl-credit a{color:#5E6E7E;text-decoration:underline}
 .daily .dl-fig{margin:28px 0;border-radius:14px;overflow:hidden;box-shadow:0 24px 60px -24px rgba(15,27,45,.45)}
 .daily .dl-fig img{display:block;width:100%;height:auto}
+.dl-card .dl-k.dl-insight{color:#5E6E7E}
+.daily .dl-related{margin:0;padding-left:20px}
+.daily .dl-related li{margin:0 0 8px}

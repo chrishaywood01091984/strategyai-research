@@ -7,7 +7,9 @@
       "title": "European exits fell by a quarter. In business services they rose by half.",
       "accent": "rose by half",
       "dek": "Completed exits across Europe dropped from 320 to 236 over the last two quarters. Two sectors went the other way, and one of them did it while its funding shrank.",
-      "description": "European exits fell 26% in the last two quarters, but business services exits rose 50% and TMT exits 49%. Why exits and funding no longer move together, and what it means for advisers.",
+      "seo_title": "Business services exits rise as Europe falls",
+      "description": "Completed exits across Europe fell from 320 to 236 over two quarters. Business services went the other way and rose by half. Where the sell-side work is.",
+      "keywords": ["business services M&A", "European exits", "sell-side advisory"],
       "sectors": [
         "Business Services",
         "TMT"
@@ -231,7 +233,9 @@
       "title": "Financial services has Europe's most saleable companies, and almost halved its exits",
       "accent": "almost halved its exits",
       "dek": "No sector has a larger share of exit-ready companies than financial services. Over the last six months it completed 46% fewer exits, while half its companies went past their raise window.",
-      "description": "15% of European financial services companies are exit-ready, the highest share of any sector, yet exits fell from 26 to 14. Across Europe, the sectors with the most saleable companies sold fewer of them.",
+      "seo_title": "Financial services: exit-ready, but not selling",
+      "description": "Financial services has Europe's largest share of exit-ready companies, yet completed 46% fewer exits over six months. What is holding the sales back.",
+      "keywords": ["financial services M&A", "exit-ready companies", "European exits"],
       "sectors": [
         "Financial Services"
       ],
@@ -409,7 +413,9 @@
       "title": "A German automotive supplier settled with its banks. Now it is preparing to sell a division.",
       "accent": "preparing to sell a division",
       "dek": "A restructuring deal with lenders in September, a reported plan to sell its battery business in late October, and a listing of another unit planned by 2027. This is what a supplier under pressure looks like when it starts to reshape its portfolio.",
-      "description": "A German automotive supplier reached a restructuring deal with its banks in September and is reported to be preparing a sale of its battery division. Why the months after a lender deal are the carve-out window.",
+      "seo_title": "German auto supplier: a carve-out after lenders",
+      "description": "A German automotive supplier settled with its lenders in September and is now preparing to sell a division. How restructurings become carve-outs.",
+      "keywords": ["automotive supplier restructuring", "carve-out advisory", "German Mittelstand"],
       "sectors": [
         "Industrials"
       ],

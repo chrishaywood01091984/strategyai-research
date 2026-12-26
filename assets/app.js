@@ -152,7 +152,14 @@ function articleLayout(){
   pick(); addEventListener('scroll',pick,{passive:true});
 }
 
+/* ---------- an article opened on its own (from a search): the way to the website ---------- */
+function topBar(){
+  if(window.self!==window.top||!document.querySelector('article.article')) return;
+  document.body.insertAdjacentHTML('afterbegin','<header class="sa-top"><div><a class="b" href="https://strategyai.co.uk/research"><img src="/assets/brand/sai-icon-256.png" alt=""><span>StrategyAI Research</span></a><a class="g" href="https://strategyai.co.uk/client-access">Get access</a></div></header>');
+}
+
 document.addEventListener('DOMContentLoaded',()=>{
+  topBar();
   articleLayout();
   nodeField(document.getElementById('nodefield'));
   navToggle(); initFilters(); initLikes(); initShare(); loadCommunity();

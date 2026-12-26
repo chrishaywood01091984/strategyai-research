@@ -7,7 +7,9 @@
       "title": "The UK raised more growth capital than Germany and France put together",
       "accent": "Germany and France put together",
       "dek": "Over the last twelve months, UK growth companies took 37% of the capital raised across Europe from a quarter of the rounds. The gap is not more deals. It is bigger cheques.",
-      "description": "UK growth companies raised 28.90bn euros in the last twelve months, 37% of Europe's total and more than Germany and France combined. Why the UK's lead comes from round size, and what it means for advisers.",
+      "seo_title": "UK growth capital against Germany and France",
+      "description": "UK growth companies took 37% of the capital raised across Europe in twelve months, from a quarter of the rounds. The difference is bigger cheques.",
+      "keywords": ["UK growth capital", "European growth funding", "Germany and France funding"],
       "sectors": [
         "Private Equity"
       ],
@@ -107,7 +109,9 @@
       "title": "Turkey saw more deals than the Netherlands. Most coverage plans have not caught up.",
       "accent": "more deals than the Netherlands",
       "dek": "StrategyAI tracked 1,179 EMEA deals over six months. The UK and Germany lead, as expected. What comes next is less expected: Spain and Italy ahead of France, Turkey ahead of the Netherlands, and one deal in ten in the Middle East or Africa.",
-      "description": "Of 1,179 EMEA deals tracked by StrategyAI from mid-June to mid-December 2026, Spain and Italy each saw more than France, Turkey more than the Netherlands, and the Middle East and Africa about one in ten.",
+      "seo_title": "Where EMEA's 1,179 deals happened",
+      "description": "Of 1,179 EMEA deals over six months, the UK and Germany lead, Turkey is ahead of the Netherlands, and one in ten is in the Middle East or Africa.",
+      "keywords": ["EMEA M&A by country", "Turkey M&A", "Middle East and Africa deals"],
       "sectors": [
         "Private Equity"
       ],
@@ -202,7 +206,9 @@
       "title": "Three moves in four weeks: a FTSE 100 energy group is reshaping itself",
       "accent": "reshaping itself",
       "dek": "A stake sale under review in mid-November, finance operations outsourced in late November, and a mature UK offshore business sold in mid-December. One disposal is a deal. Three moves in a month is a programme.",
-      "description": "A FTSE 100 energy group weighed a stake sale, outsourced its finance operations and agreed to sell a mature UK offshore business within four weeks. Why a sequence like this opens separation and operating-model work.",
+      "seo_title": "A FTSE 100 energy group reshapes its portfolio",
+      "description": "A stake sale under review, finance outsourced and a UK offshore business sold, all within four weeks. How a portfolio programme begins.",
+      "keywords": ["energy portfolio restructuring", "FTSE 100 divestment", "UK offshore sale"],
       "sectors": [
         "Energy & Infrastructure"
       ],
