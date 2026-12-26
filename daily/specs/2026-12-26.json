@@ -1,0 +1,479 @@
+{
+ "date": "2026-12-26",
+ "articles": [
+  {
+   "track": "insight",
+   "slug": "2026-12-26-insight-find-mandates-before-rfp",
+   "title": "How to find consulting mandates before an RFP",
+   "accent": "before an RFP",
+   "dek": "The company events that tend to come before advisory work, how to read them in order, and how to check a lead before you call.",
+   "seo_title": "How to find consulting mandates before an RFP",
+   "description": "The company events that tend to come before advisory work, how to read them in order, and how to check a lead before you call.",
+   "keywords": [
+    "find consulting mandates",
+    "consulting opportunities before RFP",
+    "consulting business development"
+   ],
+   "sectors": [
+    "Business Services",
+    "Private Equity"
+   ],
+   "region": "Europe",
+   "method": "This is a practical guide, not a data report. The signs and timings come from how deals and advisory work are usually run and will vary from case to case. No company is named.",
+   "cover": {
+    "headline": "Find the mandate before the RFP",
+    "accent": "before the RFP",
+    "sub": "Six events to watch and five checks before you call.",
+    "alt": "Find the mandate before the RFP. Watch: Six events that carry a need, Read: The order they come in, Check: A second source and an open door, Call: One sentence on why now",
+    "visual": {
+     "type": "timeline",
+     "title": "In order",
+     "steps": [
+      {
+       "when": "Watch",
+       "what": "Six events that carry a need"
+      },
+      {
+       "when": "Read",
+       "what": "The order they come in"
+      },
+      {
+       "when": "Check",
+       "what": "A second source and an open door"
+      },
+      {
+       "when": "Call",
+       "what": "One sentence on why now"
+      }
+     ]
+    }
+   },
+   "tldr": [
+    "By the time a tender is public, someone has often helped define the problem.",
+    "Six kinds of event most often carry a need for advice.",
+    "The order of events often tells you more than the number of them.",
+    "If you cannot write the reason to call in one sentence, the lead is not ready."
+   ],
+   "body": [
+    {
+     "p": "Much advisory work is shaped before anyone writes a request for proposal. By the time a tender is public, someone has already helped define the problem. To be that person you need to see the need forming, and that means watching what companies do, not waiting for what they announce."
+    },
+    {
+     "h2": "Events worth watching"
+    },
+    {
+     "p": "No single event makes a mandate. These are the ones that most often carry a need with them:"
+    },
+    {
+     "table": {
+      "head": [
+       "What changed",
+       "Work it can lead to",
+       "What to check"
+      ],
+      "rows": [
+       [
+        "New chief executive or finance chief",
+        "Strategy review, cost programme, finance transformation",
+        "Did they come from outside? What did they do in their last role?"
+       ],
+       [
+        "Acquisition completed",
+        "Integration, synergy tracking, operating model",
+        "Is there an integration lead yet? Is this a first deal?"
+       ],
+       [
+        "Part of the group put under review",
+        "Carve-out, separation, vendor diligence",
+        "Does the unit share systems and people with the parent?"
+       ],
+       [
+        "Debt due within about 18 months",
+        "Refinancing, cash and working capital, restructuring",
+        "Has trading weakened since the debt was raised?"
+       ],
+       [
+        "Private equity owner past year four",
+        "Exit preparation, value creation, commercial diligence",
+        "How old is the fund? What has the owner sold recently?"
+       ],
+       [
+        "Hiring burst in one function",
+        "Transformation, new market entry",
+        "Is it replacement or growth? Who do the roles report to?"
+       ]
+      ],
+      "source": "StrategyAI working guide"
+     }
+    },
+    {
+     "h2": "Read them in order"
+    },
+    {
+     "p": "The order often tells you more than the count. A finance chief leaving is news. A finance chief leaving, an outside replacement and then a wave of treasury hiring is a company getting ready for something."
+    },
+    {
+     "p": "StrategyAI has timed more than 1,300 pairs of company events to learn which tend to follow which. Those are patterns in past deals, not a promise about any one lead."
+    },
+    {
+     "h2": "Check the lead before you call"
+    },
+    {
+     "ul": [
+      "<strong>Find a second, independent source.</strong> Two articles repeating one press release are one source.",
+      "<strong>Check it is still open.</strong> Look for an adviser already named, or a deal already done.",
+      "<strong>Name the buyer.</strong> Work out who owns the problem. It is often the finance chief, the chief operating officer or the investor, and not the person in the headline.",
+      "<strong>Find the route in.</strong> A shared former colleague beats a cold email.",
+      "<strong>Write the reason to call in one sentence.</strong> If you cannot, the lead is not ready."
+     ]
+    },
+    {
+     "h2": "Doing it by hand, and where software helps"
+    },
+    {
+     "p": "One Partner can do this for a short list of companies with news alerts, company filings and a spreadsheet. It breaks down across a whole sector or region, because the useful signal is usually a combination of small events in different places."
+    },
+    {
+     "p": "That is the job StrategyAI does for consulting and deal advisory firms across Europe, the Middle East and Africa. It links events company by company, compares them with what came before past deals, and shows the evidence next to each lead. Its confidence score measures the strength of the evidence. It is not a probability that work will be bought."
+    }
+   ]
+  },
+  {
+   "track": "insight",
+   "slug": "2026-12-26-insight-pe-backed-companies-approaching-exit",
+   "title": "How to identify PE-backed companies approaching an exit",
+   "accent": "approaching an exit",
+   "dek": "Six signs that a private equity owner is getting ready to sell, what each one is worth, and which advisory work comes first.",
+   "seo_title": "PE-backed companies approaching an exit",
+   "description": "Six signs that a private equity owner is getting ready to sell, what each one is worth, and which advisory work comes first.",
+   "keywords": [
+    "PE-backed companies approaching exit",
+    "private equity exit readiness",
+    "exit preparation consulting"
+   ],
+   "sectors": [
+    "Private Equity"
+   ],
+   "region": "Europe",
+   "method": "This is a practical guide, not a data report. The signs and timings come from how deals and advisory work are usually run and will vary from case to case. No company is named.",
+   "cover": {
+    "headline": "Six signs an owner is getting ready to sell",
+    "accent": "getting ready to sell",
+    "sub": "Read the owner, the fund and the company together.",
+    "alt": "Six signs an owner is getting ready to sell. 12 to 24 months out: Value creation, 6 to 12 months out: Exit readiness, Sale running: Buy-side diligence, After completion: 100-day plan",
+    "visual": {
+     "type": "timeline",
+     "title": "In order",
+     "steps": [
+      {
+       "when": "12 to 24 months out",
+       "what": "Value creation"
+      },
+      {
+       "when": "6 to 12 months out",
+       "what": "Exit readiness"
+      },
+      {
+       "when": "Sale running",
+       "what": "Buy-side diligence"
+      },
+      {
+       "when": "After completion",
+       "what": "100-day plan"
+      }
+     ]
+    }
+   },
+   "tldr": [
+    "Holding period on its own is a weak sign.",
+    "Read the owner, the fund and the company together: two signs are worth a call.",
+    "The early work goes to firms that called before the sale was public.",
+    "Check the company has not already been sold."
+   ],
+   "body": [
+    {
+     "p": "Holding period is the first thing people look at, and it is a weak sign on its own. Plenty of companies pass year five with no sale in sight. A better answer comes from reading the owner, the fund and the company together."
+    },
+    {
+     "h2": "The six signs"
+    },
+    {
+     "ul": [
+      "<strong>Time held.</strong> Past four years, start watching. On its own this proves nothing.",
+      "<strong>Age of the fund.</strong> An owner late in a fund's life has investors waiting for money back. That pressure is separate from how the company is doing.",
+      "<strong>What the owner is doing elsewhere.</strong> An owner raising its next fund wants recent sales to show. One that has just sold two similar companies may be working through a list.",
+      "<strong>Changes at the top.</strong> A new finance chief who has taken a company through a sale before, or a new chair with deal experience, is a strong sign.",
+      "<strong>Tidying up.</strong> Small units sold, minority holders bought out, audited accounts brought forward, reporting rebuilt.",
+      "<strong>Buyers moving.</strong> Similar companies being bought, or a trade buyer short of growth in the same niche."
+     ]
+    },
+    {
+     "p": "Two of these together are worth a call. Time held plus nothing else is worth a note in the diary."
+    },
+    {
+     "h2": "What work comes, and when"
+    },
+    {
+     "table": {
+      "head": [
+       "Stage",
+       "Typical work",
+       "Who buys it"
+      ],
+      "rows": [
+       [
+        "12 to 24 months out",
+        "Value creation, pricing, finance function",
+        "Portfolio or operating partner, chief executive"
+       ],
+       [
+        "6 to 12 months out",
+        "Exit readiness, vendor commercial diligence, carve-out of non-core units",
+        "Deal team, finance chief"
+       ],
+       [
+        "Sale running",
+        "Buy-side commercial and operational diligence",
+        "The bidders, not the seller"
+       ],
+       [
+        "After completion",
+        "100-day plan, integration, new owner's review",
+        "The new owner"
+       ]
+      ],
+      "source": "StrategyAI working guide"
+     }
+    },
+    {
+     "p": "These timings are a working guide drawn from how sales are usually run. They will differ from deal to deal. The point is that the early work goes to firms that called before the sale was public, and that a sale you did not win on the sell side opens several doors on the buy side."
+    },
+    {
+     "h2": "Traps"
+    },
+    {
+     "ul": [
+      "<strong>Continuation funds.</strong> The owner may move the company to a new vehicle instead of selling it. There is still work, but the buyer is different.",
+      "<strong>Recent refinancing.</strong> New long-dated debt often means the owner plans to hold.",
+      "<strong>Stale ownership data.</strong> Check that the company has not already been sold. It is an easy mistake to make in exit lists."
+     ]
+    },
+    {
+     "p": "StrategyAI's PE Sponsors and Deal Pulse views track private equity owners, their funds and their companies across Europe, the Middle East and Africa, and show the evidence behind each likely sale."
+    }
+   ]
+  },
+  {
+   "track": "insight",
+   "slug": "2026-12-26-insight-companies-needing-merger-integration",
+   "title": "How to find companies that need post-merger integration support",
+   "accent": "post-merger integration support",
+   "dek": "Which deals create integration work, when to call, and who holds the budget.",
+   "seo_title": "Finding post-merger integration work",
+   "description": "Which deals create post-merger integration work, when to call the acquirer, who holds the budget, and the signs that a deal is in trouble.",
+   "keywords": [
+    "post-merger integration consulting",
+    "find integration mandates",
+    "merger integration support"
+   ],
+   "sectors": [
+    "Private Equity",
+    "Business Services"
+   ],
+   "region": "Europe",
+   "method": "This is a practical guide, not a data report. The signs and timings come from how deals and advisory work are usually run and will vary from case to case. No company is named.",
+   "cover": {
+    "headline": "Which deals need integration help",
+    "accent": "need integration help",
+    "sub": "When to call, and who holds the budget.",
+    "alt": "Which deals need integration help. Signing: Day-one readiness, First 100 days: Test the synergy case, Months 6 to 9: A reset if targets slip",
+    "visual": {
+     "type": "timeline",
+     "title": "In order",
+     "steps": [
+      {
+       "when": "Signing",
+       "what": "Day-one readiness"
+      },
+      {
+       "when": "First 100 days",
+       "what": "Test the synergy case"
+      },
+      {
+       "when": "Months 6 to 9",
+       "what": "A reset if targets slip"
+      }
+     ]
+    }
+   },
+   "tldr": [
+    "A first, largest or cross-border deal is more likely to need outside help than a small bolt-on.",
+    "Six to nine months in is a good time to call, when targets start to slip.",
+    "Start with the integration lead or chief operating officer, then the finance chief.",
+    "A second round of leadership departures is a warning sign."
+   ],
+   "body": [
+    {
+     "p": "Plenty of deals are announced and only some need outside integration help. The skill is telling which. Calling every acquirer the morning after signing is how to be ignored by all of them."
+    },
+    {
+     "h2": "Deals that tend to need help"
+    },
+    {
+     "ul": [
+      "<strong>First or largest deal.</strong> A company that has never integrated anything, or not at this size, has no team for it.",
+      "<strong>Cross-border.</strong> New languages, employment law and systems arrive together.",
+      "<strong>Merger of equals.</strong> Two of everything, and no obvious winner.",
+      "<strong>Carve-out purchase.</strong> The target arrives without its own finance, IT or HR.",
+      "<strong>Private equity buy-and-build.</strong> The fourth or fifth add-on is often where a group outgrows its systems."
+     ]
+    },
+    {
+     "p": "Deals that rarely need it: a small bolt-on by a serial acquirer, or a target that will be left to run on its own."
+    },
+    {
+     "h2": "When to call"
+    },
+    {
+     "table": {
+      "head": [
+       "Moment",
+       "What is on their mind",
+       "A useful reason to call"
+      ],
+      "rows": [
+       [
+        "Signing to completion",
+        "Day-one readiness, clean teams, regulators",
+        "A day-one plan for a deal of this shape"
+       ],
+       [
+        "First 100 days",
+        "Synergy targets, keeping people",
+        "A quick test of the synergy case"
+       ],
+       [
+        "Six to nine months in",
+        "Targets slipping, systems still separate",
+        "A reset. The early rush of calls is over by now"
+       ]
+      ],
+      "source": "StrategyAI working guide"
+     }
+    },
+    {
+     "h2": "Who holds the budget"
+    },
+    {
+     "p": "At a corporate acquirer, start with the integration lead or chief operating officer, then the finance chief who promised the synergies. At a private equity-backed group, it is often the operating partner. The deal team that ran the purchase has often moved on."
+    },
+    {
+     "h2": "Signs that a deal is in trouble"
+    },
+    {
+     "p": "Look for a second round of leadership departures at the target, synergy guidance pushed back or no longer mentioned, a new transformation or integration director, or a burst of interim finance hiring. Any two of these within a year of completion are worth a call."
+    }
+   ]
+  },
+  {
+   "track": "insight",
+   "slug": "2026-12-26-insight-spot-carve-outs-early",
+   "title": "How advisers spot corporate carve-outs before they are announced",
+   "accent": "before they are announced",
+   "dek": "The language, structure and people changes that tend to come before a divestment, using only public information.",
+   "seo_title": "How to spot corporate carve-outs early",
+   "description": "The language, structure and people changes that tend to come before a corporate divestment, using only public information.",
+   "keywords": [
+    "corporate carve-out consulting",
+    "spot divestments early",
+    "carve-out advisory"
+   ],
+   "sectors": [
+    "Industrials",
+    "Private Equity"
+   ],
+   "region": "Europe",
+   "method": "This is a practical guide, not a data report. The signs and timings come from how deals and advisory work are usually run and will vary from case to case. No company is named.",
+   "cover": {
+    "headline": "Spot the carve-out before it is announced",
+    "accent": "before it is announced",
+    "sub": "Four public places to look.",
+    "alt": "Spot the carve-out before it is announced. Language: A unit becomes non-core, Reporting: A new segment split, Structure: New legal entities, People: A finance chief for one division",
+    "visual": {
+     "type": "timeline",
+     "title": "In order",
+     "steps": [
+      {
+       "when": "Language",
+       "what": "A unit becomes non-core"
+      },
+      {
+       "when": "Reporting",
+       "what": "A new segment split"
+      },
+      {
+       "when": "Structure",
+       "what": "New legal entities"
+      },
+      {
+       "when": "People",
+       "what": "A finance chief for one division"
+      }
+     ]
+    }
+   },
+   "tldr": [
+    "A division often changes in language, reporting, structure or people before a sale is announced.",
+    "A forcing event plus one of those signs is worth a conversation.",
+    "One carve-out can be two mandates: one for the seller and one for the buyer.",
+    "Use public information only."
+   ],
+   "body": [
+    {
+     "p": "Large companies rarely decide to sell a division overnight. Signs often show up first in how they talk about it, how they report it and who they put in charge. All of this is public."
+    },
+    {
+     "h2": "Four places to look"
+    },
+    {
+     "p": "<strong>Language in results.</strong> Listen for a unit moving from \"growth platform\" to \"non-core\", \"under strategic review\" or \"all options\". A business that disappears from the strategy slide is as telling as one that is named."
+    },
+    {
+     "p": "<strong>Reporting.</strong> A new segment split, or a unit moved into \"other\" or \"held for sale\", can mean someone has already started separating its numbers."
+    },
+    {
+     "p": "<strong>Legal structure.</strong> New subsidiaries, assets moved between group companies and director changes at one entity can all come before a separation. They also happen for tax and housekeeping reasons, so treat them as supporting evidence only."
+    },
+    {
+     "p": "<strong>People.</strong> A chief executive or finance chief appointed for a division that never had one is a clear sign. So is hiring for separation, transitional services or standalone systems."
+    },
+    {
+     "h2": "What usually forces it"
+    },
+    {
+     "ul": [
+      "New leadership reviewing the portfolio in the first year.",
+      "Debt that needs to come down.",
+      "An activist shareholder.",
+      "A large acquisition that leaves overlaps or needs regulatory remedies."
+     ]
+    },
+    {
+     "p": "A forcing event plus one sign from the list above is worth a conversation."
+    },
+    {
+     "h2": "The work"
+    },
+    {
+     "p": "Before the announcement: portfolio review, standalone cost base, separation plan, vendor diligence. After it: transitional services, systems separation, day-one readiness for the seller, and a full stand-up for the buyer. The seller and the buyer need separate advisers, so one carve-out is often two mandates."
+    },
+    {
+     "h2": "Stay on the right side of the line"
+    },
+    {
+     "p": "Use public information only. If someone gives you confidential information about a listed company, stop and take legal advice before you act on it or pass it on."
+    }
+   ]
+  }
+ ]
+}

@@ -295,7 +295,7 @@ function articlePage(a, day) {
   ${a.body.map(block).join('\n\n  ')}
 
   <h2>How to read this</h2>
-  <p class="dl-method">${METHOD[a.track]}</p>
+  <p class="dl-method">${a.method ? rich(a.method) : METHOD[a.track]}</p>
 
   <h2>Related reading</h2>
   <ul class="dl-related">
