@@ -2,8 +2,6 @@
 
 > Original EMEA deal, sector and leadership analysis from StrategyAI, a predictive mandate origination and behavioural intelligence platform for consulting and advisory professionals.
 
-Articles report aggregated patterns and do not name the companies behind individual signals.
-
 ## Reports
 - [Market outlook](https://research.strategyai.co.uk/market-outlook)
 - [European deal monitor](https://research.strategyai.co.uk/european-deal-monitor)
