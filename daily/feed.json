@@ -1,6 +1,69 @@
 {
- "updated": "2026-12-26T09:26:48.318Z",
+ "updated": "2026-12-28T09:35:53.242Z",
  "articles": [
+  {
+   "slug": "2026-12-28-market-turkey-one-company",
+   "date": "2026-12-28",
+   "track": "market",
+   "trackLabel": "Market",
+   "title": "Turkey raised more than Denmark, Ireland and Norway put together. One company raised 83% of it.",
+   "dek": "On the headline figure, Turkey is a growth market that most European coverage plans have missed. Look one level down and it is a single very large company standing on top of a hundred small rounds. Both facts matter to an adviser, for different reasons.",
+   "sectors": [
+    "Private Equity"
+   ],
+   "region": "Europe",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1569848853754-c5f0aefe1c81?w=1400&q=80&auto=format&fit=crop",
+    "credit": "Alper Gulbay",
+    "link": "https://unsplash.com/photos/aerial-photo-of-city-buildings-during-nighttime-UNH__LSRYRA"
+   },
+   "readMin": 4,
+   "url": "https://strategyai.co.uk/research/2026-12-28-market-turkey-one-company",
+   "share": "https://research.strategyai.co.uk/daily/2026-12-28-market-turkey-one-company/",
+   "cover": "https://research.strategyai.co.uk/daily/2026-12-28-market-turkey-one-company/cover.png"
+  },
+  {
+   "slug": "2026-12-28-intel-sweden-switzerland-exits",
+   "date": "2026-12-28",
+   "track": "intel",
+   "trackLabel": "Intel",
+   "title": "Sweden and Switzerland have almost the same number of companies ready to sell. Switzerland sold nearly three times as many.",
+   "dek": "Two countries, near-identical benches of exit-ready companies, very different results. The gap is not in readiness and it is not in local demand. It is almost entirely buyers from abroad.",
+   "sectors": [
+    "Private Equity"
+   ],
+   "region": "Europe",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1599082323832-2676eca28e86?w=1400&q=80&auto=format&fit=crop",
+    "credit": "Henrique Ferreira",
+    "link": "https://unsplash.com/photos/aerial-view-of-city-buildings-near-body-of-water-during-daytime-wDffI5dtwUc"
+   },
+   "readMin": 4,
+   "url": "https://strategyai.co.uk/research/2026-12-28-intel-sweden-switzerland-exits",
+   "share": "https://research.strategyai.co.uk/daily/2026-12-28-intel-sweden-switzerland-exits/",
+   "cover": "https://research.strategyai.co.uk/daily/2026-12-28-intel-sweden-switzerland-exits/cover.png"
+  },
+  {
+   "slug": "2026-12-28-signal-sale-fell-through",
+   "date": "2026-12-28",
+   "track": "signal",
+   "trackLabel": "Signal",
+   "title": "The sale fell through. The legal deadline to sell did not move.",
+   "dek": "A Middle Eastern bank is required by law to sell its payments business. Its agreed buyer has gone, about four months remain, and it is now preparing a stock market float while a private sale stays possible.",
+   "sectors": [
+    "Financial Services"
+   ],
+   "region": "Middle East",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1796271053799-2ee66adaa525?w=1400&q=80&auto=format&fit=crop",
+    "credit": "David Cayeros",
+    "link": "https://unsplash.com/photos/railway-tracks-diverging-in-rural-landscape-F4JNyqNt7DQ"
+   },
+   "readMin": 4,
+   "url": "https://strategyai.co.uk/research/2026-12-28-signal-sale-fell-through",
+   "share": "https://research.strategyai.co.uk/daily/2026-12-28-signal-sale-fell-through/",
+   "cover": "https://research.strategyai.co.uk/daily/2026-12-28-signal-sale-fell-through/cover.png"
+  },
   {
    "slug": "2026-12-26-insight-find-mandates-before-rfp",
    "date": "2026-12-26",
