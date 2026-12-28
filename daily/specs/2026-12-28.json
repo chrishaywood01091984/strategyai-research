@@ -1,0 +1,292 @@
+{
+  "date": "2026-12-28",
+  "articles": [
+    {
+      "track": "market",
+      "slug": "2026-12-28-market-turkey-one-company",
+      "title": "Turkey raised more than Denmark, Ireland and Norway put together. One company raised 83% of it.",
+      "accent": "One company raised 83% of it.",
+      "dek": "On the headline figure, Turkey is a growth market that most European coverage plans have missed. Look one level down and it is a single very large company standing on top of a hundred small rounds. Both facts matter to an adviser, for different reasons.",
+      "seo_title": "Turkey growth funding: one company, 83%",
+      "description": "Turkey out-raised Denmark, Ireland and Norway combined in the past year, but one company took 83% of the money. What that means for advisers.",
+      "keywords": ["Turkey growth funding", "Turkish venture capital", "European growth capital", "Nordic growth funding"],
+      "sectors": ["Private Equity"],
+      "region": "Europe",
+      "method": "Figures come from StrategyAI's market view of venture- and growth-backed companies across Europe and cover the 12 months to 28 December 2026. Capital is in euros and counts recorded rounds with a disclosed amount. A company is <strong>overdue to raise</strong> when the time since its last round is longer than the usual gap for companies at the same stage; <strong>exit-ready</strong> means the top 10% on StrategyAI's exit-readiness score. No company is named.",
+      "photo": {
+        "url": "https://images.unsplash.com/photo-1569848853754-c5f0aefe1c81",
+        "credit": "Alper Gulbay",
+        "link": "https://unsplash.com/photos/aerial-photo-of-city-buildings-during-nighttime-UNH__LSRYRA"
+      },
+      "cover": {
+        "headline": "One company, 83% of the money",
+        "accent": "83% of the money",
+        "sub": "Turkey's growth capital in the past year, with and without its largest fundraiser.",
+        "alt": "Bar chart of growth capital raised in the last 12 months, in millions of euros. Turkey 1,750, Denmark 736, Ireland 699, Turkey without its largest fundraiser 292, Norway 237.",
+        "layout": "split",
+        "visual": {
+          "type": "bars",
+          "title": "Raised in 12 months, EUR m",
+          "unit": "",
+          "rows": [
+            { "label": "Turkey", "value": 1750, "hi": true },
+            { "label": "Denmark", "value": 736 },
+            { "label": "Ireland", "value": 699 },
+            { "label": "Turkey less one", "value": 292, "hi": true },
+            { "label": "Norway", "value": 237 }
+          ]
+        }
+      },
+      "tldr": [
+        "Turkey's growth companies raised <strong>€1.75bn in 106 rounds</strong> in the last 12 months. Denmark, Ireland and Norway together raised <strong>€1.67bn in 166</strong>.",
+        "One company, raising twice, took <strong>83% of Turkey's total</strong>. Everyone else shared <strong>€292m across 104 rounds</strong>.",
+        "The middle Turkish round was about <strong>€163,000</strong>. In Denmark it was €2.0m, in Norway €4.8m and in Ireland €5.8m.",
+        "Only <strong>15 of 476 active Turkish companies (3%)</strong> are in the top 10% for exit readiness, against 11% across Europe."
+      ],
+      "body": [
+        { "p": "Here is a figure that would earn a slide in any growth plan. In the last 12 months, Turkey's venture- and growth-backed companies raised €1.75bn. Denmark, Ireland and Norway, three markets that most European advisory firms cover as a matter of course, raised €1.67bn between them. On that evidence, Turkey is the market missing from the plan." },
+        { "p": "It is also a figure that should not be used on its own. When we opened it up, one company accounted for 83% of the money. It raised twice in the year, and both rounds were very large. Take that company out and Turkey's total falls from €1.75bn to €292m, which is less than half of what Ireland raised and only a little more than Norway." },
+        {
+          "chart": {
+            "type": "bars",
+            "title": "Turkey with and without its largest fundraiser",
+            "sub": "GROWTH CAPITAL RAISED, LAST 12 MONTHS, EUR M",
+            "data": {
+              "unit": "",
+              "rows": [
+                { "label": "Turkey, all companies", "value": 1750, "hi": true },
+                { "label": "Denmark", "value": 736 },
+                { "label": "Ireland", "value": 699 },
+                { "label": "Turkey, without one company", "value": 292, "hi": true },
+                { "label": "Norway", "value": 237 }
+              ]
+            },
+            "source": "Source: StrategyAI market view, 12 months to 28 December 2026."
+          }
+        },
+        { "h2": "A very tall peak on a very wide base" },
+        { "p": "The rest of the market is not empty. There were 106 rounds in Turkey, more than in Denmark (85), Ireland (49) or Norway (32). They were just small. The middle round, the one with as many above it as below, was about €163,000. In Denmark the same measure is €2.0m, in Norway €4.8m and in Ireland €5.8m. Only seven Turkish rounds reached €10m. The other three countries recorded 42 between them." },
+        {
+          "table": {
+            "head": ["Country", "Raised", "Rounds", "Middle round", "Rounds of €10m or more", "Active companies"],
+            "rows": [
+              ["Turkey", "€1.75bn", "106", "€0.16m", "7", "476"],
+              ["Denmark", "€736m", "85", "€2.0m", "19", "261"],
+              ["Ireland", "€699m", "49", "€5.8m", "15", "167"],
+              ["Norway", "€237m", "32", "€4.8m", "8", "133"]
+            ],
+            "source": "Source: StrategyAI market view, 12 months to 28 December 2026. Rounds with a disclosed amount."
+          }
+        },
+        { "p": "So Turkey has many companies at the very start, one that has reached real scale, and few in between. That missing middle is where most advisory budgets sit. A company raising a few hundred thousand euros does not hire a strategy firm. A company raising tens of millions often needs one." },
+        { "pull": "The headline says Turkey is a big market. The detail says it is a young market with one big company in it." },
+        { "h2": "What the pressure and readiness figures add" },
+        { "p": "Pressure to raise is normal. In Turkey, 193 of 476 active companies (41%) are overdue to raise, meaning they have gone longer since their last round than companies at the same stage usually do. The figure for Europe is 40%. Nothing there suggests a market in unusual trouble." },
+        { "p": "Readiness to sell is a different matter. Only 15 Turkish companies, 3% of the active total, are in the top 10% on StrategyAI's exit-readiness score. Across Europe it is 11%, and across Denmark, Ireland and Norway together it is 10%. Turkey recorded 10 exits in the year, five of them to buyers we can place outside the country. Few companies are ready, and some of those that sell do so to a foreign acquirer." },
+        { "h2": "What it means for advisers" },
+        { "p": "The wrong response is to open a sell-side push on the strength of €1.75bn. The deal supply is not there yet. The better response is to be selective: a short list of companies that have raised a first serious round and now have to build the business that round assumed." },
+        {
+          "callout": {
+            "title": "Where the work forms",
+            "items": [
+              "<strong>Finance build-out.</strong> Reporting, controls and cash planning at the handful of companies moving from small rounds to a first round of €10m or more.",
+              "<strong>Governance.</strong> Board structure and investor reporting where international investors come in for the first time.",
+              "<strong>International expansion.</strong> Market entry and operating model for companies whose growth has to come from outside the home market.",
+              "<strong>Early exit preparation.</strong> Work done two steps before a sale, for owners likely to meet a foreign buyer."
+            ]
+          }
+        },
+        { "p": "There is a wider lesson about country rankings. Growth funding is now so concentrated that one company can move a whole nation up the table. Before a market goes into next year's plan, ask three questions. How much of the total came from the largest company? What does the middle round look like? How many companies sit between the two? If the answers are \"most of it\", \"very small\" and \"not many\", the opportunity is a list of names, not a new office." }
+      ],
+      "cta": "See which growth companies in your markets have reached the stage where they hire advisers."
+    },
+    {
+      "track": "intel",
+      "slug": "2026-12-28-intel-sweden-switzerland-exits",
+      "title": "Sweden and Switzerland have almost the same number of companies ready to sell. Switzerland sold nearly three times as many.",
+      "accent": "nearly three times as many",
+      "dek": "Two countries, near-identical benches of exit-ready companies, very different results. The gap is not in readiness and it is not in local demand. It is almost entirely buyers from abroad.",
+      "seo_title": "Sweden v Switzerland: who sells companies",
+      "description": "Sweden has 73 exit-ready growth companies and Switzerland 71, yet Switzerland recorded 32 exits to Sweden's 12. Foreign buyers explain the gap.",
+      "keywords": ["Sweden exits", "Switzerland M&A", "cross-border acquisitions Europe", "exit-ready companies", "vendor due diligence"],
+      "sectors": ["Private Equity"],
+      "region": "Europe",
+      "method": "Figures come from StrategyAI's market view of venture- and growth-backed companies across Europe. Exits, buyers and capital cover the 12 months to 28 December 2026; exit-ready and overdue counts are as of that date. <strong>Exit-ready</strong> means the top 10% of companies on StrategyAI's exit-readiness score; <strong>overdue to raise</strong> means the time since the last round is longer than the usual gap for companies at the same stage. A buyer's country is where it has its headquarters. No company is named.",
+      "photo": {
+        "url": "https://images.unsplash.com/photo-1599082323832-2676eca28e86",
+        "credit": "Henrique Ferreira",
+        "link": "https://unsplash.com/photos/aerial-view-of-city-buildings-near-body-of-water-during-daytime-wDffI5dtwUc"
+      },
+      "cover": {
+        "headline": "Equally ready. Not equally sold.",
+        "accent": "Not equally sold.",
+        "sub": "Sweden has 73 exit-ready growth companies, Switzerland 71. Exits in the past year tell another story.",
+        "alt": "Two panels comparing exits in the last 12 months: Sweden 12, with 6 to foreign buyers; Switzerland 32, with 24 to foreign buyers.",
+        "layout": "photo",
+        "visual": {
+          "type": "split",
+          "cells": [
+            { "value": "12", "label": "exits in Sweden in 12 months, 6 of them to foreign buyers" },
+            { "value": "32", "label": "exits in Switzerland, 24 of them to foreign buyers" }
+          ]
+        }
+      },
+      "tldr": [
+        "Exit-ready companies: <strong>Sweden 73, Switzerland 71</strong>. Exits in the last 12 months: <strong>Sweden 12, Switzerland 32</strong>.",
+        "Home buyers took a similar number in each: <strong>6 in Sweden, 8 in Switzerland</strong>.",
+        "Buyers from abroad took <strong>6 in Sweden and 24 in Switzerland</strong>. That accounts for 18 of the 20-deal gap.",
+        "Pressure to raise is the same, at <strong>36% of active companies</strong> in both countries, so it does not explain the difference."
+      ],
+      "body": [
+        { "p": "Exit readiness is supposed to tell you where deals will come from. On that measure Sweden and Switzerland should look alike. Sweden has 73 growth companies in the top 10% on StrategyAI's exit-readiness score, and Switzerland has 71. Yet over the last 12 months Switzerland recorded 32 exits and Sweden 12. For every ten companies that look ready today, Switzerland sold between four and five in the past year. Sweden sold fewer than two." },
+        { "p": "Readiness, then, is only half of the story. The other half is who turns up to buy." },
+        {
+          "chart": {
+            "type": "bars",
+            "title": "The gap is made abroad",
+            "sub": "EXITS IN THE LAST 12 MONTHS, BY WHERE THE BUYER IS BASED",
+            "data": {
+              "unit": "",
+              "rows": [
+                { "label": "Switzerland, foreign buyer", "value": 24, "hi": true },
+                { "label": "Switzerland, home buyer", "value": 8 },
+                { "label": "Sweden, foreign buyer", "value": 6, "hi": true },
+                { "label": "Sweden, home buyer", "value": 6 }
+              ]
+            },
+            "source": "Source: StrategyAI market view, 12 months to 28 December 2026. The buyer's home country is known for all 44 exits."
+          }
+        },
+        { "h2": "Three explanations that do not hold" },
+        { "p": "The first is that Swedish companies are weaker. They are not. Exit-ready companies are 15% of the active total in Sweden and 10% in Switzerland, so Sweden has the denser bench. The second is that Swedish owners are under less pressure. Companies overdue to raise, meaning they have gone longer since their last round than others at the same stage, are 36% of the active total in both countries: 172 of 477 in Sweden and 255 of 718 in Switzerland." },
+        { "p": "The third is that home buyers are missing in Sweden. They took six companies there and eight in Switzerland, a small difference. Swedish acquirers are in fact busy: they bought 21 growth companies in the year, and 15 of those were outside Sweden. They have the appetite. Much of it is being spent abroad." },
+        {
+          "table": {
+            "head": ["Measure", "Sweden", "Switzerland"],
+            "rows": [
+              ["Active growth companies", "477", "718"],
+              ["Exit-ready", "73 (15%)", "71 (10%)"],
+              ["Overdue to raise", "172 (36%)", "255 (36%)"],
+              ["Raised in 12 months", "€5.06bn", "€2.25bn"],
+              ["Rounds in 12 months", "167", "236"],
+              ["Exits in 12 months", "12", "32"],
+              ["Sold to a buyer from abroad", "6", "24"]
+            ],
+            "source": "Source: StrategyAI market view."
+          }
+        },
+        { "h2": "What is left" },
+        { "p": "What remains is foreign demand. Of the 24 Swiss companies sold abroad, 15 went to buyers from other European countries, with Germany and France the most frequent, and nine to buyers from further away. Sweden's six split into four and two. Buyers from both groups found Switzerland far more often." },
+        { "p": "Capital may be part of the reason. Swedish growth companies raised €5.06bn in the year, more than twice the Swiss total, in fewer rounds. A well-funded company has less need to sell and usually expects a higher price. The data does not prove that this is the cause, and with 12 and 32 exits the numbers are small enough to move in a year. But it fits: Sweden may have more owners who can afford to wait." },
+        { "pull": "Sweden does not have a readiness problem. It has 73 companies ready to sell and only six foreign buyers in a year." },
+        { "h2": "What it means for advisers" },
+        { "p": "For a Partner covering the Nordics, this changes the opening conversation. Another readiness review tells a prepared company what it already knows. The more useful offer is access: which acquirers in Germany, France, the UK or elsewhere have bought a business like this one, and what they needed to see before they moved." },
+        {
+          "callout": {
+            "title": "Where the work forms",
+            "items": [
+              "<strong>Cross-border buyer mapping.</strong> A named list of foreign acquirers for each exit-ready company, built before a process starts.",
+              "<strong>Vendor due diligence for an overseas reader.</strong> Reports that explain local accounting, employment and customer contracts to a buyer who does not know the market.",
+              "<strong>Buy-side in Switzerland.</strong> Foreign acquirers completing 24 deals in a year need commercial, operational and tax work on the ground.",
+              "<strong>Integration.</strong> Cross-border purchases of smaller companies, where the acquirer has no local team to absorb them."
+            ]
+          }
+        },
+        { "p": "The same test works elsewhere. Take the exit-ready count for any market you cover, set it against the exits of the last 12 months, and split the buyers into home and foreign. Where readiness is high and foreign buying is low, the scarce thing is not a prepared seller. It is an introduction." }
+      ],
+      "cta": "See the exit-ready companies in your markets, and who has been buying businesses like them."
+    },
+    {
+      "track": "signal",
+      "slug": "2026-12-28-signal-sale-fell-through",
+      "title": "The sale fell through. The legal deadline to sell did not move.",
+      "accent": "did not move",
+      "dek": "A Middle Eastern bank is required by law to sell its payments business. Its agreed buyer has gone, about four months remain, and it is now preparing a stock market float while a private sale stays possible.",
+      "seo_title": "A bank's forced sale turns into a float",
+      "description": "A Middle Eastern bank must sell its payments business by law. The agreed sale expired, a float is being prepared, and about four months are left.",
+      "keywords": ["dual-track process", "IPO readiness", "bank divestment", "payments business sale", "Middle East banking"],
+      "sectors": ["Financial Services"],
+      "region": "Middle East",
+      "method": "This is one live signal from StrategyAI's judged feed, described by sector and region only. The sequence is built from published press reports, and dates are given to the month or part of the month. Comments on what usually follows are StrategyAI's reading, not statements by the bank. StrategyAI does not name the company, its advisers or its investors here; members see the full record, the people and the route in.",
+      "photo": {
+        "url": "https://images.unsplash.com/photo-1796271053799-2ee66adaa525",
+        "credit": "David Cayeros",
+        "link": "https://unsplash.com/photos/railway-tracks-diverging-in-rural-landscape-F4JNyqNt7DQ"
+      },
+      "cover": {
+        "headline": "The buyer left. The deadline stayed.",
+        "accent": "The deadline stayed.",
+        "sub": "A Middle Eastern bank has about four months to sell or float its payments business.",
+        "alt": "Timeline: September 2025 sale agreed; early November 2026 agreement expires; late December 2026 float in preparation; April 2027 legal deadline to sell.",
+        "layout": "panel",
+        "visual": {
+          "type": "timeline",
+          "title": "The sequence",
+          "steps": [
+            { "when": "September 2025", "what": "Sale agreed" },
+            { "when": "Early November 2026", "what": "Agreement expires" },
+            { "when": "Late December 2026", "what": "Float in preparation" },
+            { "when": "April 2027", "what": "Legal deadline to sell" }
+          ]
+        }
+      },
+      "tldr": [
+        "A <strong>Middle Eastern bank</strong> must by law sell its payments business by <strong>April 2027</strong>.",
+        "A sale agreed in <strong>September 2025</strong> expired in <strong>early November 2026</strong> after competition objections.",
+        "In <strong>late December</strong> it was reported to be preparing a stock market float. The float goes ahead if no private buyer appears and the state gives no extension.",
+        "With <strong>about four months</strong> left, listing, private sale and separation have to run side by side."
+      ],
+      "body": [
+        { "p": "Most sellers can walk away. If the price is wrong or the buyer drops out, the owner keeps the business and tries again in a better year. This seller cannot. A bank in the Middle East is required by law to give up its payments business, and the date is fixed. The buyer it had lined up is gone. The date is not." },
+        {
+          "timeline": {
+            "title": "From agreed sale to float",
+            "sub": "IN THE ORDER IT HAPPENED",
+            "steps": [
+              { "when": "September 2025", "what": "Sale agreement signed", "note": "The bank agreed to sell the business to private buyers." },
+              { "when": "September 2026", "what": "A request to keep it", "note": "A year on, the bank was reported to have asked its regulator to let it go on holding the business." },
+              { "when": "Early November 2026", "what": "Agreement expired", "note": "The sale had met objections on competition grounds and lapsed." },
+              { "when": "Late December 2026", "what": "Float in preparation", "note": "The bank was reported to be preparing a stock market listing of the business." },
+              { "when": "April 2027", "what": "Legal deadline to sell", "note": "The float goes ahead if no private buyer appears and the state gives no extension." }
+            ],
+            "source": "Source: StrategyAI judged signal, built from published press reports. The bank is not named."
+          }
+        },
+        { "h2": "Why the order matters" },
+        { "p": "Seen alone, the float looks like a choice. Companies list for many good reasons, and a payments business is a familiar kind of listing. Seen in sequence, it is a fallback. First came a signed sale. Then, with that sale still unfinished, came a request to keep the business after all. Then the agreement lapsed. The listing is what remains when the other routes have narrowed." },
+        { "p": "That changes what the bank needs. An owner who floats by choice picks the moment, and can delay if markets turn. An owner who floats against a legal date has to be ready whatever the market does. It also has to stay ready for a private buyer, because a sale is still possible and could be simpler. And it has to plan for an extension that it cannot count on." },
+        { "pull": "A seller with a choice can wait for the right buyer. A seller with a deadline has to be ready for any of them." },
+        { "h2": "Three plans, one team" },
+        { "p": "Advisers call this a dual-track process: preparing a listing and a private sale at the same time, and choosing between them late. It is demanding in a normal year. Here there is a third piece of work beneath both, which is separation. Whoever ends up owning the business, it has to be able to run without the bank. Systems, shared services, funding and contracts all need an answer, and that answer is needed on either track." },
+        { "p": "The tracks also ask for different things. Public investors want an equity story, a board with the right committees and a record of clean reporting. A private buyer wants due diligence it can rely on and, after what happened last time, an early view on competition approval. The first sale did not fail for want of a signature. It failed after one." },
+        {
+          "table": {
+            "head": ["Route", "What has to be ready", "What could stop it"],
+            "rows": [
+              ["Stock market float", "Equity story, financial controls, board and audit committee, listing documents", "Market conditions, readiness by the deadline"],
+              ["Private sale", "Refreshed vendor due diligence, separation terms, competition analysis", "No buyer in time, or a second set of objections"],
+              ["Extension from the state", "A credible plan and evidence of progress", "It may not be given"]
+            ],
+            "source": "Source: StrategyAI reading of the sequence. The routes are as reported; the preparation and risks are our assessment."
+          }
+        },
+        { "h2": "What it means for advisers" },
+        {
+          "callout": {
+            "title": "Where the work forms",
+            "items": [
+              "<strong>Listing readiness.</strong> A fast diagnostic of controls, reporting and governance, with a clear list of what must be fixed before a float and what can wait.",
+              "<strong>Separation.</strong> Splitting systems and services from the bank, and drafting the transitional agreements that either owner would need.",
+              "<strong>Vendor due diligence.</strong> A refreshed set of reports for private buyers, since the last process began more than a year ago.",
+              "<strong>Regulatory and competition work.</strong> Testing which buyers could win approval before time is spent on them.",
+              "<strong>Programme office.</strong> One plan, one calendar and one set of numbers across all the tracks."
+            ]
+          }
+        },
+        { "p": "For a Partner, the useful offer is not a pitch for one route. The bank probably has people arguing for each. What it may lack is someone holding the calendar: which decisions have to be made by when, which work serves both tracks, and at what point one of them has to be dropped. About four months is enough time to do this well, but not enough to start it twice." },
+        { "p": "The pattern is worth watching for elsewhere. When a regulator or a law forces a sale, a collapsed deal does not end the process. It shortens it. The day an agreed sale lapses is often the day the need for outside help goes up, and it is a day that most people read as bad news for the deal and then forget." }
+      ],
+      "cta": "See the forced sales and stalled deals forming in your sectors."
+    }
+  ]
+}
