@@ -8,6 +8,7 @@ on:
     paths:
       - 'daily/specs/**'
       - 'daily/build.mjs'
+      - 'lists/*.json'
       - 'daily/deny-*.txt'
       - '.github/workflows/build-daily.yml'
   workflow_dispatch:

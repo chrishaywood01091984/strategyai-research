@@ -180,8 +180,8 @@ const accent = (title, phrase) => {
 };
 
 const ORG = { '@type': 'Organization', name: 'StrategyAI', url: 'https://strategyai.co.uk', logo: { '@type': 'ImageObject', url: `${SITE}/assets/brand/sai-icon-256.png` } };
-function head({ title, seoTitle, desc, url, image, imageAlt, date, type = 'article', section, tags = [], wordCount }) {
-  const ld = [{ '@context': 'https://schema.org', '@type': type === 'article' ? 'Article' : 'Report', headline: title, description: desc, image, datePublished: date, dateModified: date, inLanguage: 'en-GB', author: ORG, publisher: ORG, mainEntityOfPage: url, articleSection: section, keywords: tags.length ? tags.join(', ') : undefined, wordCount }];
+function head({ title, seoTitle, desc, url, image, imageAlt, date, type = 'article', section, tags = [], wordCount, modified = date }) {
+  const ld = [{ '@context': 'https://schema.org', '@type': type === 'article' ? 'Article' : 'Report', headline: title, description: desc, image, datePublished: date, dateModified: modified, inLanguage: 'en-GB', author: ORG, publisher: ORG, mainEntityOfPage: url, articleSection: section, keywords: tags.length ? tags.join(', ') : undefined, wordCount }];
   if (section) ld.push({ '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [['Research', APP], ['Daily desk', `${SITE}/daily/`], [title, url]].map(([name, item], k) => ({ '@type': 'ListItem', position: k + 1, name, item })) });
   return `<!doctype html>
 <html lang="en-GB">
@@ -222,7 +222,20 @@ const foot = () => `<script>if(window.self!==window.top)document.querySelectorAl
 `;
 
 /* ---------------- body blocks ---------------- */
+// Named examples in the guides come from the newest checked list (lists/YYYY-MM.json), never from a spec, so the
+// "no company names" check on specs stays complete and the examples refresh when the list does.
+const listFile = fs.existsSync(path.join(ROOT, 'lists')) ? fs.readdirSync(path.join(ROOT, 'lists')).filter((f) => /^\d{4}-\d{2}\.json$/.test(f)).sort().pop() : null;
+const LIST = listFile ? JSON.parse(fs.readFileSync(path.join(ROOT, 'lists', listFile), 'utf8')) : null;
+function examples({ topic, max = 4 }) {
+  const rows = LIST ? LIST.companies.filter((c) => !topic || c.topic === topic).filter((c) => topic || c.monthly).sort((x, y) => y.date.localeCompare(x.date)).slice(0, max) : [];
+  if (!rows.length) return '';
+  const to = `/${topic || 'companies-needing-consultants'}/`;
+  return `<h2>Current examples</h2>
+  <div class="chartcard" style="padding-bottom:8px"><div class="tablewrap"><table class="ptable"><thead><tr><th>Company</th><th>What happened</th><th>Likely need (our estimate)</th></tr></thead><tbody>${rows.map((c) => `<tr><td><b>${esc(c.name)}</b></td><td>${esc(c.event)} <a style="color:#C9B6F2" href="${esc(c.url)}" target="_blank" rel="noopener">${esc(c.source)}, ${fmtDate(c.date)}</a></td><td>${esc(c.need)}</td></tr>`).join('')}</tbody></table></div><div class="src">Original announcements, checked ${fmtDate(LIST.checked)}. The companies have not said they are looking for advisers.</div></div>
+  <p><a target="_top" href="${SITE}${to}">See the full list for ${fmtMonth(LIST.month)}</a></p>`;
+}
 function block(b) {
+  if (b.examples) return examples(b.examples);
   if (b.p) return `<p>${rich(b.p)}</p>`;
   if (b.h2) return `<h2>${esc(b.h2)}</h2>`;
   if (b.pull) return `<p class="pull">${rich(b.pull)}</p>`;
@@ -249,6 +262,8 @@ const METHOD = {
   signal: 'This is one live signal from StrategyAI\'s judged feed, described by size, sector and region only. The dates come from the company\'s own announcements and public filings. StrategyAI does not name the company, its advisers or its investors here; members see the full record, the people and the route in.',
 };
 
+const updated = (a) => (LIST && LIST.checked > a.date && a.body.some((b) => b.examples) ? LIST.checked : a.date);
+
 /* ---------------- article page ---------------- */
 function articlePage(a, day) {
   const url = `${SITE}/daily/${a.slug}/`; const img = `${url}cover.png`; const T = TRACKS[a.track];
@@ -261,7 +276,7 @@ function articlePage(a, day) {
   const related = articles.filter((x) => x.slug !== a.slug && !shown.has(x.slug) && x.sectors.some((k) => a.sectors.includes(k))).slice(0, 3);
   const reads = a.sectors.filter((k) => SECTORS[k]);
   const tags = [...new Set([...a.sectors, a.region || 'EMEA', T.label, ...(a.keywords || [])])];
-  return `${head({ title: a.title, seoTitle: a.seo_title, desc, url, image: img, imageAlt: a.cover.alt || a.title, date: a.date, section: a.sectors[0], tags, wordCount: words(a) })}
+  return `${head({ title: a.title, seoTitle: a.seo_title, desc, url, image: img, imageAlt: a.cover.alt || a.title, date: a.date, section: a.sectors[0], tags, wordCount: words(a), modified: updated(a) })}
 <body data-more='${esc(JSON.stringify(more))}' data-track="${a.track}">
 
 <article class="article daily">
@@ -279,7 +294,7 @@ function articlePage(a, day) {
 
   <div class="byline">
     <div class="avatars"><span>SA</span></div>
-    <span>StrategyAI Research</span><span>·</span><span>${fmtDate(a.date)}</span><span>·</span><span>${readMin(a)} min read</span>
+    <span>StrategyAI Research</span><span>·</span><span>${fmtDate(a.date)}</span>${updated(a) !== a.date ? `<span>·</span><span>Examples updated ${fmtDate(updated(a))}</span>` : ''}<span>·</span><span>${readMin(a)} min read</span>
     ${share()}
   </div>
 
@@ -517,7 +532,7 @@ if (!feedPrev || JSON.stringify({ ...feedPrev, updated: 0 }) !== JSON.stringify(
 
 // sitemap: the daily block is rewritten between markers.
 const smf = path.join(ROOT, 'sitemap.xml'); let sm = fs.readFileSync(smf, 'utf8');
-const block_ = `<!-- daily:start -->\n  <url><loc>${SITE}/daily/</loc><changefreq>daily</changefreq><priority>0.8</priority></url>\n${[...months.map((m) => `  <url><loc>${SITE}/daily/${m.slug}/</loc><lastmod>${m.month}-01</lastmod><priority>0.8</priority></url>`), ...articles.map((a) => `  <url><loc>${SITE}/daily/${a.slug}/</loc><lastmod>${a.date}</lastmod><priority>0.6</priority></url>`)].join('\n')}\n  <!-- daily:end -->`;
+const block_ = `<!-- daily:start -->\n  <url><loc>${SITE}/daily/</loc><changefreq>daily</changefreq><priority>0.8</priority></url>\n${[...months.map((m) => `  <url><loc>${SITE}/daily/${m.slug}/</loc><lastmod>${m.month}-01</lastmod><priority>0.8</priority></url>`), ...articles.map((a) => `  <url><loc>${SITE}/daily/${a.slug}/</loc><lastmod>${updated(a)}</lastmod><priority>0.6</priority></url>`)].join('\n')}\n  <!-- daily:end -->`;
 sm = /<!-- daily:start -->[\s\S]*<!-- daily:end -->/.test(sm) ? sm.replace(/<!-- daily:start -->[\s\S]*<!-- daily:end -->/, block_) : sm.replace('</urlset>', `  ${block_}\n</urlset>`);
 out('sitemap.xml', sm);
 
