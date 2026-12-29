@@ -3,6 +3,7 @@
 > Original EMEA deal, sector and leadership analysis from StrategyAI, a predictive mandate origination and behavioural intelligence platform for consulting and advisory professionals.
 
 ## Reports
+- [European growth funding statistics](https://research.strategyai.co.uk/europe-growth-funding-statistics/): capital, rounds, countries, sectors and exits, updated monthly, free to cite
 - [Market outlook](https://research.strategyai.co.uk/market-outlook)
 - [European deal monitor](https://research.strategyai.co.uk/european-deal-monitor)
 - [Healthcare mandates forming](https://research.strategyai.co.uk/healthcare-mandates-forming)

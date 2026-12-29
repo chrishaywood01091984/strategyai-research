@@ -13,6 +13,9 @@ for LinkedIn, plus a monthly report that gathers them. Started 9 Dec 2026 on Chr
 4. 10:00 on the 1st, laptop routine `research-monthly-report`: writes `daily/specs/monthly-YYYY-MM.json` for the
    previous month; the same workflow builds the report page, cover and `report.pdf`.
 
+5. The same routine writes `europe-growth-funding-statistics/figures.txt`; the workflow then runs that folder's
+   `build.py`, which rewrites the statistics page. Tech.eu Funding Explorer must be credited there (CC BY 4.0).
+
 Routine prompts: `claude-setup/routines/research-daily-articles/` and `claude-setup/routines/research-monthly-report/`.
 
 ## Where things appear
