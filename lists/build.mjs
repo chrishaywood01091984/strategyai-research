@@ -53,6 +53,10 @@ for (const c of cases.cases) {
   for (const k of ['name', 'recorded', 'saw', 'firstUrl', 'first', 'agreed', 'outcome', 'source', 'url']) if (!c[k]) problems.push(`cases.json ${c.name}: missing ${k}`);
   if (!(Date.parse(c.agreed) > Date.parse(c.recorded))) problems.push(`cases.json ${c.name}: recorded after the deal`);
 }
+for (const [d, t] of cases.example.steps) if (!t || !(Date.parse(d) >= Date.parse(cases.example.since)) || Date.parse(d) > Date.parse(cases.checked)) problems.push(`cases.json example: bad date ${d}`);
+if (cases.example.steps.some((x, i, a) => i && x[0] < a[i - 1][0])) problems.push('cases.json example: steps out of order');
+if (cases.funnel.rows.some((x, i, a) => i && x[1] > a[i - 1][1])) problems.push('cases.json funnel: a later step is larger');
+if (denied.has?.(cases.example.name)) problems.push('cases.json example: described anonymously elsewhere');
 if (/\u2014|\s\u2013\s/.test(JSON.stringify(cases))) problems.push('cases.json: dash used as punctuation');
 if (problems.length) { console.error(`BUILD STOPPED: nothing was written.\n - ${[...new Set(problems)].join('\n - ')}`); process.exit(1); }
 console.log(`lists ok: ${issues.map((i) => `${i.month} ${i.companies.length} companies`).join(', ')}`);
@@ -88,7 +92,7 @@ function shell({ url, title, accent, seo, desc, lead, chips, checked, published,
 <script type="application/ld+json">${JSON.stringify(all).replace(/</g, '\\u003c')}</script>
 <script>if(new URLSearchParams(location.search).has('embed')||window.self!==window.top){document.documentElement.classList.add('embed')}</script>
 <link rel="stylesheet" href="/assets/style.css?v=11">
-<link rel="stylesheet" href="/lists/lists.css?v=1">
+<link rel="stylesheet" href="/lists/lists.css?v=3">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Gloock&family=Hanken+Grotesk:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
 </head>
 <body>
@@ -155,38 +159,61 @@ ${rows.map((c) => `  <section class="ls-co" id="${slugId(c.name)}">
 }
 
 function comparePage() {
+  const { example: ex, searches: q, funnel: f } = cases;
   const rows = cases.cases.map((c) => ({ ...c, days: Math.round((Date.parse(c.agreed) - Date.parse(c.recorded)) / 864e5) })).sort((a, b) => b.days - a.days);
-  const title = 'AI search and StrategyAI: what each shows a consultant';
+  const n = (v) => v.toLocaleString('en-GB');
+  const hidden = (t) => `<li><span>${esc(t)}</span><i>Name for members</i></li>`;
   return shell({
-    url: `${SITE}/${COMPARE}/`, title, accent: 'what each shows a consultant', seo: 'Can AI search find consulting work? A comparison', checked: cases.checked, published: cases.published,
+    url: `${SITE}/${COMPARE}/`, title: 'AI search answers a question. StrategyAI finds your next mandate.', accent: 'StrategyAI finds your next mandate.', seo: 'Can AI search find consulting work? A comparison', checked: cases.checked, published: cases.published,
     chips: ['Comparison', 'AI search', 'Consulting leads'],
-    desc: `What AI search tells a consultant about companies in the news, what StrategyAI adds, and ${rows.length} dated cases from our own log.`,
-    lead: 'AI search can name companies in the news and suggest the work that may follow. It looks on the day you ask. StrategyAI looks every day, keeps the date it first saw each sign, and shows who can introduce you.',
+    desc: 'AI search helps once you know which company to ask about. See what StrategyAI adds: history, patterns, hiring, people, timing and your warm route in.',
+    lead: 'AI search is useful once you know which company to ask about. StrategyAI tells you which company, why now, what they may need, and who you know that can introduce you.',
     body: `
-  <h2>Side by side</h2>
-${table('AI search and StrategyAI side by side', ['What you need', 'AI search', 'StrategyAI'], cases.compare.map((r) => r.map(esc)), 'AI search means a general assistant that searches the web, such as ChatGPT, Gemini or Copilot. Answers vary by tool, by day and by how you ask.')}
+  <dl class="ls-stats">${cases.stats.map(([v, l]) => `<div><dt>${esc(l)}</dt><dd>${esc(v)}</dd></div>`).join('')}</dl>
 
-  <h2>${rows.length} cases with dates</h2>
-  <p>For each deal below, this is the day our system first logged a sign, and the day a deal was agreed.</p>
-${table('Dated cases', ['Company', 'What we logged', 'What followed', 'Days between'], rows.map((c) => [esc(c.name), `${esc(c.saw)}<span>${day(c.recorded)} · ${link(c.firstUrl, c.first)}</span>`, `${esc(c.outcome)}<span>${day(c.agreed)} · ${link(c.url, c.source)}</span>`, `<b class="ls-n">${c.days}</b>`]), 'Dates we logged a sign come from our intake record. A log entry is not the same as an alert to a member.')}
-  <p>We chose these cases because a deal followed. They are not a success rate. Each one began with a published report that anyone could have read, and AI search could have found it on the day. The difference is having something that looks every day and remembers.</p>
+  <h2>One company, seen two ways</h2>
+  <p>Vistry is a large UK housebuilder in the middle of a major change. We asked an AI search tool about it, then opened our own record.</p>
 
-  <h2>When AI search is enough</h2>
-  <p>Use it to get up to speed on a company, to understand a sector, or to check what has been announced this week. It is quick and often free.</p>
+  <h3 class="ls-h3">What AI search told us</h3>
+  <ol class="ls-asks">${q.rows.map(([ask, got, ok]) => `<li${ok ? ' class="ok"' : ''}><b>“${esc(ask)}”</b><span>${esc(got)}</span></li>`).join('')}</ol>
+  <p class="ls-note">Four searches with ${esc(q.tool)}, each run once on ${day(q.date)}. Other tools, or the same tool on another day, may answer differently.</p>
+  <p><b>The last question worked because it already had the company, the month and the reason to look.</b> The first question is the one a partner starts with.</p>
 
-  <h2>Where both can go wrong</h2>
-  <p>AI search can miss a company, rely on an old page or state a guess as a fact. We miss companies too, and our view of the likely work is an estimate. In both cases, open the original announcement before you call anyone.</p>
+  <h3 class="ls-h3">What StrategyAI had on record</h3>
+  <section class="ls-card" aria-label="Example StrategyAI record for ${esc(ex.name)}">
+    <header><div><b>${esc(ex.name)}</b><span>${esc(ex.meta)}</span></div><p>${n(ex.items)} items from ${ex.feeds} feeds since ${day(ex.since)}</p></header>
+    <h4>The signs, in the order we logged them</h4>
+    <ol class="ls-line">${ex.steps.map(([d, t, k, u]) => `<li><time datetime="${d}">${day(d).replace(/ \d{4}$/, '')}</time><span>${u ? link(u, t) : esc(t)}</span><i>${esc(k)}</i></li>`).join('')}</ol>
+    <div class="ls-cols">
+      <div><h4>Work that may follow</h4><ul>${ex.work.map(([w, t]) => `<li><b>${esc(w)}</b><span>${esc(t)}</span></li>`).join('')}</ul></div>
+      <div><h4>People to reach</h4><ul class="ls-hide">${ex.people.map(hidden).join('')}</ul></div>
+      <div><h4>Your warm route</h4><p>The person in your network who can introduce you, strongest route first.</p><i class="ls-lock">Matched when you join</i></div>
+    </div>
+    <p class="ls-note">Links open the company announcement or filing. The work and its timing are our estimates. Vistry has already named banks and lawyers for the share sale, and has not said it wants other advisers.</p>
+  </section>
+
+  <h2>Six things StrategyAI adds</h2>
+  <div class="ls-six">${cases.features.map(([h, p, s]) => `<section><h3>${esc(h)}</h3><p>${esc(p)}</p><b>${esc(s)}</b></section>`).join('')}</div>
+
+  <h2>Most news never becomes work</h2>
+  <p>Finding news is easy. Deciding what deserves a partner's time is harder. This is one week in StrategyAI, to ${day(f.date)}.</p>
+  <div class="ls-funnel">${f.rows.map(([l, v]) => `<div><b>${n(v)}</b><span>${esc(l)}</span><i style="width:${Math.max(1.5, (v / f.rows[0][1]) * 100).toFixed(1)}%"></i></div>`).join('')}</div>
+
+  <h2>From finding to winning</h2>
+<div class="ls-cmp">${table('AI search and StrategyAI from finding to winning', ['', 'AI search', 'StrategyAI'], cases.groups.flatMap(([g, rs]) => rs.map(([a, b, c], i) => [`${i ? '' : `<em>${esc(g)}</em>`}${esc(a)}`, esc(b), esc(c)])), 'AI search means a general assistant that searches the web, such as ChatGPT, Gemini, Copilot or Claude.')}</div>
+
+  <h2>${['Zero', 'One', 'Two', 'Three', 'Four', 'Five', 'Six'][rows.length] || rows.length} deals, from first sign to signature</h2>
+  <p>The day we first logged a sign, and the day a deal was agreed.</p>
+${table('Dated cases', ['Company', 'What we logged', 'What followed', 'Days between'], rows.map((c) => [esc(c.name), `${esc(c.saw)}<span>${day(c.recorded)} · ${link(c.firstUrl, c.first)}</span>`, `${esc(c.outcome)}<span>${day(c.agreed)} · ${link(c.url, c.source)}</span>`, `<b class="ls-n">${c.days}</b>`]), 'We chose these because a deal followed, so they are not a success rate. Each began with a public report. A log entry is not the same as an alert to a member.')}
+
+  <h2>Use both</h2>
+  <p>AI search is quick and often free. Use it to get up to speed on a company or a sector. Use StrategyAI to decide which company deserves the call, and how to get in.</p>
+  <p>Both can be wrong. We miss companies, our view of the work is an estimate, and a pattern does not prove a deal is coming. Open the original announcement before you call anyone.</p>
 
   <h2>Try it yourself</h2>
   <p>Paste this into an AI search tool, in a new chat with no history:</p>
   <p class="pull">${esc(cases.prompt)}</p>
-  <p>Then check four things for each company it names:</p>
-  <ul>
-    <li>Is there a date, and is it recent?</li>
-    <li>Does the link go to the original announcement?</li>
-    <li>Was the event already public, and for how long?</li>
-    <li>Do you know someone who can introduce you?</li>
-  </ul>
+  <p>For each company it names, check the date, open the original announcement, and ask who you know that could introduce you.</p>
 
   <h2>Read next</h2>
   ${ul([[HUB, `Companies likely to need consultants, ${monthName(latest.month)}`], ...GUIDES])}
