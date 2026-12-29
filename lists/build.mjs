@@ -181,7 +181,7 @@ function comparePage() {
 
   <h3 class="ls-h3">What StrategyAI had on record</h3>
   <section class="ls-card" aria-label="Example StrategyAI record for ${esc(ex.name)}">
-    <header><div><b>${esc(ex.name)}</b><span>${esc(ex.meta)}</span></div><p>${n(ex.items)} items from ${ex.feeds} feeds since ${day(ex.since)}</p></header>
+    <header><div><b>${esc(ex.name)}</b><span>${esc(ex.meta)}</span></div><p>${n(ex.items)} items since ${day(ex.since)}</p></header>
     <h4>The signs, in the order we logged them</h4>
     <ol class="ls-line">${ex.steps.map(([d, t, k, u]) => `<li><time datetime="${d}">${day(d).replace(/ \d{4}$/, '')}</time><span>${u ? link(u, t) : esc(t)}</span><i>${esc(k)}</i></li>`).join('')}</ol>
     <div class="ls-cols">
@@ -189,7 +189,7 @@ function comparePage() {
       <div><h4>People to reach</h4><ul class="ls-hide">${ex.people.map(hidden).join('')}</ul></div>
       <div><h4>Your warm route</h4><p>The person in your network who can introduce you, strongest route first.</p><i class="ls-lock">Matched when you join</i></div>
     </div>
-    <p class="ls-note">Links open the company announcement or filing. The work and its timing are our estimates. Vistry has already named banks and lawyers for the share sale, and has not said it wants other advisers.</p>
+    <p class="ls-note">Links open the company announcement or filing. The work is our estimate. Vistry has already named banks and lawyers for the share sale, and has not said it wants other advisers.</p>
   </section>
 
   <h2>Six things StrategyAI adds</h2>

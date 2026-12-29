@@ -97,7 +97,6 @@
   "meta": "UK · Housebuilding",
   "since": "2026-07-09",
   "items": 134,
-  "feeds": 22,
   "steps": [
    [
     "2026-07-09",
@@ -145,11 +144,11 @@
   "work": [
    [
     "Organisation redesign",
-    "8 December 2026 to 6 June 2027"
+    "Timing for members"
    ],
    [
     "Independent business review",
-    "5 November 2026 to 3 February 2027"
+    "Timing for members"
    ]
   ],
   "people": [
@@ -166,7 +165,7 @@
   ],
   [
    "Patterns of behaviour",
-   "We compare today's moves with what companies did in the months before past deals. That helps us judge which news is likely to become work.",
+   "One headline rarely means much on its own. We look at how a company is behaving over time, so you can see when several signs start to add up.",
    "Leadership, funding, filings, hiring and deals"
   ],
   [
@@ -234,7 +233,7 @@
     [
      "Has this happened before?",
      "Only if a page says so",
-     "Compared with our own history of deals and company behaviour"
+     "Checked against our own record, which goes back years"
     ]
    ]
   ],
