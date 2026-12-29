@@ -1,0 +1,236 @@
+{
+  "date": "2026-12-29",
+  "articles": [
+    {
+      "track": "market",
+      "slug": "2026-12-29-market-big-rounds-took-the-increase",
+      "title": "Europe raised €17bn more in a year. Rounds of €100m or more account for all of it.",
+      "accent": "account for all of it",
+      "dek": "The annual total for European growth funding is up by almost a third. Take out 122 very large rounds and it went down. For most companies, and for most of the people who advise them, the recovery has not arrived.",
+      "seo_title": "Europe's extra €17bn came from big rounds",
+      "description": "European growth funding rose by €17bn in a year. Rounds of €100m or more explain all of it. Below that size, both the money and the rounds fell.",
+      "keywords": ["European growth funding", "€100m funding rounds", "growth capital Europe 2026", "companies overdue to raise"],
+      "sectors": ["Private Equity", "TMT"],
+      "region": "Europe",
+      "method": "Figures come from StrategyAI's market view of venture- and growth-backed companies across Europe. They compare October 2025 to September 2026 with the 12 months before. Capital is in euros and counts recorded rounds with a disclosed amount. Smaller rounds are often reported late, so the most recent year may still gain some. A company is <strong>overdue to raise</strong> when the time since its last round is longer than the usual gap for companies at the same stage. No company is named.",
+      "photo": {
+        "url": "https://images.unsplash.com/photo-1760449867527-26d7d732f88e",
+        "credit": "Haberdoedas",
+        "link": "https://unsplash.com/photos/city-skyline-with-cranes-and-modern-buildings-SMRSsHqOOAw"
+      },
+      "cover": {
+        "headline": "The recovery is 122 rounds wide",
+        "accent": "122 rounds wide",
+        "sub": "European growth capital by size of round, this year against last.",
+        "alt": "Bar chart of European growth capital in billions of euros. Rounds of €100m or more: 25.4 last year, 44.5 this year. All smaller rounds: 29.2 last year, 27.2 this year.",
+        "layout": "photo",
+        "visual": {
+          "type": "bars",
+          "title": "Capital raised, EUR bn",
+          "unit": "bn",
+          "rows": [
+            { "label": "€100m+, last year", "value": 25.4 },
+            { "label": "€100m+, this year", "value": 44.5, "hi": true },
+            { "label": "Smaller, last year", "value": 29.2 },
+            { "label": "Smaller, this year", "value": 27.2, "hi": true }
+          ]
+        }
+      },
+      "tldr": [
+        "Europe's growth companies raised <strong>€71.7bn in the year to September 2026</strong>, up from <strong>€54.6bn</strong> the year before.",
+        "Rounds of €100m or more brought in <strong>€19.1bn extra</strong>. All other rounds together brought in <strong>€2.0bn less</strong>.",
+        "Those large rounds were <strong>122 of 3,227</strong>. That is 4% of the rounds and 62% of the money.",
+        "The number of rounds fell in <strong>every size band below €100m</strong>, and <strong>4,600 of 11,389 active companies (40%)</strong> are now overdue to raise."
+      ],
+      "body": [
+        { "p": "On the annual total, European growth funding has recovered. Companies raised €71.7bn between October 2025 and September 2026, against €54.6bn in the 12 months before. That is €17bn more, a rise of almost a third. It is the kind of number that ends up on the first page of a planning deck, usually next to a sentence about confidence returning." },
+        { "p": "Before using it, split it by size of round. Rounds of €100m or more raised €44.5bn, up from €25.4bn. Everything smaller raised €27.2bn, down from €29.2bn. The large rounds did not lead the increase. They were the increase, and they also covered a small fall everywhere else." },
+        { "chart": { "type": "bars", "title": "One part of the market grew", "sub": "GROWTH CAPITAL RAISED IN EUROPE, EUR BN", "data": { "unit": "bn", "rows": [
+          { "label": "€100m or more, year to Sep 2025", "value": 25.4 },
+          { "label": "€100m or more, year to Sep 2026", "value": 44.5, "hi": true },
+          { "label": "Under €100m, year to Sep 2025", "value": 29.2 },
+          { "label": "Under €100m, year to Sep 2026", "value": 27.2, "hi": true }
+        ] }, "source": "Source: StrategyAI market view. Rounds with a disclosed amount." } },
+        { "h2": "Fewer rounds at every size below €100m" },
+        { "p": "It would be easy to assume that the squeeze is on the smallest companies. It is widest there, but it does not stop there. Rounds under €5m fell from 2,191 to 1,895. Rounds between €5m and €50m fell from 1,172 to 1,105. Even between €50m and €100m, where a company has plainly proved something, the count went from 123 to 105 and the money fell by more than €1bn." },
+        { "table": { "head": ["Size of round", "Rounds, year to Sep 2025", "Rounds, year to Sep 2026", "Capital, year to Sep 2025", "Capital, year to Sep 2026"], "rows": [
+          ["Under €5m", "2,191", "1,895", "€3.3bn", "€2.9bn"],
+          ["€5m to €50m", "1,172", "1,105", "€17.7bn", "€17.2bn"],
+          ["€50m to €100m", "123", "105", "€8.3bn", "€7.1bn"],
+          ["€100m to €500m", "86", "101", "€15.5bn", "€20.9bn"],
+          ["€500m or more", "10", "21", "€9.9bn", "€23.6bn"],
+          ["All rounds", "3,582", "3,227", "€54.6bn", "€71.7bn"]
+        ], "source": "Source: StrategyAI market view. Figures are rounded." } },
+        { "p": "The top line of the market is thinner still. Rounds of €500m or more doubled from 10 to 21, and those 21 took a third of all the money raised in Europe in the year. A handful of decisions by a handful of investors can now move the continental total by several billion euros in either direction." },
+        { "h2": "What a normal round looks like" },
+        { "p": "The average round went from €15.3m to €22.2m, which suggests that everyone is raising more. The middle round, the one with as many above it as below, tells you what an ordinary company sees. It went from €3.0m to €3.3m. Leave out the rounds of €100m or more and the average moved from €8.4m to €8.8m. For an ordinary company, the size of the cheque has barely changed. The chance of getting one has gone down." },
+        { "pull": "For an ordinary company, the size of the cheque has barely changed. The chance of getting one has gone down." },
+        { "p": "The large rounds are not spread evenly either. The UK had 34, Germany 20 and France 12, so three countries had 66 of the 122 and 60% of the money in them. France had only five the year before. Nineteen countries recorded at least one, and in seven of those it was exactly one." },
+        { "h2": "What it means for advisers" },
+        { "p": "This leaves two markets that need different work. The first is small and very well funded: 109 companies raised those 122 rounds. Each now has a board that expects the money to be put to use quickly, and most will need outside help to do that. They are also easy to find, which means that every other firm has found them too." },
+        { "p": "The second is large and quiet. Across Europe 4,600 of 11,389 active companies, or 40%, are overdue to raise: it has been longer since their last round than is usual for companies at the same stage. They are reading the same headlines about a recovery, and some may be holding their plans open for a round that the figures say is less likely than it was a year ago." },
+        { "callout": { "title": "Where the work forms", "items": [
+          "<strong>Scaling the 109.</strong> Operating model, finance function, senior hiring and new markets, at companies with more money than structure.",
+          "<strong>Honest raise planning.</strong> A plan for the overdue that starts from the €3.3m middle round and not the €22.2m average.",
+          "<strong>Cash and cost.</strong> Work that buys time, begun while the company still has choices.",
+          "<strong>Combinations.</strong> A sale or merger, including into one of the large-round companies, which now have money to buy with."
+        ] } },
+        { "p": "The practical step is to stop using the total. When a client or a colleague quotes the rise in European funding, ask which size of round they are talking about. If the answer is anything below €100m, the market they are describing got smaller this year." }
+      ],
+      "cta": "See who raised, and who is overdue, in your sectors."
+    },
+    {
+      "track": "intel",
+      "slug": "2026-12-29-intel-italian-buyers-nine-companies",
+      "title": "Italian buyers made twice as many acquisitions as Italy had exits. Nine companies made all of them.",
+      "accent": "Nine companies made all of them.",
+      "dek": "Most country plans are built around who might sell. In Italy the more useful list is who is buying. It is a short one, a third of the names on it bought more than once, and most of what they bought was abroad.",
+      "seo_title": "Italian acquirers: nine buyers, 14 deals",
+      "description": "Italian buyers acquired 14 growth companies in a year while Italy had seven exits. Nine companies did all the buying, and mostly outside Italy.",
+      "keywords": ["Italian acquirers", "Italy M&A", "cross-border acquisitions Europe", "serial acquirers", "buy-side advisory"],
+      "sectors": ["Private Equity"],
+      "region": "Europe",
+      "method": "Figures come from StrategyAI's market view of venture- and growth-backed companies and cover the 12 months to 29 December 2026. An <strong>exit</strong> is a recorded sale of one of these companies. A buyer's country is where it has its headquarters. For some purchases the target's country is not recorded; those are shown separately. The Italian numbers are small and one or two deals can change them. No company is named.",
+      "photo": {
+        "url": "https://images.unsplash.com/photo-1773160063998-d4f9560ae5ad",
+        "credit": "Rich Martello",
+        "link": "https://unsplash.com/photos/city-skyline-with-modern-skyscrapers-and-historic-buildings-NyxHoiDqzd0"
+      },
+      "cover": {
+        "headline": "Nine buyers. Fourteen deals.",
+        "accent": "Fourteen deals.",
+        "sub": "Italy had seven growth-company exits in the past year. Its buyers were twice as busy.",
+        "alt": "Two panels for the last 12 months: 14 growth companies bought by Italian buyers; 7 Italian growth companies sold.",
+        "layout": "panel",
+        "visual": {
+          "type": "split",
+          "cells": [
+            { "value": "14", "label": "growth companies bought by Italian buyers in 12 months, by nine acquirers" },
+            { "value": "7", "label": "Italian growth companies sold in the same period" }
+          ]
+        }
+      },
+      "tldr": [
+        "Italian buyers acquired <strong>14 growth companies</strong> in the last 12 months. Italy recorded <strong>seven exits</strong>.",
+        "<strong>Nine acquirers</strong> did all of it. One made four purchases and two others made two each.",
+        "At least <strong>nine of the 14</strong> were outside Italy, across at least six other European countries.",
+        "Austria and Switzerland lean the other way: <strong>16 sold and 12 bought</strong>, and <strong>32 sold and 20 bought</strong>."
+      ],
+      "body": [
+        { "p": "Ask a deal team for its view of Italy and you will probably get a list of companies that might be sold. It is a reasonable list to have, but on last year's evidence it is the shorter half of the opportunity. In the 12 months to 29 December, seven Italian growth companies were sold. Over the same period, buyers based in Italy acquired 14." },
+        { "chart": { "type": "bars", "title": "Who bought more than they sold", "sub": "GROWTH COMPANIES BOUGHT BY A COUNTRY'S BUYERS FOR EVERY 10 OF ITS OWN SOLD", "data": { "unit": "", "rows": [
+          { "label": "Italy (14 bought, 7 sold)", "value": 20, "hi": true },
+          { "label": "France (52, 41)", "value": 12.7 },
+          { "label": "UK (80, 68)", "value": 11.8 },
+          { "label": "Germany (85, 83)", "value": 10.2 },
+          { "label": "Austria (12, 16)", "value": 7.5 },
+          { "label": "Switzerland (20, 32)", "value": 6.3 }
+        ] }, "source": "Source: StrategyAI market view, 12 months to 29 December 2026. Purchases include deals at home, abroad and where the target's country is not recorded." } },
+        { "h2": "How far to trust it" },
+        { "p": "Two checks are worth making before anyone builds a plan on this. The first is missing data. For some purchases we know the buyer but not where the target was based, and those deals count for the buyer's country without appearing as an exit anywhere. Leave them out and the French and British leads almost vanish: 43 bought against 41 sold in France, and 69 against 68 in the UK. Germany drops below its own exits. Italy still leads clearly, with 12 against seven." },
+        { "p": "The second check is concentration. Nine Italian companies made the 14 purchases. One of them made four, two others made two each, and the remaining six made one apiece. Remove the busiest buyer and Italy still bought more than it sold, 10 against seven, but the gap is a good deal smaller. This is a group of active acquirers more than a national trend." },
+        { "table": { "head": ["Country", "Bought", "Of which at home", "Known to be abroad", "Location not recorded", "Number of buyers", "Its own companies sold"], "rows": [
+          ["Italy", "14", "3", "9", "2", "9", "7"],
+          ["France", "52", "18", "25", "9", "45", "41"],
+          ["UK", "80", "34", "35", "11", "78", "68"],
+          ["Germany", "85", "36", "24", "25", "78", "83"],
+          ["Austria", "12", "1", "9", "2", "12", "16"],
+          ["Switzerland", "20", "8", "9", "3", "20", "32"]
+        ], "source": "Source: StrategyAI market view, 12 months to 29 December 2026." } },
+        { "h2": "Why a short list is better news" },
+        { "p": "For an adviser, that concentration is the attractive part. In the UK, 78 different buyers made 80 purchases, so almost every one was a single event. By the time you hear about it, the buyer has bought and may not buy again for years. In Italy, three of nine buyers came back for more within 12 months. A company that has bought twice in a year has usually stopped treating acquisitions as an exception. It has a way of doing them, good or bad, and it will use it again." },
+        { "pull": "In the UK, 78 buyers made 80 purchases. In Italy, nine made 14. A short list of repeat buyers is worth more than a long list of single ones." },
+        { "p": "The direction matters too. At least nine of the 14 targets were outside Italy: three outside Europe and one each in Austria, Bulgaria, France, Germany, Spain and Switzerland. Only three are known to have been Italian. Each cross-border purchase brings a new legal system, a new set of employees and a management team that did not choose its owner. Six European countries in one year is a lot of first times for so few buyers." },
+        { "h2": "The home market explains part of it" },
+        { "p": "Italy's own supply is thin. Of 430 active growth companies we track there, 27 are <strong>exit-ready</strong>, meaning they are in the top 10% on StrategyAI's exit-readiness score. That is 6%, against 12% in Germany and the UK and 13% in France. An Italian acquirer that wants a growth company with scale has fewer to choose from at home. The data does not prove that this is why they go abroad, but it fits." },
+        { "p": "Austria and Switzerland show the opposite case. Austrian companies were sold 16 times, 15 of them to a foreign buyer. Switzerland had 32 exits, 24 to buyers from abroad. In those markets the first conversation is still about getting a company ready to be sold, and about who overseas might want it." },
+        { "h2": "What it means for advisers" },
+        { "callout": { "title": "Where the work forms", "items": [
+          "<strong>Target search abroad.</strong> Screening in markets where an Italian buyer has no team and no network.",
+          "<strong>Due diligence.</strong> Commercial, financial and technical work on smaller foreign companies, done quickly and to a repeatable standard.",
+          "<strong>Integration.</strong> Above all for the repeat buyers, who may be absorbing one company while signing the next.",
+          "<strong>An acquisition function.</strong> A pipeline, approval steps and an integration playbook for companies moving from one deal to several."
+        ] } },
+        { "p": "The step to take is to turn the country plan round. For each market you cover, count what its buyers bought as well as what its companies sold, then count how many buyers there were. Where the first number is high and the second is low, you do not need a campaign. You need nine good conversations." }
+      ],
+      "cta": "See who is buying in your markets, and who has bought more than once."
+    },
+    {
+      "track": "signal",
+      "slug": "2026-12-29-signal-from-listing-to-investor-search",
+      "title": "Two years ago it was preparing to list. Now it is looking for a rescuer.",
+      "accent": "looking for a rescuer",
+      "dek": "A Southeast European retail chain is in a court-supervised restructuring and says it is in talks with several possible investors. The dates that matter are already in the calendar, and the first is in February.",
+      "seo_title": "A retail chain seeks a rescue investor",
+      "description": "A Southeast European retail chain dropped its listing in 2024. Now in a court-supervised restructuring, it is talking to several possible investors.",
+      "keywords": ["retail restructuring", "distressed investor process", "court-supervised restructuring", "turnaround advisory", "distressed M&A Europe"],
+      "sectors": ["Consumer & Retail"],
+      "region": "Europe",
+      "method": "This is one live signal from StrategyAI's judged feed, described by sector and region only. The sequence is built from published press reports and the company's own notices, and dates are given to the month or part of the month. Comments on what usually follows are StrategyAI's reading, not statements by the company. StrategyAI does not name the company, its owner or its investors here; members see the full record, the people and the route in.",
+      "photo": {
+        "url": "https://images.unsplash.com/photo-1534691601885-2b18af007add",
+        "credit": "Pawel Czerwinski",
+        "link": "https://unsplash.com/photos/three-closed-roller-shutters-LBwVPZtTDyM"
+      },
+      "cover": {
+        "headline": "From listing to lifeline",
+        "accent": "lifeline",
+        "sub": "A Southeast European retail chain has until July to agree a plan.",
+        "alt": "Timeline: November 2024 listing dropped; September 2026 court-supervised restructuring opens; December 2026 talks with several investors; July 2027 plan due to be confirmed.",
+        "layout": "split",
+        "visual": {
+          "type": "timeline",
+          "title": "The sequence",
+          "steps": [
+            { "when": "November 2024", "what": "Listing dropped" },
+            { "when": "September 2026", "what": "Court process opens" },
+            { "when": "December 2026", "what": "Talks with investors" },
+            { "when": "July 2027", "what": "Plan due" }
+          ]
+        }
+      },
+      "tldr": [
+        "A <strong>Southeast European retail chain</strong> dropped its stock market listing in <strong>November 2024</strong>.",
+        "In <strong>late September 2026</strong> it entered a court-supervised restructuring. New leadership followed in October.",
+        "In <strong>mid-December</strong> it said it was in intensive talks with several potential investors.",
+        "Creditors' claims are heard in <strong>February 2027</strong>, and the plan is due to be confirmed <strong>by July</strong>."
+      ],
+      "body": [
+        { "p": "A company that prepares for the stock market spends months explaining why it will grow. A company in a court-supervised restructuring spends months explaining how it will survive. This retail chain in Southeast Europe has gone from the first to the second in under two years. It is now asking a new group of investors for money, on very different terms from the ones it once had in mind." },
+        { "timeline": { "title": "From listing plan to investor search", "sub": "IN THE ORDER IT HAPPENED", "steps": [
+          { "when": "November 2024", "what": "Listing dropped", "note": "The chain gave up its plan to join the stock market." },
+          { "when": "Late September 2026", "what": "Court-supervised restructuring opened", "note": "A process designed to agree terms with creditors before bankruptcy becomes the only option." },
+          { "when": "October 2026", "what": "New leadership", "note": "A new head of the management board took over, and a new board member took charge of finance." },
+          { "when": "Mid-December 2026", "what": "Investor talks confirmed", "note": "The company said operations had been stabilised and that it was in intensive talks with several potential investors." },
+          { "when": "February 2027", "what": "Hearing on creditors' claims", "note": "The point at which the size of the debt to be dealt with should become clearer." },
+          { "when": "July 2027", "what": "Plan due to be confirmed", "note": "The date by which the restructuring plan is due to be in place." }
+        ], "source": "Source: StrategyAI judged signal, built from published press reports and company notices. The company is not named." } },
+        { "h2": "Why the order matters" },
+        { "p": "The dropped listing is the part most readers will skip, because it is two years old. It should be read first. A listing is often meant to bring in new capital, let an owner sell down, or both. When it does not happen, the needs behind it remain. What the public record shows next is a court process, with less time and fewer choices." },
+        { "p": "The change at the top is the second clue. New leaders who arrive within weeks of a filing are not there to defend the old plan. They have to win the confidence of creditors, staff, suppliers and investors in the same few months, using numbers that they have only just inherited. That is a natural moment to bring in outside help." },
+        { "p": "The December statement is the third. The company did not say that it had found an investor. It said that it was talking to several. Until one of them commits, the restructuring plan has to work without new money while leaving room for it, and each investor will want its own answer to the same questions." },
+        { "pull": "The company did not say that it had found an investor. It said that it was talking to several. Each of them needs an answer to the same questions." },
+        { "h2": "Three questions for any investor" },
+        { "p": "The first is which stores make money. The chain has already closed some and plans yearly savings that start in 2027. An investor has to decide whether the shops that are left form a sound business or whether more must go. The second is supply. A retailer depends on suppliers continuing to deliver, and suppliers are among the creditors being asked to wait." },
+        { "p": "The third is what is owed. Creditors have filed their claims, and about a sixth of the total by value has not been accepted. That gap matters. An investor cannot price the business until it knows what the plan has to pay, which makes the February hearing more than a formality." },
+        { "table": { "head": ["Who", "What they need to decide", "What would help them"], "rows": [
+          ["The company", "A plan that creditors will vote for", "Business plan, cash forecast, store-by-store review"],
+          ["Creditors", "Whether the plan beats the alternative", "An independent view of value under each outcome"],
+          ["Potential investors", "What to pay, and for which stores", "Commercial and financial due diligence on a short timetable"],
+          ["The current owner", "Whether to put in more, share or step back", "Options review and support in negotiations"]
+        ], "source": "Source: StrategyAI reading of the sequence. These are our assessment, not statements by the parties." } },
+        { "h2": "What it means for advisers" },
+        { "callout": { "title": "Where the work forms", "items": [
+          "<strong>Restructuring plan.</strong> A business plan and short-term cash forecast that can stand up to a creditor vote.",
+          "<strong>Store network.</strong> A profit view of each site, with a clear case for keep, fix or close.",
+          "<strong>Savings delivery.</strong> A programme that turns the 2027 target into named actions and owners.",
+          "<strong>Investor due diligence.</strong> Several bidders may need the same work at the same time, and each will want its own adviser.",
+          "<strong>Supplier terms.</strong> Keeping shelves full while old debts are being settled."
+        ] } },
+        { "p": "For a Partner, the obvious call is to the company, and it is probably the most crowded one. The less obvious call is to an investor who is looking at the business and has not yet chosen an adviser. With several of them in talks, there are several of those conversations to be had. The window runs from now to the February hearing, while each side is still working out what it thinks the chain is worth." },
+        { "p": "The wider lesson is about abandoned listings. They tend to be reported once and forgotten. But a company that wanted public money and did not get it still has a reason for wanting it. Keep the list of listings dropped in the last two years, and look at it again whenever one of those companies changes its finance chief." }
+      ],
+      "cta": "See the restructurings and investor searches forming in your sectors."
+    }
+  ]
+}
