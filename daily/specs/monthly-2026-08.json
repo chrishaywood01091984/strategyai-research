@@ -7,7 +7,7 @@
     "Equity rounds raised <strong>3.09bn euros</strong>, <strong>up 35%</strong> on August 2025, from <strong>157 rounds</strong>, 16% fewer.",
     "<strong>Nine mega rounds</strong>, against five a year before, took <strong>60%</strong> of the month's capital.",
     "The UK raised <strong>1.40bn euros</strong> from 47 rounds, <strong>45% of the total</strong>; Sweden ran 18 rounds.",
-    "Exits fell to <strong>35</strong> from 66; <strong>16 (46%)</strong> went to foreign buyers."
+    "Exits fell to <strong>35</strong> from 66. About two-thirds of the European companies sold went to foreign buyers."
   ],
   "kpis": [
     {
@@ -98,7 +98,7 @@
                 "7%"
               ]
             ],
-            "source": "Source: StrategyAI funding data. August 2026, equity rounds."
+            "source": "Source: StrategyAI analysis of Tech.eu Funding Explorer data (CC BY 4.0). August 2026, equity rounds."
           }
         }
       ]
@@ -107,7 +107,7 @@
       "title": "Exits: half of last year",
       "paras": [
         "StrategyAI recorded 35 completed exits in August, against 66 in August 2025, a fall of 47%. Germany had 4, and Switzerland and the UK 3 each.",
-        "Sixteen of the 35, 46%, went to a foreign buyer, higher than July but well below the two-thirds of the spring. The shift towards domestic buyers was holding."
+        "Of the 19 European companies sold whose home country is recorded, 13, or 68%, went to a foreign buyer, against about half in July and two-thirds in the spring. The count is small, and 13 more companies have no home country recorded."
       ]
     }
   },
@@ -117,5 +117,5 @@
       "September brought the largest capital total of the year to that point, 9.05bn euros, and a new leader: France, carried by AI."
     ]
   },
-  "method": "Written in December 2026 from StrategyAI's records of growth funding and exits for August 2026, before the daily desk began. Capital and rounds count equity rounds only; debt facilities and grants are left out. A mega round is one of 100m euros or more. Exits are completed acquisitions and mergers of growth companies as recorded; the latest months fill in as late deals are reported, so their exit counts are likely to rise. Year-on-year comparisons are with the same period of 2025. No company, investor or adviser is named."
+  "method": "Written in December 2026 from StrategyAI's records of growth funding and exits for August 2026, before the daily desk began. Capital and rounds count equity rounds only; debt facilities and grants are left out. A mega round is one of 100m euros or more. Exits are completed acquisitions and mergers of growth companies as recorded; the latest months fill in as late deals are reported, so their exit counts are likely to rise. Year-on-year comparisons are with the same period of 2025. Foreign-buyer shares count European companies whose home country is recorded. Funding and exit records are from Tech.eu Funding Explorer (funding.tech.eu), used under the Creative Commons Attribution 4.0 licence; StrategyAI calculated the totals, shares and changes. No company, investor or adviser is named. Corrected on 29 December 2026: earlier versions counted companies with no recorded home country as sold to local buyers, which made foreign buying look lower than it was."
 }

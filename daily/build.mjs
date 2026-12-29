@@ -375,7 +375,7 @@ function monthlyPage(m) {
   ${m.outlook ? `<h2>${esc(m.outlook.title || 'What to watch next month')}</h2>\n  ${(m.outlook.paras || []).map((p) => `<p>${rich(p)}</p>`).join('\n  ')}` : ''}
 
   <h2>How to read this</h2>
-  <p class="dl-method">${m.method ? rich(m.method) : `This report gathers every piece from StrategyAI's daily desk in ${esc(period(m))}.`}${m.method ? '' : ` Market and intelligence figures come from StrategyAI's market view of venture- and growth-backed companies across Europe; each piece quotes the figures as they stood on its day. Signals are live, judged company events described without naming the company. No company, client, fund or adviser is named.`}</p>
+  <p class="dl-method">${m.method ? rich(m.method).replace('(funding.tech.eu)', '(<a href="https://funding.tech.eu/">funding.tech.eu</a>)') : `This report gathers every piece from StrategyAI's daily desk in ${esc(period(m))}.`}${m.method ? '' : ` Market and intelligence figures come from StrategyAI's market view of venture- and growth-backed companies across Europe; each piece quotes the figures as they stood on its day. Signals are live, judged company events described without naming the company. No company, client, fund or adviser is named.`}</p>
 
   <div class="engage">
     ${linkedinBtn(url)}
