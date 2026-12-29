@@ -1,6 +1,70 @@
 {
- "updated": "2026-12-28T09:35:53.242Z",
+ "updated": "2026-12-29T09:38:59.470Z",
  "articles": [
+  {
+   "slug": "2026-12-29-market-big-rounds-took-the-increase",
+   "date": "2026-12-29",
+   "track": "market",
+   "trackLabel": "Market",
+   "title": "Europe raised €17bn more in a year. Rounds of €100m or more account for all of it.",
+   "dek": "The annual total for European growth funding is up by almost a third. Take out 122 very large rounds and it went down. For most companies, and for most of the people who advise them, the recovery has not arrived.",
+   "sectors": [
+    "Private Equity",
+    "TMT"
+   ],
+   "region": "Europe",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1760449867527-26d7d732f88e?w=1400&q=80&auto=format&fit=crop",
+    "credit": "Haberdoedas",
+    "link": "https://unsplash.com/photos/city-skyline-with-cranes-and-modern-buildings-SMRSsHqOOAw"
+   },
+   "readMin": 4,
+   "url": "https://strategyai.co.uk/research/2026-12-29-market-big-rounds-took-the-increase",
+   "share": "https://research.strategyai.co.uk/daily/2026-12-29-market-big-rounds-took-the-increase/",
+   "cover": "https://research.strategyai.co.uk/daily/2026-12-29-market-big-rounds-took-the-increase/cover.png"
+  },
+  {
+   "slug": "2026-12-29-intel-italian-buyers-nine-companies",
+   "date": "2026-12-29",
+   "track": "intel",
+   "trackLabel": "Intel",
+   "title": "Italian buyers made twice as many acquisitions as Italy had exits. Nine companies made all of them.",
+   "dek": "Most country plans are built around who might sell. In Italy the more useful list is who is buying. It is a short one, a third of the names on it bought more than once, and most of what they bought was abroad.",
+   "sectors": [
+    "Private Equity"
+   ],
+   "region": "Europe",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1773160063998-d4f9560ae5ad?w=1400&q=80&auto=format&fit=crop",
+    "credit": "Rich Martello",
+    "link": "https://unsplash.com/photos/city-skyline-with-modern-skyscrapers-and-historic-buildings-NyxHoiDqzd0"
+   },
+   "readMin": 4,
+   "url": "https://strategyai.co.uk/research/2026-12-29-intel-italian-buyers-nine-companies",
+   "share": "https://research.strategyai.co.uk/daily/2026-12-29-intel-italian-buyers-nine-companies/",
+   "cover": "https://research.strategyai.co.uk/daily/2026-12-29-intel-italian-buyers-nine-companies/cover.png"
+  },
+  {
+   "slug": "2026-12-29-signal-from-listing-to-investor-search",
+   "date": "2026-12-29",
+   "track": "signal",
+   "trackLabel": "Signal",
+   "title": "Two years ago it was preparing to list. Now it is looking for a rescuer.",
+   "dek": "A Southeast European retail chain is in a court-supervised restructuring and says it is in talks with several possible investors. The dates that matter are already in the calendar, and the first is in February.",
+   "sectors": [
+    "Consumer & Retail"
+   ],
+   "region": "Europe",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1534691601885-2b18af007add?w=1400&q=80&auto=format&fit=crop",
+    "credit": "Pawel Czerwinski",
+    "link": "https://unsplash.com/photos/three-closed-roller-shutters-LBwVPZtTDyM"
+   },
+   "readMin": 4,
+   "url": "https://strategyai.co.uk/research/2026-12-29-signal-from-listing-to-investor-search",
+   "share": "https://research.strategyai.co.uk/daily/2026-12-29-signal-from-listing-to-investor-search/",
+   "cover": "https://research.strategyai.co.uk/daily/2026-12-29-signal-from-listing-to-investor-search/cover.png"
+  },
   {
    "slug": "2026-12-28-market-turkey-one-company",
    "date": "2026-12-28",
