@@ -15,3 +15,4 @@
 .lists .ls-old{background:#F7F5FB;border-radius:12px;padding:12px 18px}
 .lists .ptable th{white-space:normal;padding-left:8px;padding-right:8px}
 @media(max-width:640px){.lists .ptable{min-width:640px}}
+.lists .ptable .ls-n{font-family:var(--serif);font-weight:400;font-size:30px;line-height:1;color:#C9B6F2}

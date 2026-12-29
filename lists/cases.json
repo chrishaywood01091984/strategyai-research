@@ -1,0 +1,83 @@
+{
+ "published": "2026-12-29",
+ "checked": "2026-12-29",
+ "prompt": "What companies need consulting advice now?",
+ "compare": [
+  [
+   "When it looks",
+   "When you ask",
+   "Every day"
+  ],
+  [
+   "What it reads",
+   "Web pages its search returns",
+   "News, company filings, senior moves, funding rounds and public contracts"
+  ],
+  [
+   "Evidence",
+   "Links to the pages it used",
+   "The dated signals behind each company, with their sources"
+  ],
+  [
+   "Memory of what changed",
+   "Starts again with each question",
+   "Keeps the date it first saw each sign, so you can see the order of events"
+  ],
+  [
+   "Likely work",
+   "Can suggest it, if you ask",
+   "An estimate for each company, based on the pattern of events"
+  ],
+  [
+   "People",
+   "Names that are already public",
+   "The likely buyers, and who in your network knows them"
+  ]
+ ],
+ "cases": [
+  {
+   "name": "Bodycote",
+   "recorded": "2026-05-26",
+   "saw": "Apollo was reported to have made a £1.5bn approach.",
+   "first": "Private Equity Wire",
+   "firstUrl": "https://www.privateequitywire.co.uk/apollo-makes-1-5bn-approach-for-uk-industrials-group-bodycote/",
+   "agreed": "2026-09-01",
+   "outcome": "Apollo withdrew, and Veritas Capital agreed an offer at 940p a share.",
+   "source": "Offer announcement",
+   "url": "https://www.bodycote.com/wp-content/uploads/2026/09/Rule-2.7-Announcement.pdf"
+  },
+  {
+   "name": "ATG Entertainment",
+   "recorded": "2026-05-21",
+   "saw": "Its owner, Providence, was reported to be preparing a sale.",
+   "first": "Private Equity Wire",
+   "firstUrl": "https://www.privateequitywire.co.uk/providence-equity-partners-positions-atg-entertainment-for-potential-4bn-sale/",
+   "agreed": "2026-08-11",
+   "outcome": "Providence agreed to sell the company to MARI.",
+   "source": "Providence announcement",
+   "url": "https://www.provequity.com/news/providence-agrees-sell-atg-entertainment-mari"
+  },
+  {
+   "name": "easyJet",
+   "recorded": "2026-05-30",
+   "saw": "A US investment firm was reported to be interested in a takeover.",
+   "first": "City AM",
+   "firstUrl": "https://www.cityam.com/easyjet-attracts-takeover-interest-from-us-private-credit-firm/",
+   "agreed": "2026-08-06",
+   "outcome": "A different bidder, Apollo, agreed a firm offer of about £5.7bn.",
+   "source": "Offer announcement",
+   "url": "https://s203.q4cdn.com/522538739/files/doc_downloads/2026/08/Rule-2-7-Announcement-6-August-2026.pdf"
+  },
+  {
+   "name": "Delivery Hero",
+   "recorded": "2026-05-24",
+   "saw": "Uber was reported to be studying a full takeover.",
+   "first": "The Economic Times",
+   "firstUrl": "https://economictimes.indiatimes.com/tech/technology/uber-said-to-study-full-takeover-of-european-rival-delivery-hero/articleshow/131266126.cms",
+   "agreed": "2026-07-16",
+   "outcome": "Uber announced an agreed offer at €41.50 a share.",
+   "source": "Uber announcement",
+   "url": "https://s23.q4cdn.com/407969754/files/doc_events/2026/Jul/16/Uber-Delivery-Hero-Press-Release.pdf"
+  }
+ ]
+}

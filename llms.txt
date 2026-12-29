@@ -8,12 +8,9 @@
 - [Healthcare mandates forming](https://research.strategyai.co.uk/healthcare-mandates-forming)
 - [Private equity](https://research.strategyai.co.uk/private-equity)
 
-## Company lists
+## Company list and comparison
 - [Companies likely to need consultants, UK and Europe](https://research.strategyai.co.uk/companies-needing-consultants/): named companies, dated events, original sources, updated monthly
-- [Private equity acquisitions and carve-outs](https://research.strategyai.co.uk/private-equity-acquisitions-and-carve-outs/): named companies, dated events, original sources, updated monthly
-- [Strategic reviews and restructuring](https://research.strategyai.co.uk/strategic-reviews-and-restructuring/): named companies, dated events, original sources, updated monthly
-- [Profit warnings and lowered guidance](https://research.strategyai.co.uk/profit-warnings/): named companies, dated events, original sources, updated monthly
-- [New CEOs and CFOs](https://research.strategyai.co.uk/leadership-changes/): named companies, dated events, original sources, updated monthly
+- [AI search and StrategyAI compared](https://research.strategyai.co.uk/ai-search-and-strategyai/): what each shows a consultant, with dated cases
 <!-- lists:end -->
 ## Sectors
 - [Technology, media and telecoms](https://research.strategyai.co.uk/tmt)

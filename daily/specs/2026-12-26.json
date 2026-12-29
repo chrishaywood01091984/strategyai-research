@@ -19,7 +19,7 @@
     "Private Equity"
    ],
    "region": "Europe",
-   "method": "This is a practical guide, not a data report. The signs and timings come from how deals and advisory work are usually run and will vary from case to case. The current examples come from original announcements by the companies or their investors. The likely need is our estimate.",
+   "method": "This is a practical guide, not a data report. The signs and timings come from how deals and advisory work are usually run and will vary from case to case. The current examples come from original announcements by the companies or their investors.",
    "cover": {
     "headline": "Find the mandate before the RFP",
     "accent": "before the RFP",
@@ -160,7 +160,7 @@
     "Private Equity"
    ],
    "region": "Europe",
-   "method": "This is a practical guide, not a data report. The signs and timings come from how deals and advisory work are usually run and will vary from case to case. The current examples come from original announcements by the companies or their investors. The likely need is our estimate.",
+   "method": "This is a practical guide, not a data report. The signs and timings come from how deals and advisory work are usually run and will vary from case to case. No company is named.",
    "cover": {
     "headline": "Six signs an owner is getting ready to sell",
     "accent": "getting ready to sell",
@@ -254,12 +254,6 @@
      "p": "These timings are a working guide drawn from how sales are usually run. They will differ from deal to deal. The point is that the early work goes to firms that called before the sale was public, and that a sale you did not win on the sell side opens several doors on the buy side."
     },
     {
-     "examples": {
-      "topic": "private-equity-acquisitions-and-carve-outs",
-      "max": 4
-     }
-    },
-    {
      "h2": "Traps"
     },
     {
@@ -292,7 +286,7 @@
     "Business Services"
    ],
    "region": "Europe",
-   "method": "This is a practical guide, not a data report. The signs and timings come from how deals and advisory work are usually run and will vary from case to case. The current examples come from original announcements by the companies or their investors. The likely need is our estimate.",
+   "method": "This is a practical guide, not a data report. The signs and timings come from how deals and advisory work are usually run and will vary from case to case. The current examples come from original announcements by the companies or their investors.",
    "cover": {
     "headline": "Which deals need integration help",
     "accent": "need integration help",
@@ -344,7 +338,10 @@
     },
     {
      "examples": {
-      "topic": "private-equity-acquisitions-and-carve-outs",
+      "kinds": [
+       "New owner",
+       "Separation"
+      ],
       "max": 4
      }
     },
@@ -410,7 +407,7 @@
     "Private Equity"
    ],
    "region": "Europe",
-   "method": "This is a practical guide, not a data report. The signs and timings come from how deals and advisory work are usually run and will vary from case to case. The current examples come from original announcements by the companies or their investors. The likely need is our estimate.",
+   "method": "This is a practical guide, not a data report. The signs and timings come from how deals and advisory work are usually run and will vary from case to case. The current examples come from original announcements by the companies or their investors.",
    "cover": {
     "headline": "Spot the carve-out before it is announced",
     "accent": "before it is announced",
@@ -480,7 +477,9 @@
     },
     {
      "examples": {
-      "topic": "private-equity-acquisitions-and-carve-outs",
+      "kinds": [
+       "Separation"
+      ],
       "max": 4
      }
     },
