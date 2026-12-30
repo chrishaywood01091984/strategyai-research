@@ -92,7 +92,7 @@ function shell({ url, title, accent, seo, desc, lead, chips, checked, published,
 <script type="application/ld+json">${JSON.stringify(all).replace(/</g, '\\u003c')}</script>
 <script>if(new URLSearchParams(location.search).has('embed')||window.self!==window.top){document.documentElement.classList.add('embed')}</script>
 <link rel="stylesheet" href="/assets/style.css?v=11">
-<link rel="stylesheet" href="/lists/lists.css?v=3">
+<link rel="stylesheet" href="/lists/lists.css?v=4">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Gloock&family=Hanken+Grotesk:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
 </head>
 <body>
@@ -143,11 +143,13 @@ ${table(title, ['Company', 'Event', 'What happened', 'Source'], rows.map((c) => 
   <p>These are public facts, and an AI search can find many of them too. For the companies we cover in the product, members also see the work that is likely to follow, who usually buys it, when, the evidence behind it and who can introduce them. <a href="/${COMPARE}/">See how AI search and StrategyAI compare</a>.</p>
 
   <h2>Company by company</h2>
+<div class="ls-cos">
 ${rows.map((c) => `  <section class="ls-co" id="${slugId(c.name)}">
     <h3>${esc(c.name)}</h3>
     <p><b>${esc(c.event)}</b> ${esc(c.note)}</p>
     <p class="ls-src">Source: ${link(c.url, c.source)}, ${day(c.date)}</p>
   </section>`).join('\n')}
+</div>
 
   <h2>How we choose</h2>
   <p>Each company has made, or been the subject of, a public announcement in the 60 days before the date above. We link to the original announcement from the company, its investor or the regulatory news service, and leave out anything we could only find in press reports.</p>
@@ -200,11 +202,11 @@ function comparePage() {
   <div class="ls-funnel">${f.rows.map(([l, v]) => `<div><b>${n(v)}</b><span>${esc(l)}</span><i style="width:${Math.max(1.5, (v / f.rows[0][1]) * 100).toFixed(1)}%"></i></div>`).join('')}</div>
 
   <h2>From finding to winning</h2>
-<div class="ls-cmp">${table('AI search and StrategyAI from finding to winning', ['', 'AI search', 'StrategyAI'], cases.groups.flatMap(([g, rs]) => rs.map(([a, b, c], i) => [`${i ? '' : `<em>${esc(g)}</em>`}${esc(a)}`, esc(b), esc(c)])), 'AI search means a general assistant that searches the web, such as ChatGPT, Gemini, Copilot or Claude.')}</div>
+<div class="ls-cmp">${table('AI search and StrategyAI from finding to winning', ['', 'AI search', 'StrategyAI'], cases.groups.flatMap(([g, rs]) => rs.map(([a, b, c], i) => [`<em${i ? ' class="rep"' : ''}>${esc(g)}</em>${esc(a)}`, esc(b), esc(c)])), 'AI search means a general assistant that searches the web, such as ChatGPT, Gemini, Copilot or Claude.')}</div>
 
   <h2>${['Zero', 'One', 'Two', 'Three', 'Four', 'Five', 'Six'][rows.length] || rows.length} deals, from first sign to signature</h2>
   <p>The day we first logged a sign, and the day a deal was agreed.</p>
-${table('Dated cases', ['Company', 'What we logged', 'What followed', 'Days between'], rows.map((c) => [esc(c.name), `${esc(c.saw)}<span>${day(c.recorded)} · ${link(c.firstUrl, c.first)}</span>`, `${esc(c.outcome)}<span>${day(c.agreed)} · ${link(c.url, c.source)}</span>`, `<b class="ls-n">${c.days}</b>`]), 'We chose these because a deal followed, so they are not a success rate. Each began with a public report. A log entry is not the same as an alert to a member.')}
+<div class="ls-cases">${table('Dated cases', ['Company', 'What we logged', 'What followed', 'Days between'], rows.map((c) => [esc(c.name), `${esc(c.saw)}<span>${day(c.recorded)} · ${link(c.firstUrl, c.first)}</span>`, `${esc(c.outcome)}<span>${day(c.agreed)} · ${link(c.url, c.source)}</span>`, `<b class="ls-n">${c.days}</b>`]), 'We chose these because a deal followed, so they are not a success rate. Each began with a public report. A log entry is not the same as an alert to a member.')}</div>
 
   <h2>Use both</h2>
   <p>AI search is quick and often free. Use it to get up to speed on a company or a sector. Use StrategyAI to decide which company deserves the call, and how to get in.</p>
