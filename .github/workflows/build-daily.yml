@@ -8,6 +8,7 @@ on:
     paths:
       - 'daily/specs/**'
       - 'daily/build.mjs'
+      - 'lists/*.json'
       - 'daily/deny-*.txt'
       - 'europe-growth-funding-statistics/figures.txt'
       - 'europe-growth-funding-statistics/build.py'

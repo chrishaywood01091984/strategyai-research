@@ -9,6 +9,10 @@
 - [Healthcare mandates forming](https://research.strategyai.co.uk/healthcare-mandates-forming)
 - [Private equity](https://research.strategyai.co.uk/private-equity)
 
+## Company list and comparison
+- [Companies likely to need consultants, UK and Europe](https://research.strategyai.co.uk/companies-needing-consultants/): named companies, dated events, original sources, updated monthly
+- [AI search and StrategyAI compared](https://research.strategyai.co.uk/ai-search-and-strategyai/): what each shows a consultant, with dated cases
+<!-- lists:end -->
 ## Sectors
 - [Technology, media and telecoms](https://research.strategyai.co.uk/tmt)
 - [Financial services](https://research.strategyai.co.uk/fig)
