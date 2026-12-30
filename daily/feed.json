@@ -1,6 +1,70 @@
 {
- "updated": "2026-12-29T15:53:07.596Z",
+ "updated": "2026-12-30T09:37:03.319Z",
  "articles": [
+  {
+   "slug": "2026-12-30-market-two-companies-borrowed-half",
+   "date": "2026-12-30",
+   "track": "market",
+   "trackLabel": "Market",
+   "title": "Europe's growth companies borrowed €20bn in a year. Two companies took more than half of it.",
+   "dek": "Recorded lending to European growth companies is up by 44%. Set aside the money going into data centres and computing capacity, and it fell by about a quarter. For most companies that are waiting to raise, debt has not filled the gap.",
+   "sectors": [
+    "TMT",
+    "Private Equity"
+   ],
+   "region": "Europe",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1580106815433-a5b1d1d53d85?w=1400&q=80&auto=format&fit=crop",
+    "credit": "Paul Hanaoka",
+    "link": "https://unsplash.com/photos/a-long-hallway-with-glass-doors-leading-to-another-room-s0XabTAKvak"
+   },
+   "readMin": 4,
+   "url": "https://strategyai.co.uk/research/2026-12-30-market-two-companies-borrowed-half",
+   "share": "https://research.strategyai.co.uk/daily/2026-12-30-market-two-companies-borrowed-half/",
+   "cover": "https://research.strategyai.co.uk/daily/2026-12-30-market-two-companies-borrowed-half/cover.png"
+  },
+  {
+   "slug": "2026-12-30-intel-first-fifty-million-round",
+   "date": "2026-12-30",
+   "track": "intel",
+   "trackLabel": "Intel",
+   "title": "Only 227 European rounds reached €50m in a year. For most of the companies, it was a first.",
+   "dek": "A €50m round changes what a board expects of a company. The list of businesses that closed one is short enough to work by name, and on our records 123 of the 207 had never raised that much at once before.",
+   "sectors": [
+    "Private Equity"
+   ],
+   "region": "Europe",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1764810815228-b7f9432eec5c?w=1400&q=80&auto=format&fit=crop",
+    "credit": "john renzzel",
+    "link": "https://unsplash.com/photos/modern-conference-room-with-oval-table-and-chairs-rr12y4qEbps"
+   },
+   "readMin": 4,
+   "url": "https://strategyai.co.uk/research/2026-12-30-intel-first-fifty-million-round",
+   "share": "https://research.strategyai.co.uk/daily/2026-12-30-intel-first-fifty-million-round/",
+   "cover": "https://research.strategyai.co.uk/daily/2026-12-30-intel-first-fifty-million-round/cover.png"
+  },
+  {
+   "slug": "2026-12-30-signal-over-budget-not-yet-running",
+   "date": "2026-12-30",
+   "track": "signal",
+   "trackLabel": "Signal",
+   "title": "The new production line is over a third above budget, and it has not started up yet",
+   "dek": "A listed European materials group is finishing its largest project with thin profit and rising debt. The line is due to start in the first half of 2027. The months before that will decide how much the overrun really costs.",
+   "sectors": [
+    "Materials & Chemicals"
+   ],
+   "region": "Europe",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1513828742140-ccaa28f3eda0?w=1400&q=80&auto=format&fit=crop",
+    "credit": "Crystal Kwok",
+    "link": "https://unsplash.com/photos/grey-industrial-equipment-mhUsz2ezlXQ"
+   },
+   "readMin": 4,
+   "url": "https://strategyai.co.uk/research/2026-12-30-signal-over-budget-not-yet-running",
+   "share": "https://research.strategyai.co.uk/daily/2026-12-30-signal-over-budget-not-yet-running/",
+   "cover": "https://research.strategyai.co.uk/daily/2026-12-30-signal-over-budget-not-yet-running/cover.png"
+  },
   {
    "slug": "2026-12-29-market-big-rounds-took-the-increase",
    "date": "2026-12-29",
