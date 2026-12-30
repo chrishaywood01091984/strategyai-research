@@ -2,12 +2,12 @@
   "quarter": "2026-Q3",
   "title": "Q3 2026: Germany edged the UK, and AI took a third of the money",
   "accent": "AI took a third of the money",
-  "dek": "Capital rose 26% on a year before while rounds fell 21%. German companies raised the most of any country, AI took a third of all growth capital, and exits turned sharply domestic.",
+  "dek": "Capital rose 26% on a year before while rounds fell 21%. German companies raised the most of any country, AI took a third of all growth capital, and exits fell by 45%.",
   "summary": [
     "Equity rounds raised <strong>19.01bn euros</strong>, <strong>up 26%</strong> on the third quarter of 2025, from <strong>706 rounds</strong>, <strong>21% fewer</strong>.",
     "Germany raised <strong>4.60bn euros</strong>, just ahead of the UK's <strong>4.40bn</strong>; France raised <strong>3.86bn</strong> from only 47 rounds.",
     "AI raised <strong>6.29bn euros</strong>, <strong>a third of all capital</strong>. <strong>37 mega rounds</strong> closed, against 27.",
-    "Exits fell to <strong>122</strong> from 222, down 45%, and only <strong>39%</strong> went to foreign buyers, against 66% in the second quarter."
+    "Exits fell to <strong>122</strong> from 222, down 45%. Foreign buyers took <strong>54%</strong> of the European companies sold, against 66% in the second quarter."
   ],
   "kpis": [
     {
@@ -28,26 +28,26 @@
     }
   ],
   "cover": {
-    "headline": "Buyers came home",
-    "accent": "came home",
-    "sub": "Share of completed exits that went to a foreign buyer.",
+    "headline": "AI took a third of the money",
+    "accent": "a third",
+    "sub": "European growth funding, third quarter of 2026.",
     "visual": {
       "type": "split",
       "cells": [
         {
-          "value": "66%",
-          "label": "cross-border share of exits, Q2 2026"
+          "value": "6.3bn",
+          "label": "euros raised by AI companies"
         },
         {
-          "value": "39%",
-          "label": "cross-border share of exits, Q3 2026"
+          "value": "33%",
+          "label": "of all growth capital in the quarter"
         }
       ]
     }
   },
   "intro": [
     "In the third quarter of 2026, European growth companies raised 19.01bn euros in equity, 26% more than a year before, from 706 rounds, 21% fewer. The gap between capital and deal count widened again.",
-    "Three things changed from the second quarter: Germany overtook the UK on capital, AI became the dominant theme, and the buyers of growth companies became mostly local."
+    "Three things changed from the second quarter: Germany overtook the UK on capital, AI became the dominant theme, and foreign buyers took a smaller majority of the companies sold."
   ],
   "sections": {
     "market": {
@@ -110,16 +110,16 @@
                 "5%"
               ]
             ],
-            "source": "Source: StrategyAI funding data. Third quarter of 2026, equity rounds."
+            "source": "Source: StrategyAI analysis of Tech.eu Funding Explorer data (CC BY 4.0). Third quarter of 2026, equity rounds."
           }
         }
       ]
     },
     "signal": {
-      "title": "Exits: buyers came home",
+      "title": "Exits: fewer sales, and a smaller foreign majority",
       "paras": [
-        "StrategyAI recorded 122 completed exits in the quarter, against 222 a year before, a fall of 45%. The UK led in July, Germany in August and September.",
-        "The bigger change was in who bought. In the second quarter, 66% of exits went to a foreign buyer. In the third, 48 of 122, or 39%. Domestic consolidation by trade buyers and local sponsors took over from cross-border buying. For advisers, that moves the work from cross-border diligence towards local buy-and-build and integration."
+        "StrategyAI recorded 122 completed exits in the quarter, against 222 a year before, a fall of 45%. Among the companies whose home country is recorded, the UK led in July and Germany in August and September.",
+        "Foreign buyers still took most of them. Of the 76 European companies sold whose home country is recorded, 41, or 54%, went to a buyer from another country. That is down from 66% in the second quarter and 63% a year before. The home country of 39 more is not recorded, so the share may move. For advisers, cross-border diligence is still the larger part of the work, with local buy-and-build a growing second."
       ]
     }
   },
@@ -129,5 +129,5 @@
       "October briefly broke the pattern, with capital 23% below October 2025 as large rounds paused. November restored it at full strength: 10.46bn euros, 83% in mega rounds, and most of it in the UK."
     ]
   },
-  "method": "Written in December 2026 from StrategyAI's records of growth funding and exits for the third quarter of 2026, before the daily desk began. Capital and rounds count equity rounds only; debt facilities and grants are left out. A mega round is one of 100m euros or more. Exits are completed acquisitions and mergers of growth companies as recorded; the latest months fill in as late deals are reported, so their exit counts are likely to rise. Year-on-year comparisons are with the same period of 2025. No company, investor or adviser is named."
+  "method": "Written in December 2026 from StrategyAI's records of growth funding and exits for the third quarter of 2026, before the daily desk began. Capital and rounds count equity rounds only; debt facilities and grants are left out. A mega round is one of 100m euros or more. Exits are completed acquisitions and mergers of growth companies as recorded; the latest months fill in as late deals are reported, so their exit counts are likely to rise. Year-on-year comparisons are with the same period of 2025. Foreign-buyer shares count European companies whose home country is recorded. Funding and exit records are from Tech.eu Funding Explorer (funding.tech.eu), used under the Creative Commons Attribution 4.0 licence; StrategyAI calculated the totals, shares and changes. No company, investor or adviser is named. Corrected on 29 December 2026: earlier versions counted companies with no recorded home country as sold to local buyers, which made foreign buying look lower than it was."
 }

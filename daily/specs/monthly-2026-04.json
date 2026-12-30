@@ -98,7 +98,7 @@
                 "6%"
               ]
             ],
-            "source": "Source: StrategyAI funding data. April 2026, equity rounds."
+            "source": "Source: StrategyAI analysis of Tech.eu Funding Explorer data (CC BY 4.0). April 2026, equity rounds."
           }
         }
       ]
@@ -117,5 +117,5 @@
       "May followed the same path at a larger scale: capital rose to 7.24bn euros, 65% up on May 2025, while rounds fell 20%. The concentration April hinted at became the defining feature of the spring."
     ]
   },
-  "method": "Written in December 2026 from StrategyAI's records of growth funding and exits for April 2026, before the daily desk began. Capital and rounds count equity rounds only; debt facilities and grants are left out. A mega round is one of 100m euros or more. Exits are completed acquisitions and mergers of growth companies as recorded; the latest months fill in as late deals are reported, so their exit counts are likely to rise. Year-on-year comparisons are with the same period of 2025. No company, investor or adviser is named."
+  "method": "Written in December 2026 from StrategyAI's records of growth funding and exits for April 2026, before the daily desk began. Capital and rounds count equity rounds only; debt facilities and grants are left out. A mega round is one of 100m euros or more. Exits are completed acquisitions and mergers of growth companies as recorded; the latest months fill in as late deals are reported, so their exit counts are likely to rise. Year-on-year comparisons are with the same period of 2025. Funding and exit records are from Tech.eu Funding Explorer (funding.tech.eu), used under the Creative Commons Attribution 4.0 licence; StrategyAI calculated the totals, shares and changes. No company, investor or adviser is named."
 }

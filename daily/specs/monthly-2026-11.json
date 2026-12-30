@@ -98,7 +98,7 @@
                 "6%"
               ]
             ],
-            "source": "Source: StrategyAI funding data. November 2026, equity rounds."
+            "source": "Source: StrategyAI analysis of Tech.eu Funding Explorer data (CC BY 4.0). November 2026, equity rounds."
           }
         }
       ]
@@ -107,7 +107,7 @@
       "title": "Exits: an early count",
       "paras": [
         "StrategyAI has recorded 25 completed exits for November so far, against 62 a year before. The most recent month always fills in as late deals are reported, so the true figure is likely to be higher; the fall should not be read at face value yet.",
-        "Ten of the 25, 40%, went to a foreign buyer, the same share as in the third quarter."
+        "Of the 14 European companies sold whose home country is recorded, seven went to a foreign buyer. That is too few to read as a trend."
       ]
     }
   },
@@ -117,5 +117,5 @@
       "StrategyAI's daily desk began in December, and December's report will cover its pieces in full. The question it starts with is the one November poses most sharply: how many of the companies outside the small group taking large rounds are now overdue to raise, and what their owners do about it."
     ]
   },
-  "method": "Written in December 2026 from StrategyAI's records of growth funding and exits for November 2026, before the daily desk began. Capital and rounds count equity rounds only; debt facilities and grants are left out. A mega round is one of 100m euros or more. Exits are completed acquisitions and mergers of growth companies as recorded; the latest months fill in as late deals are reported, so their exit counts are likely to rise. Year-on-year comparisons are with the same period of 2025. No company, investor or adviser is named."
+  "method": "Written in December 2026 from StrategyAI's records of growth funding and exits for November 2026, before the daily desk began. Capital and rounds count equity rounds only; debt facilities and grants are left out. A mega round is one of 100m euros or more. Exits are completed acquisitions and mergers of growth companies as recorded; the latest months fill in as late deals are reported, so their exit counts are likely to rise. Year-on-year comparisons are with the same period of 2025. Foreign-buyer shares count European companies whose home country is recorded. Funding and exit records are from Tech.eu Funding Explorer (funding.tech.eu), used under the Creative Commons Attribution 4.0 licence; StrategyAI calculated the totals, shares and changes. No company, investor or adviser is named. Corrected on 29 December 2026: earlier versions counted companies with no recorded home country as sold to local buyers, which made foreign buying look lower than it was."
 }

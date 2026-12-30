@@ -254,6 +254,9 @@ function block(b) {
 const words = (a) => walkText([a.dek, a.tldr, a.body]).map(plain).join(' ').split(/\s+/).length;
 const readMin = (a) => Math.max(3, Math.round(words(a) / 220));
 
+// The licence (CC BY 4.0) requires this credit wherever the funding or exit figures appear.
+const TECHEU = ' Funding and exit records are from Tech.eu Funding Explorer (<a href="https://funding.tech.eu/">funding.tech.eu</a>), used under the Creative Commons Attribution 4.0 licence; StrategyAI calculated the figures.';
+const usesFunding = (a) => ['market', 'intel'].includes(a.track) || (a.track === 'insight' && !a.method) || /growth (compan|capital)|overdue to raise|exit-ready/i.test(JSON.stringify(a.body));
 const METHOD = {
   market: 'Figures come from StrategyAI\'s market view of venture- and growth-backed companies across Europe, rebuilt every morning. A company is <strong>overdue to raise</strong> when the time since its last round is longer than the usual gap for companies at the same stage. Capital and round counts compare the last two quarters with the two before. No company is named.',
   intel: 'Figures come from StrategyAI\'s market view of venture- and growth-backed companies across Europe, rebuilt every morning. <strong>Exit-ready</strong> means the top 10% of companies on StrategyAI\'s exit-readiness score; <strong>overdue to raise</strong> means the time since the last round is longer than the usual gap for companies at the same stage. No company is named.',
@@ -309,7 +312,7 @@ function articlePage(a, day) {
   ${a.body.map(block).join('\n\n  ')}
 
   <h2>How to read this</h2>
-  <p class="dl-method">${a.method ? rich(a.method) : METHOD[a.track]}</p>
+  <p class="dl-method">${a.method ? rich(a.method) : METHOD[a.track]}${usesFunding(a) ? TECHEU : ''}</p>
 
   <h2>Related reading</h2>
   <ul class="dl-related">
@@ -389,7 +392,7 @@ function monthlyPage(m) {
   ${m.outlook ? `<h2>${esc(m.outlook.title || 'What to watch next month')}</h2>\n  ${(m.outlook.paras || []).map((p) => `<p>${rich(p)}</p>`).join('\n  ')}` : ''}
 
   <h2>How to read this</h2>
-  <p class="dl-method">${m.method ? rich(m.method) : `This report gathers every piece from StrategyAI's daily desk in ${esc(period(m))}.`}${m.method ? '' : ` Market and intelligence figures come from StrategyAI's market view of venture- and growth-backed companies across Europe; each piece quotes the figures as they stood on its day. Signals are live, judged company events described without naming the company. No company, client, fund or adviser is named.`}</p>
+  <p class="dl-method">${m.method ? rich(m.method).replace('(funding.tech.eu)', '(<a href="https://funding.tech.eu/">funding.tech.eu</a>)') : `This report gathers every piece from StrategyAI's daily desk in ${esc(period(m))}.`}${m.method ? '' : ` Market and intelligence figures come from StrategyAI's market view of venture- and growth-backed companies across Europe; each piece quotes the figures as they stood on its day.${TECHEU} Signals are live, judged company events described without naming the company. No company, client, fund or adviser is named.`}</p>
 
   <div class="engage">
     ${linkedinBtn(url)}

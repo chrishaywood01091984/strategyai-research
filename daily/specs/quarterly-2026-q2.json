@@ -7,7 +7,7 @@
     "Equity rounds raised <strong>20.09bn euros</strong>, <strong>up 68%</strong> on the second quarter of 2025, from <strong>844 rounds</strong>, <strong>11% fewer</strong>.",
     "<strong>31 mega rounds</strong> closed, against 20 a year before.",
     "The UK raised <strong>8.25bn euros</strong>, 41% of the total, from 199 rounds. Germany ran 129 rounds for <strong>3.40bn</strong>.",
-    "Exits fell to <strong>114</strong> from 168, down 32%; <strong>75 (66%)</strong> went to a buyer from another country."
+    "Exits fell to <strong>114</strong> from 168, down 32%; <strong>66%</strong> of the European companies sold went to a buyer from another country."
   ],
   "kpis": [
     {
@@ -110,7 +110,7 @@
                 "4%"
               ]
             ],
-            "source": "Source: StrategyAI funding data. Second quarter of 2026, equity rounds."
+            "source": "Source: StrategyAI analysis of Tech.eu Funding Explorer data (CC BY 4.0). Second quarter of 2026, equity rounds."
           }
         }
       ]
@@ -119,15 +119,15 @@
       "title": "Exits: fewer, and mostly cross-border",
       "paras": [
         "StrategyAI recorded 114 completed exits in the quarter, against 168 a year before, a fall of 32%. Germany sold the most companies, leading in every month, with 14 in May alone.",
-        "Two-thirds of the quarter's exits, 75 of 114, went to a buyer from another country. In a thinner market, cross-border buyers were doing most of the buying, which put cross-border diligence and integration at the centre of the deal work."
+        "Two-thirds of the European companies sold in the quarter, 67 of the 102 whose home country is recorded, went to a buyer from another country. In a thinner market, cross-border buyers were doing most of the buying, which put cross-border diligence and integration at the centre of the deal work."
       ]
     }
   },
   "outlook": {
     "title": "What came next",
     "paras": [
-      "The third quarter kept capital ahead of 2025, by 26%, but the fall in rounds deepened to 21%, exits fell 45%, and the cross-border share of exits dropped from two-thirds to under two-fifths."
+      "The third quarter kept capital ahead of 2025, by 26%, but the fall in rounds deepened to 21%, exits fell 45%, and the share of European companies sold to foreign buyers slipped from two-thirds to just over half."
     ]
   },
-  "method": "Written in December 2026 from StrategyAI's records of growth funding and exits for the second quarter of 2026, before the daily desk began. Capital and rounds count equity rounds only; debt facilities and grants are left out. A mega round is one of 100m euros or more. Exits are completed acquisitions and mergers of growth companies as recorded; the latest months fill in as late deals are reported, so their exit counts are likely to rise. Year-on-year comparisons are with the same period of 2025. No company, investor or adviser is named."
+  "method": "Written in December 2026 from StrategyAI's records of growth funding and exits for the second quarter of 2026, before the daily desk began. Capital and rounds count equity rounds only; debt facilities and grants are left out. A mega round is one of 100m euros or more. Exits are completed acquisitions and mergers of growth companies as recorded; the latest months fill in as late deals are reported, so their exit counts are likely to rise. Year-on-year comparisons are with the same period of 2025. Foreign-buyer shares count European companies whose home country is recorded. Funding and exit records are from Tech.eu Funding Explorer (funding.tech.eu), used under the Creative Commons Attribution 4.0 licence; StrategyAI calculated the totals, shares and changes. No company, investor or adviser is named. Corrected on 29 December 2026: earlier versions counted companies with no recorded home country as sold to local buyers, which made foreign buying look lower than it was."
 }
