@@ -1,0 +1,240 @@
+{
+  "date": "2026-12-30",
+  "articles": [
+    {
+      "track": "market",
+      "slug": "2026-12-30-market-two-companies-borrowed-half",
+      "title": "Europe's growth companies borrowed €20bn in a year. Two companies took more than half of it.",
+      "accent": "Two companies took more than half of it.",
+      "dek": "Recorded lending to European growth companies is up by 44%. Set aside the money going into data centres and computing capacity, and it fell by about a quarter. For most companies that are waiting to raise, debt has not filled the gap.",
+      "seo_title": "Growth debt in Europe: who got the €20bn",
+      "description": "European growth companies borrowed €20.2bn in a year, up 44%. Two computing companies took 52% of it, and lending to everyone else fell by a quarter.",
+      "keywords": ["growth debt Europe", "venture debt 2026", "data centre financing", "companies overdue to raise", "refinancing advisory"],
+      "sectors": ["TMT", "Private Equity"],
+      "region": "Europe",
+      "method": "Figures come from StrategyAI's market view of venture- and growth-backed companies across Europe. They compare October 2025 to September 2026 with the 12 months before. Borrowing means recorded debt and convertible loans, in euros; four borrowings in each year had no disclosed amount and are left out of the totals. Many smaller loans are never announced, so the true number is higher. A company is <strong>overdue to raise</strong> when the time since its last round is longer than the usual gap for companies at the same stage. No company is named.",
+      "photo": {
+        "url": "https://images.unsplash.com/photo-1580106815433-a5b1d1d53d85",
+        "credit": "Paul Hanaoka",
+        "link": "https://unsplash.com/photos/a-long-hallway-with-glass-doors-leading-to-another-room-s0XabTAKvak"
+      },
+      "cover": {
+        "headline": "€20bn borrowed. Mostly by two.",
+        "accent": "Mostly by two.",
+        "sub": "Recorded borrowing by European growth companies, this year against last.",
+        "alt": "Bar chart of borrowing by European growth companies in billions of euros. Computing capacity: 0.9 last year, 10.5 this year. All other companies: 13.1 last year, 9.7 this year.",
+        "layout": "panel",
+        "visual": {
+          "type": "bars",
+          "title": "Borrowed in year to Sept, EUR bn",
+          "unit": "bn",
+          "rows": [
+            { "label": "Computing, 2025", "value": 0.9 },
+            { "label": "Computing, 2026", "value": 10.5, "hi": true },
+            { "label": "All others, 2025", "value": 13.1 },
+            { "label": "All others, 2026", "value": 9.7, "hi": true }
+          ]
+        }
+      },
+      "tldr": [
+        "European growth companies borrowed <strong>€20.2bn</strong> in the year to September 2026, up from <strong>€14.0bn</strong>.",
+        "Two companies building computing capacity took <strong>€10.5bn, or 52%</strong>. One of them borrowed five times.",
+        "Outside computing, borrowing fell from <strong>€13.1bn to €9.7bn</strong>.",
+        "Only <strong>52 of the 4,607 companies</strong> overdue to raise have a recorded loan since their last round."
+      ],
+      "body": [
+        { "p": "When equity is hard to raise, the usual advice is to look at debt. On the headline figures, plenty of companies have. European growth companies borrowed €20.2bn between October 2025 and September 2026, against €14.0bn in the 12 months before. That comes on top of the €71.7bn they raised in other funding rounds: 28 cents of debt for every euro." },
+        { "p": "The number of borrowings hardly moved, though: 99 with a disclosed amount, against 97 the year before. So the increase is not a story about more companies getting loans. It is a story about where a few very large ones went." },
+        { "chart": { "type": "bars", "title": "Computing took the increase", "sub": "RECORDED BORROWING BY EUROPEAN GROWTH COMPANIES, EUR BN", "data": { "unit": "bn", "rows": [
+          { "label": "Computing capacity, year to Sep 2025", "value": 0.9 },
+          { "label": "Computing capacity, year to Sep 2026", "value": 10.5, "hi": true },
+          { "label": "All other companies, year to Sep 2025", "value": 13.1 },
+          { "label": "All other companies, year to Sep 2026", "value": 9.7, "hi": true }
+        ] }, "source": "Source: StrategyAI market view. Debt and convertible loans with a disclosed amount." } },
+        { "h2": "Six borrowings, €10.5bn" },
+        { "p": "Two companies that build data centres and computing capacity account for more than half of the total. One of them borrowed five times in the year and took 41% of everything lent. The money pays for buildings, power and equipment. It has more in common with infrastructure finance than with the loan a software company takes to reach its next round." },
+        { "p": "Take that group out of both years and lending fell by about a quarter. The falls came in sectors that used to be the natural borrowers. Energy companies borrowed €0.5bn, against €2.3bn the year before. Telecoms, which had several large network financings in the earlier year, almost disappeared. Financial technology went the other way, from €2.2bn to €3.6bn, on 19 borrowings against 21." },
+        { "h2": "What an ordinary loan looks like" },
+        { "p": "Look at the market by size and the middle is steady. There were 70 borrowings of less than €100m, against 67 the year before, and they were worth a little more. This part of the market is open. It is also small: €1.5bn in total, across all of Europe, in a year." },
+        { "table": { "head": ["Size of borrowing", "Number, year to Sep 2025", "Number, year to Sep 2026", "Amount, year to Sep 2025", "Amount, year to Sep 2026"], "rows": [
+          ["Under €10m", "29", "32", "€0.06bn", "€0.05bn"],
+          ["€10m to €100m", "38", "38", "€1.2bn", "€1.4bn"],
+          ["€100m to €1bn", "27", "24", "€8.1bn", "€8.6bn"],
+          ["€1bn or more", "3", "5", "€4.7bn", "€10.1bn"],
+          ["All with an amount", "97", "99", "€14.0bn", "€20.2bn"]
+        ], "source": "Source: StrategyAI market view. Figures are rounded." } },
+        { "p": "The middle borrowing, with as many above it as below, was €30m. The middle funding round last year was €3.3m. Recorded lenders are writing much larger tickets than equity investors, to far fewer companies. A business that would normally raise €3m is not a small version of the borrower they have in mind." },
+        { "pull": "Debt is often described as the alternative to a raise. For 99 in 100 overdue companies, there is no sign that it has been." },
+        { "h2": "The companies that might need it" },
+        { "p": "That matters because of who is waiting. Across Europe 4,607 of 11,408 active growth companies, or 40%, are overdue to raise: it has been longer since their last round than is usual at their stage. Only 52 of them have a recorded loan since that round. Some will have borrowed quietly, and small loans are often never announced. Even if the true figure were ten times higher, it would be little more than one in nine." },
+        { "p": "There is a simple reason. Lenders want something to lend against, such as contracts, customer loans, equipment or steady cash. Data centres have that. A company that is late to raise because growth has slowed usually has less of it each quarter, and is likely to ask at the point when the answer is weakest." },
+        { "h2": "What it means for advisers" },
+        { "callout": { "title": "Where the work forms", "items": [
+          "<strong>Debt readiness.</strong> A lender-grade forecast, clean reporting and a clear view of what can be offered as security, done before the cash is needed.",
+          "<strong>Honest funding options.</strong> A side-by-side view of debt, equity, cost and sale for boards that assume a loan will be there.",
+          "<strong>Delivery at the large borrowers.</strong> Programme control, supplier contracts and finance teams at companies spending billions on construction.",
+          "<strong>Lender support.</strong> Independent reviews for lenders whose exposure is now concentrated in a few names."
+        ] } },
+        { "p": "The practical step is to ask one question of any client who lists debt as the fallback: which lender, against what, and by when? If there is no answer to all three, it is not a fallback yet. Helping to build one is a useful first piece of work, and it is far easier with nine months of cash than with three." }
+      ],
+      "cta": "See which companies in your sectors are overdue to raise."
+    },
+    {
+      "track": "intel",
+      "slug": "2026-12-30-intel-first-fifty-million-round",
+      "title": "Only 227 European rounds reached €50m in a year. For most of the companies, it was a first.",
+      "accent": "it was a first",
+      "dek": "A €50m round changes what a board expects of a company. The list of businesses that closed one is short enough to work by name, and on our records 123 of the 207 had never raised that much at once before.",
+      "seo_title": "The 227 European rounds of €50m or more",
+      "description": "European companies closed 227 funding rounds of €50m or more in 12 months. A third were in the UK, and for 123 of 207 companies it was the first.",
+      "keywords": ["€50m funding rounds Europe", "UK growth funding", "France growth funding", "scale-up advisory", "growth capital Europe 2026"],
+      "sectors": ["Private Equity"],
+      "region": "Europe",
+      "method": "Figures come from StrategyAI's market view of venture- and growth-backed companies across Europe and cover the 12 months to 30 December 2026. They count funding rounds with a disclosed amount and exclude debt. A company is counted as a first-timer when we have no earlier round of €50m or more on record for it. For 42 of the 123 we have no earlier round of any size, so some may have raised before without it being recorded. Country counts are small and a few rounds can change them. No company is named.",
+      "photo": {
+        "url": "https://images.unsplash.com/photo-1764810815228-b7f9432eec5c",
+        "credit": "john renzzel",
+        "link": "https://unsplash.com/photos/modern-conference-room-with-oval-table-and-chairs-rr12y4qEbps"
+      },
+      "cover": {
+        "headline": "227 rounds that matter",
+        "accent": "that matter",
+        "sub": "European funding rounds of €50m or more in the last 12 months.",
+        "alt": "Two panels for the last 12 months: 227 European funding rounds of €50m or more, out of 3,167; 123 of the 207 companies had no earlier round of that size on record.",
+        "layout": "split",
+        "visual": {
+          "type": "split",
+          "cells": [
+            { "value": "227", "label": "rounds of €50m or more, out of 3,167" },
+            { "value": "123", "label": "of the 207 companies had not raised that much at once before" }
+          ]
+        }
+      },
+      "tldr": [
+        "European companies closed <strong>227 rounds of €50m or more</strong> in the last 12 months. That is 7% of rounds and 75% of the money.",
+        "The <strong>UK had 77</strong>, Germany 31 and France 28. Together they make up 60% of the list.",
+        "France and Switzerland closed almost the same number of rounds, but <strong>France had 28 large ones and Switzerland 10</strong>.",
+        "For <strong>123 of the 207 companies</strong> involved, we have no earlier round of that size on record."
+      ],
+      "body": [
+        { "p": "Europe's growth companies closed 3,167 funding rounds in the last 12 months. The middle one, with as many above it as below, was €3.4m. Nobody can cover a list that long, and most of the companies on it are too small to buy much outside advice. So here is a shorter one: 227 rounds of €50m or more, raised by 207 companies in 23 countries." },
+        { "p": "They are 7% of the rounds and 75% of the money. They are also spread across the year, at between 51 and 62 a quarter. That is roughly 19 a month for the whole continent, which one person could read about over a coffee." },
+        { "h2": "Counting every round hides the pattern" },
+        { "p": "Most country comparisons use the total number of rounds. On that measure France, with 232, and Switzerland, with 234, look like the same market. Count only the large ones and France has nearly three times as many. The middle French round was €8.6m. The middle Swiss one was €1.6m." },
+        { "chart": { "type": "bars", "title": "How often a round reaches €50m", "sub": "ROUNDS OF EUR 50M OR MORE AS A SHARE OF ALL ROUNDS, LAST 12 MONTHS", "data": { "unit": "%", "rows": [
+          { "label": "France (28 of 232)", "value": 12, "hi": true },
+          { "label": "Netherlands (15 of 130)", "value": 12, "hi": true },
+          { "label": "UK (77 of 774)", "value": 10 },
+          { "label": "Europe (227 of 3,167)", "value": 7 },
+          { "label": "Sweden (12 of 168)", "value": 7 },
+          { "label": "Spain (17 of 244)", "value": 7 },
+          { "label": "Germany (31 of 504)", "value": 6 },
+          { "label": "Switzerland (10 of 234)", "value": 4 },
+          { "label": "Italy (2 of 122)", "value": 2 }
+        ] }, "source": "Source: StrategyAI market view, 12 months to 30 December 2026." } },
+        { "p": "Germany is the surprise. It closed more than twice as many rounds as France, and only three more large ones. A coverage plan that gives Germany twice the attention because it has twice the activity is mostly adding small companies." },
+        { "h2": "The same total, in different places" },
+        { "p": "The European count has not moved at all. There were 227 rounds of this size in the 12 months before as well. What changed is where they were. The UK went from 57 to 77 and France from 22 to 28. Germany fell from 41 to 31, the Netherlands from 20 to 15 and Switzerland from 17 to 10. The number of large cheques stayed the same, and more of them went to companies in the UK and France." },
+        { "table": { "head": ["Country", "Rounds of €50m+, last 12 months", "12 months before", "Companies", "Of which first-timers"], "rows": [
+          ["UK", "77", "57", "70", "44"],
+          ["Germany", "31", "41", "31", "14"],
+          ["France", "28", "22", "27", "18"],
+          ["Spain", "17", "16", "15", "11"],
+          ["Netherlands", "15", "20", "14", "10"],
+          ["Sweden", "12", "12", "10", "4"],
+          ["Switzerland", "10", "17", "9", "5"],
+          ["Europe", "227", "227", "207", "123"]
+        ], "source": "Source: StrategyAI market view. First-timers have no earlier round of €50m or more on record." } },
+        { "h2": "The first one is different" },
+        { "p": "Of the 207 companies, 84 had already raised €50m or more at least once. They have probably been through the change that follows: a more demanding board, monthly numbers that have to be right, and a plan that investors will hold them to. The other 123 are meeting it for the first time." },
+        { "p": "For 81 of those we can see what came before. The middle one had never raised more than €22m in a single round. Now it has at least twice that, and usually a promise to spend it on several things at once: new countries, new products, senior hires, perhaps an acquisition. The team that has to do all this is the one that was built for the smaller cheque." },
+        { "pull": "The team that has to spend the €50m is the one that was built for the €22m." },
+        { "p": "The split differs by country. In France, 18 of the 27 companies were first-timers, and in the UK 44 of 70. In Germany it was 14 of 31, so more than half had done it before. The first conversation in France is likely to be about building the basics. In Germany it is more likely to be about what the last round did not fix." },
+        { "h2": "What it means for advisers" },
+        { "callout": { "title": "Where the work forms", "items": [
+          "<strong>Finance and reporting.</strong> Forecasting, controls and board packs that can stand up to a larger investor, often before a permanent finance chief is in place.",
+          "<strong>Operating model.</strong> Who decides what, once the founders can no longer be in every meeting.",
+          "<strong>Expansion planning.</strong> Choosing one or two markets to enter well, when the budget appears to allow five.",
+          "<strong>First acquisitions.</strong> Target search, due diligence and integration for companies that have never bought anything."
+        ] } },
+        { "p": "The step to take is small. Pick your country and sector, and write down every company that closed a round of €50m or more this year. In most combinations it will fit on one page. Mark the ones doing it for the first time and start there, because the repeat raisers are more likely to have their advisers already." }
+      ],
+      "cta": "See who raised in your sectors, and who did it for the first time."
+    },
+    {
+      "track": "signal",
+      "slug": "2026-12-30-signal-over-budget-not-yet-running",
+      "title": "The new production line is over a third above budget, and it has not started up yet",
+      "accent": "it has not started up yet",
+      "dek": "A listed European materials group is finishing its largest project with thin profit and rising debt. The line is due to start in the first half of 2027. The months before that will decide how much the overrun really costs.",
+      "seo_title": "A materials group's project overrun",
+      "description": "A listed European materials group is finishing a major project more than a third over budget, with thin profit and rising debt. What to watch next.",
+      "keywords": ["capital project overrun", "materials sector restructuring", "project control advisory", "plant start-up planning", "refinancing advisory"],
+      "sectors": ["Materials & Chemicals"],
+      "region": "Europe",
+      "method": "This is one live signal from StrategyAI's judged feed, described by sector and region only. The sequence is built from the company's published half-year results and press reports, and dates are given to the month or part of the year. Comments on what usually follows are StrategyAI's reading, not statements by the company. StrategyAI does not name the company or its lenders here; members see the full record, the people and the route in.",
+      "photo": {
+        "url": "https://images.unsplash.com/photo-1513828742140-ccaa28f3eda0",
+        "credit": "Crystal Kwok",
+        "link": "https://unsplash.com/photos/grey-industrial-equipment-mhUsz2ezlXQ"
+      },
+      "cover": {
+        "headline": "Over budget. Not yet running.",
+        "accent": "Not yet running.",
+        "sub": "A listed European materials group, months away from starting its largest project.",
+        "alt": "Timeline: end of 2025, debt starting point; June 2026, half-year profit close to zero; October 2026, budget more than a third over; first half of 2027, new line due to start.",
+        "layout": "photo",
+        "visual": {
+          "type": "timeline",
+          "title": "The sequence",
+          "steps": [
+            { "when": "End of 2025", "what": "Debt starting point" },
+            { "when": "June 2026", "what": "Half-year profit near zero" },
+            { "when": "October 2026", "what": "Budget a third over" },
+            { "when": "First half 2027", "what": "New line due to start" }
+          ]
+        }
+      },
+      "tldr": [
+        "A <strong>listed European materials group</strong> is building a new production line. The budget is now <strong>more than a third above</strong> the original figure.",
+        "Half-year operating profit before depreciation was <strong>only just positive</strong>.",
+        "Net debt is up by <strong>more than a fifth</strong> since the end of 2025.",
+        "The line is due to be commissioned in the <strong>first half of 2027</strong>, which gives the work a clear window."
+      ],
+      "body": [
+        { "p": "Large industrial projects often cost more than planned, and most companies absorb it. What makes this case worth a Partner's time is what is happening around the project. The business that has to pay for the overrun is earning almost nothing, its debt is rising, and the new line cannot help until it is running." },
+        { "timeline": { "title": "Three numbers and a date", "sub": "IN ORDER", "steps": [
+          { "when": "End of 2025", "what": "The starting point for debt", "note": "The level that the group's later borrowing is measured against." },
+          { "when": "First half of 2026", "what": "Profit almost disappears", "note": "Operating profit before depreciation for the six months was only just above zero." },
+          { "when": "October 2026", "what": "Results and a higher budget", "note": "Net debt was up by more than a fifth since the end of 2025, and the project budget was more than a third above the original." },
+          { "when": "First half of 2027", "what": "New line due to be commissioned", "note": "The point at which the project should stop using cash and start to earn it." }
+        ], "source": "Source: StrategyAI judged signal, built from published results and press reports. The company is not named." } },
+        { "h2": "Why the three belong together" },
+        { "p": "Any one of these could be managed alone. A weak half-year can be explained by the market. Higher debt is normal in the middle of a building programme. An overrun is unwelcome, but a profitable group can carry one. Together they remove each other's safety net. Profit would normally help to pay for the overrun, and there is very little of it. Borrowing would normally cover the rest, and there is already more of it." },
+        { "p": "That leaves the start-up date carrying most of the weight. If the line starts on time and runs well, the group has a new source of earnings and a better story for its lenders. If it slips by a quarter, the group pays for another three months of building, interest and staff with no extra income." },
+        { "pull": "Profit would normally help to pay for the overrun, and there is very little of it. Borrowing would normally cover the rest, and there is already more of it." },
+        { "h2": "The risk moves as the project ends" },
+        { "p": "Until now the main question has been what the line will cost to build. From here it becomes how quickly the line will work. A new production line rarely reaches full output on its first day. Settings have to be found, people trained and customers persuaded to approve the product. During that period the cost is real and the income is partial." },
+        { "p": "Budgets tend to be strongest on construction and weakest on this stage. It is worth asking whether the higher figure includes the start-up period, spare parts, extra shifts and the stock the group will need while output is uneven. We do not know the answer in this case. It is the first thing we would want to find out." },
+        { "p": "The existing business needs attention in the same months. It has to keep customers supplied, protect its prices and release cash, while some of its best engineers and managers are busy with the new line. A group in this position can hit its commissioning date and still disappoint, because the older operations slipped while everyone was looking the other way." },
+        { "table": { "head": ["Who", "The question they face", "What would help"], "rows": [
+          ["Finance chief", "Is there enough cash to reach full output?", "Weekly cash forecast with a late-start case"],
+          ["Project team", "What is still to be spent, and what could slip?", "Independent review of cost and time to finish"],
+          ["Operations", "Are people, suppliers and customers ready?", "Start-up plan with named owners and test dates"],
+          ["Lenders", "Does the plan still hold if the start is late?", "A clear, early view of the downside"]
+        ], "source": "Source: StrategyAI reading of the sequence. These are our assessment, not statements by the company." } },
+        { "h2": "What it means for advisers" },
+        { "callout": { "title": "Where the work forms", "items": [
+          "<strong>Project control.</strong> A firm estimate of cost to complete, with weekly reporting that the board can trust.",
+          "<strong>Start-up planning.</strong> Staffing, training, trial runs and customer approvals, planned backwards from the commissioning date.",
+          "<strong>Cash forecasting.</strong> One forecast that joins the project and the existing business, including a late start.",
+          "<strong>Lender conversations.</strong> Preparing the case before the next set of results, while the group can still choose the timing.",
+          "<strong>Existing business.</strong> Pricing, cost and product mix in the operations that have to carry the group until the line is earning."
+        ] } },
+        { "p": "The finance chief is the person to speak to, because cash, debt and the project all meet at that desk. The useful opening is not the overrun, which they know about already. It is the late-start case: what happens to cash if the line is three months behind, and who has checked? A short piece of work on that question can be finished before commissioning begins." },
+        { "p": "There is a wider lesson for anyone covering industrial companies. Look for the groups whose largest project finishes in the next 12 months, then check whether the existing business can pay for a delay. Where it cannot, the conversation is worth having now. Once the line is late, the lenders will be choosing the adviser." }
+      ],
+      "cta": "See the projects and refinancings forming in your sectors."
+    }
+  ]
+}
