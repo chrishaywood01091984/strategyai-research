@@ -1,6 +1,74 @@
 {
- "updated": "2026-12-30T09:37:03.319Z",
+ "updated": "2026-12-31T09:36:18.934Z",
  "articles": [
+  {
+   "slug": "2026-12-31-market-three-year-wait",
+   "date": "2026-12-31",
+   "track": "market",
+   "trackLabel": "Market",
+   "title": "One in four returning companies waited more than three years for its next round",
+   "dek": "In the last year 312 European growth companies raised again after a gap of over three years, up from 199 two years earlier. The money does come back. It comes to very few of those who are waiting.",
+   "sectors": [
+    "Healthcare",
+    "TMT",
+    "Private Equity"
+   ],
+   "region": "Europe",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1763218772915-e72a516812f6?w=1400&q=80&auto=format&fit=crop",
+    "credit": "Jianfeng Yang",
+    "link": "https://unsplash.com/photos/a-wall-clock-casting-a-shadow-on-a-wall-62zi8-Rnbqg"
+   },
+   "readMin": 4,
+   "url": "https://strategyai.co.uk/research/2026-12-31-market-three-year-wait",
+   "share": "https://research.strategyai.co.uk/daily/2026-12-31-market-three-year-wait/",
+   "cover": "https://research.strategyai.co.uk/daily/2026-12-31-market-three-year-wait/cover.png"
+  },
+  {
+   "slug": "2026-12-31-intel-deals-without-a-price",
+   "date": "2026-12-31",
+   "track": "intel",
+   "trackLabel": "Intel",
+   "title": "Three in four company deals in EMEA have no published price. A size filter hides them all.",
+   "dek": "Many deal lists start with a minimum value. Of the 976 company deals we recorded in six months, a $200m threshold would leave 140 on the page, and most of what it removes has no known size at all.",
+   "sectors": [
+    "Private Equity",
+    "Business Services",
+    "Industrials"
+   ],
+   "region": "Europe",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1526554850534-7c78330d5f90?w=1400&q=80&auto=format&fit=crop",
+    "credit": "Joanna Kosinska",
+    "link": "https://unsplash.com/photos/envelope-paper-lot-uGcDWKN91Fs"
+   },
+   "readMin": 4,
+   "url": "https://strategyai.co.uk/research/2026-12-31-intel-deals-without-a-price",
+   "share": "https://research.strategyai.co.uk/daily/2026-12-31-intel-deals-without-a-price/",
+   "cover": "https://research.strategyai.co.uk/daily/2026-12-31-intel-deals-without-a-price/cover.png"
+  },
+  {
+   "slug": "2026-12-31-signal-split-before-the-sale",
+   "date": "2026-12-31",
+   "track": "signal",
+   "trackLabel": "Signal",
+   "title": "This sale is set to go ahead only if the business is split first",
+   "dek": "An infrastructure investor wants to buy a UK energy services group. The way through the merger review is to keep one business line apart. A decision is due by early February, and the split has to work in practice as well as on paper.",
+   "sectors": [
+    "Energy & Infrastructure",
+    "Private Equity"
+   ],
+   "region": "UK",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?w=1400&q=80&auto=format&fit=crop",
+    "credit": "Matthew Henry",
+    "link": "https://unsplash.com/photos/photo-of-truss-towers-yETqkLnhsUI"
+   },
+   "readMin": 4,
+   "url": "https://strategyai.co.uk/research/2026-12-31-signal-split-before-the-sale",
+   "share": "https://research.strategyai.co.uk/daily/2026-12-31-signal-split-before-the-sale/",
+   "cover": "https://research.strategyai.co.uk/daily/2026-12-31-signal-split-before-the-sale/cover.png"
+  },
   {
    "slug": "2026-12-30-market-two-companies-borrowed-half",
    "date": "2026-12-30",
