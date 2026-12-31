@@ -1,0 +1,243 @@
+{
+  "date": "2026-12-31",
+  "articles": [
+    {
+      "track": "market",
+      "slug": "2026-12-31-market-three-year-wait",
+      "title": "One in four returning companies waited more than three years for its next round",
+      "accent": "more than three years",
+      "dek": "In the last year 312 European growth companies raised again after a gap of over three years, up from 199 two years earlier. The money does come back. It comes to very few of those who are waiting.",
+      "seo_title": "Raising again after a three-year gap",
+      "description": "In a year, 312 European growth companies raised again after more than three years, up from 199. The odds did not improve. The queue got longer.",
+      "keywords": ["time between funding rounds", "growth funding Europe 2026", "companies overdue to raise", "funding round readiness", "growth capital advisory"],
+      "sectors": ["Healthcare", "TMT", "Private Equity"],
+      "region": "Europe",
+      "method": "Figures come from StrategyAI's market view of venture- and growth-backed companies across Europe. Years run from October to September. A returning company is one with an earlier funding round on record; debt is excluded. Round sizes use rounds with a disclosed amount. The count of companies still waiting leaves out those known to have been sold or listed, but some will have closed without it being recorded, so the true odds are likely to be better than shown. No company is named.",
+      "photo": {
+        "url": "https://images.unsplash.com/photo-1763218772915-e72a516812f6",
+        "credit": "Jianfeng Yang",
+        "link": "https://unsplash.com/photos/a-wall-clock-casting-a-shadow-on-a-wall-62zi8-Rnbqg"
+      },
+      "cover": {
+        "headline": "Three years between rounds",
+        "accent": "Three years",
+        "sub": "European companies that raised again after a gap of more than three years.",
+        "alt": "Bar chart of European companies raising again after more than three years, by year to September: 273 in 2022, 248 in 2023, 199 in 2024, 294 in 2025 and 312 in 2026.",
+        "layout": "split",
+        "visual": {
+          "type": "bars",
+          "title": "Raised after 3+ years, by year",
+          "unit": "",
+          "rows": [
+            { "label": "2022", "value": 273 },
+            { "label": "2023", "value": 248 },
+            { "label": "2024", "value": 199 },
+            { "label": "2025", "value": 294 },
+            { "label": "2026", "value": 312, "hi": true }
+          ]
+        }
+      },
+      "tldr": [
+        "<strong>312 companies</strong> raised again after more than three years in the year to September 2026, up from <strong>199</strong> two years earlier.",
+        "That is <strong>24%</strong> of all rounds by returning companies, against <strong>14%</strong> two years ago.",
+        "Their middle round was <strong>€10.0m</strong>, but <strong>27%</strong> raised less than they had the time before.",
+        "Of companies three to five years past their last round, only <strong>2.9%</strong> raised in the next 12 months."
+      ],
+      "body": [
+        { "p": "A company that last raised in 2022 has had a long time to think about the next round. This year more of them got one. In the 12 months to September 2026, 312 European growth companies raised again after a gap of more than three years. Two years earlier it was 199." },
+        { "p": "Over the same period, every other group of returning companies shrank. Rounds within a year of the last one fell by 9%. Rounds after one to two years, the usual rhythm, fell by 17%. Rounds after two to three years fell by 23%. The long waiters are the only group that grew, by 57%." },
+        { "chart": { "type": "bars", "title": "The long wait is the part that is growing", "sub": "ROUNDS RAISED MORE THAN THREE YEARS AFTER THE LAST ONE, YEAR TO SEPTEMBER", "data": { "unit": "", "rows": [
+          { "label": "2022", "value": 273 },
+          { "label": "2023", "value": 248 },
+          { "label": "2024", "value": 199 },
+          { "label": "2025", "value": 294 },
+          { "label": "2026", "value": 312, "hi": true }
+        ] }, "source": "Source: StrategyAI market view. European growth companies, debt excluded." } },
+        { "h2": "It is not that investors have become kinder" },
+        { "p": "The easy reading is that investors have reopened the door to companies they had passed over. The odds say otherwise. In October 2025 there were 5,962 companies between three and five years past their last round and not known to have been sold. Over the next 12 months 172 of them raised, or 2.9%. Two years earlier the figure was 3.2%." },
+        { "p": "What changed is the size of the queue. That group has doubled in two years, from 2,980. Europe closed more than 5,000 rounds in the year to September 2022, and the companies that raised then and have not raised since have now passed the three-year mark. The same small share of a much larger group gives a bigger number." },
+        { "pull": "The odds have not improved. The queue has doubled." },
+        { "h2": "The odds fall by half, and then by half again" },
+        { "p": "A company one to two years past its last round had an 11.6% chance of raising in the following year. At two to three years it was 6.2%. At three to five it was 2.9%. Beyond five years it was less than half of one per cent, although many of those companies will have stopped trying, or stopped trading." },
+        { "p": "Some of that is selection: the strongest companies raise early and leave the group. But it gives a board a useful sense of time. The second anniversary of the last round is when the odds start to drop, and most boards treat it as an ordinary month." },
+        { "h2": "What the ones that made it got" },
+        { "p": "The companies that did raise were not given token amounts. The middle round after a long wait, with as many above it as below, was €10.0m, compared with €8.7m for those that waited one to two years. In total they raised €8.9bn, and 36 of the rounds were €50m or more." },
+        { "p": "The terms of comparison are less flattering. After more than three years, the middle company raised twice what it had raised the time before. After one to two years, the middle company managed 2.2 times. And 27% of the long waiters came back for a smaller round than their last, against 17% of those on the usual rhythm." },
+        { "table": { "head": ["Time since last round", "Rounds, year to Sep 2024", "Rounds, year to Sep 2026", "Middle round, 2026", "Smaller than the last one"], "rows": [
+          ["Up to 1 year", "348", "317", "€11.7m", "27%"],
+          ["1 to 2 years", "504", "416", "€8.7m", "17%"],
+          ["2 to 3 years", "354", "274", "€9.5m", "19%"],
+          ["More than 3 years", "199", "312", "€10.0m", "27%"]
+        ], "source": "Source: StrategyAI market view. Sizes use rounds with a disclosed amount." } },
+        { "h2": "Healthcare is patient, software less so" },
+        { "p": "In healthcare, 40% of returning companies had waited more than three years. Trials and approvals take time, and investors expect it. In TMT it was 20%, in financial services 22% and in industrials 28%. By country, France stands out at 35% and Sweden at 32%, against 24% in the UK and 19% in Germany. A three-year gap is a different message depending on where, and in what, a company works." },
+        { "h2": "What it means for advisers" },
+        { "callout": { "title": "Where the work forms", "items": [
+          "<strong>A readiness review at 18 months.</strong> Numbers, story and cash plan tested while the odds are still at their best.",
+          "<strong>Options for the long waiters.</strong> An honest comparison of a smaller round, a sale, a merger and running for cash.",
+          "<strong>Cost and cash work.</strong> Most of this group will have to live on what they earn, and few were built to.",
+          "<strong>Support after a late raise.</strong> A company that has held back spending for three years has systems, hiring and product work to catch up on."
+        ] } },
+        { "p": "For a Partner, the 312 and the thousands behind them are two different conversations. The first group has money and a backlog, and needs help spending it in the right order. The second needs someone to say plainly that waiting is also a decision, and to put the alternatives on one page. Sort your client list by the date of the last round, and start with anyone about to reach two years." }
+      ],
+      "cta": "See which companies in your sectors are overdue to raise."
+    },
+    {
+      "track": "intel",
+      "slug": "2026-12-31-intel-deals-without-a-price",
+      "title": "Three in four company deals in EMEA have no published price. A size filter hides them all.",
+      "accent": "no published price",
+      "dek": "Many deal lists start with a minimum value. Of the 976 company deals we recorded in six months, a $200m threshold would leave 140 on the page, and most of what it removes has no known size at all.",
+      "seo_title": "Most EMEA deals have no published price",
+      "description": "Of 976 EMEA company deals in six months, 722 have no disclosed price. A $200m filter leaves 140. How to screen for advisory work without the price.",
+      "keywords": ["undisclosed deal value", "EMEA M&A 2026", "deal screening", "private equity acquisitions Europe", "carve-out advisory"],
+      "sectors": ["Private Equity", "Business Services", "Industrials"],
+      "region": "Europe",
+      "method": "Figures come from StrategyAI's deal records for Europe, the Middle East and Africa, dated 30 June to 28 December 2026: 1,212 records, of which 976 are acquisitions, carve-outs, mergers, minority stakes, tender offers and joint ventures. The other 236 are bond and share issues. A deal counts as undisclosed when we have found no published value; the parties may have shared one privately. Our coverage is wide but not complete, and it was fuller in the third quarter than in the fourth, so these are shares of what we record, not a measure of the whole market. No company is named.",
+      "photo": {
+        "url": "https://images.unsplash.com/photo-1526554850534-7c78330d5f90",
+        "credit": "Joanna Kosinska",
+        "link": "https://unsplash.com/photos/envelope-paper-lot-uGcDWKN91Fs"
+      },
+      "cover": {
+        "headline": "Price not disclosed",
+        "accent": "not disclosed",
+        "sub": "Company deals in EMEA, 30 June to 28 December 2026.",
+        "alt": "Two panels: 74% of 976 EMEA company deals have no published price; 140 of the 976 are known to be worth $200m or more.",
+        "layout": "photo",
+        "visual": {
+          "type": "split",
+          "cells": [
+            { "value": "74%", "label": "of 976 company deals have no published price" },
+            { "value": "140", "label": "are known to be worth $200m or more" }
+          ]
+        }
+      },
+      "tldr": [
+        "Of <strong>976 company deals</strong> recorded in EMEA in six months, <strong>722 (74%)</strong> have no published price.",
+        "A <strong>$200m</strong> minimum would leave <strong>140</strong>. It would drop 106 known to be smaller and 730 of unknown size.",
+        "Private equity buyers disclosed a price in <strong>18%</strong> of deals, trade buyers in <strong>28%</strong>.",
+        "In business services and consumer it was <strong>17%</strong>. In real estate it was <strong>60%</strong>."
+      ],
+      "body": [
+        { "p": "Most deal lists begin with a number. Set the minimum at $200m, press enter, and the screen fills with transactions worth a Partner's attention. It feels like focus. It mostly selects for deals where somebody chose to publish the price." },
+        { "p": "StrategyAI recorded 1,212 transactions in Europe, the Middle East and Africa between 30 June and 28 December. Taken together, 61% have no disclosed value. Even that is flattering, because 236 of them are bond and share issues, where the amount is nearly always public. Take those out and 976 deals remain in which a company, a division or a stake changed hands. Of these, 722 have no published price: 74%." },
+        { "h2": "What a size filter actually does" },
+        { "p": "Apply the $200m minimum to those 976. It keeps 140. It removes 106 that are known to be smaller, which is what it was meant to do. It also removes 730 where there is no usable figure: the 722, and eight marked as disclosed without an amount we can use. For every deal it rejects on size, it rejects about seven because the size is unknown." },
+        { "p": "Some of the 730 will be small. Not all of them. Prices are more likely to be published when a listed company is involved or the deal is large enough to need explaining, which is why 66 of the 246 deals with a usable figure are worth $1bn or more. That is no guide to the rest. The missing group is best treated as unknown, not as small." },
+        { "chart": { "type": "bars", "title": "Where a price is published, and where it is not", "sub": "SHARE OF COMPANY DEALS WITH A DISCLOSED PRICE, 30 JUNE TO 28 DECEMBER 2026", "data": { "unit": "%", "rows": [
+          { "label": "Real estate (28 of 47)", "value": 60 },
+          { "label": "Healthcare (34 of 95)", "value": 36 },
+          { "label": "Energy & infrastructure (38 of 107)", "value": 36 },
+          { "label": "All sectors (254 of 976)", "value": 26 },
+          { "label": "TMT (42 of 178)", "value": 24 },
+          { "label": "Financial services (18 of 82)", "value": 22 },
+          { "label": "Industrials (28 of 153)", "value": 18, "hi": true },
+          { "label": "Consumer & retail (25 of 149)", "value": 17, "hi": true },
+          { "label": "Business services (15 of 89)", "value": 17, "hi": true }
+        ] }, "source": "Source: StrategyAI deal records, EMEA. Bond and share issues excluded." } },
+        { "h2": "The gaps fall where advisers work most" },
+        { "p": "The missing prices are not spread evenly. In real estate, 60% of deals have one. In business services and in consumer it is 17%, and in industrials 18%. These are sectors of private owners, founders and mid-sized groups, where a sale brings a great deal of practical work and very little publicity." },
+        { "p": "The type of buyer matters as well. Private equity funds disclosed a price in 38 of 217 deals, or 18%. Trade buyers did so in 198 of 698, or 28%. A Partner who covers funds and screens by value is missing about four in five of the purchases those funds make." },
+        { "p": "Carve-outs, where a parent sells part of itself, show the same thing: 28 of 130 have a price. These are among the most demanding deals to deliver, because the business being sold has to learn to run without its parent. The work depends on how tangled the two are, and the price tells you little about that." },
+        { "table": { "head": ["Group", "Company deals", "With a price", "Share"], "rows": [
+          ["Trade buyers", "698", "198", "28%"],
+          ["Private equity buyers", "217", "38", "18%"],
+          ["Carve-outs, all buyers", "130", "28", "22%"],
+          ["UK", "250", "80", "32%"],
+          ["Germany", "181", "25", "14%"],
+          ["Middle East", "37", "19", "51%"],
+          ["Africa", "40", "18", "45%"]
+        ], "source": "Source: StrategyAI deal records. Groups overlap. The Middle East and Africa counts are small." } },
+        { "h2": "Germany is the clearest case" },
+        { "p": "In the UK, 32% of deals had a published price. In Germany it was 14%, on 181 deals. Count only the deals with a price and the UK leads by 80 to 25, more than three to one. Count them all and it leads by 250 to 181. Much of the gap is disclosure. Germany has a large number of family-owned businesses, and they have little reason to announce what they were paid." },
+        { "pull": "A size filter does not find the big deals. It finds the ones where somebody published the price." },
+        { "h2": "What to screen on instead" },
+        { "callout": { "title": "Where the work forms", "items": [
+          "<strong>Deal type.</strong> A carve-out needs separation planning and temporary services from the seller, whatever it cost.",
+          "<strong>Owner.</strong> A fund's first purchase in a sector usually brings a value plan, and often more acquisitions.",
+          "<strong>Stage.</strong> A signed deal that has not closed still has room for first-day planning. A closed one needs integration.",
+          "<strong>Size of the business.</strong> Staff numbers, sites and turnover are often public when the price is not, and say more about the work."
+        ] } },
+        { "p": "The practical test takes ten minutes. Take the last deal list your team used and count how many entries have no price. If the answer is none, the list has been filtered before it reached you. Ask for the rest, sort them by deal type and owner, and find out the value later, in a conversation with someone who knows it." }
+      ],
+      "cta": "See the deals in your sectors, with or without a price."
+    },
+    {
+      "track": "signal",
+      "slug": "2026-12-31-signal-split-before-the-sale",
+      "title": "This sale is set to go ahead only if the business is split first",
+      "accent": "only if the business is split first",
+      "dek": "An infrastructure investor wants to buy a UK energy services group. The way through the merger review is to keep one business line apart. A decision is due by early February, and the split has to work in practice as well as on paper.",
+      "seo_title": "A UK energy sale that depends on a split",
+      "description": "A UK energy services group can be sold only if one business line is kept apart. The decision is due by early February 2027. Where the work forms.",
+      "keywords": ["merger remedy separation", "carve-out planning", "UK energy services M&A", "transitional services", "stand-alone readiness"],
+      "sectors": ["Energy & Infrastructure", "Private Equity"],
+      "region": "UK",
+      "method": "This is one live signal from StrategyAI's judged feed, described by sector and region only. The sequence is built from official public documents and press reports, and dates are given to part of the month. The proposal is out for comment and may change. Comments on the work involved are StrategyAI's reading, not statements by the group, the buyer or the regulator. StrategyAI does not name the group or the buyer here; members see the full record, the people and the route in.",
+      "photo": {
+        "url": "https://images.unsplash.com/photo-1473341304170-971dccb5ac1e",
+        "credit": "Matthew Henry",
+        "link": "https://unsplash.com/photos/photo-of-truss-towers-yETqkLnhsUI"
+      },
+      "cover": {
+        "headline": "Split first, then sell",
+        "accent": "Split first",
+        "sub": "A UK energy services group whose sale depends on keeping one business line apart.",
+        "alt": "Timeline: late October 2026, independent monitor in place; mid-December, consultation on the split opens; mid-January 2027, comments close; early February, decision due.",
+        "layout": "panel",
+        "visual": {
+          "type": "timeline",
+          "title": "The sequence",
+          "steps": [
+            { "when": "Late Oct 2026", "what": "Independent monitor in place" },
+            { "when": "Mid-Dec 2026", "what": "Consultation on split opens" },
+            { "when": "Mid-Jan 2027", "what": "Comments close" },
+            { "when": "Early Feb 2027", "what": "Decision due" }
+          ]
+        }
+      },
+      "tldr": [
+        "An <strong>infrastructure investor</strong> has agreed to buy a <strong>UK energy services group</strong>, subject to merger review.",
+        "The proposed answer to the regulator's concern is to <strong>keep one business line apart</strong> from what the buyer takes.",
+        "Comments close in <strong>mid-January</strong>, and a decision is due by <strong>early February 2027</strong>.",
+        "Shared <strong>contracts, IT and support staff</strong> have to be divided, so there is work on both sides of the line."
+      ],
+      "body": [
+        { "p": "Most separations begin with a seller deciding that a division no longer fits. This one begins with a regulator. An infrastructure investor has agreed to buy a UK energy services group, and the review of the deal raised a concern about competition. The proposed way through is to divide the group: the buyer takes its part, and one business line is kept apart." },
+        { "p": "That turns a purchase into a separation with a public timetable. The parties do not choose when it has to be ready, and the proposed remedy is open to public comment." },
+        { "timeline": { "title": "Four dates in just over three months", "sub": "IN ORDER", "steps": [
+          { "when": "Late October 2026", "what": "An independent monitor is in place", "note": "Someone from outside starts reporting while the review continues." },
+          { "when": "Mid-December 2026", "what": "Consultation on the split opens", "note": "The regulator publishes the proposed remedy and asks for views." },
+          { "when": "Mid-January 2027", "what": "Comments close", "note": "Customers, rivals and others have until then to say whether the split would work." },
+          { "when": "By early February 2027", "what": "Decision due", "note": "If the remedy is accepted, a revised sale agreement and the reorganisation itself follow." }
+        ], "source": "Source: StrategyAI judged signal, built from official documents and press reports. The group is not named." } },
+        { "h2": "Two businesses, some shared parts" },
+        { "p": "On paper the group is easier to divide than most. The regulator describes the two businesses as generally separate already, and does not see a serious risk in carrying out the split. That is worth saying plainly, because it means this is not a two-year programme with hundreds of people." },
+        { "p": "What remains is the part that usually causes trouble. The two sides share some contracts, IT, a data system and support staff. Each of those needs an answer to the same question: who has it on the first day, and what does the other side do instead? A shared contract may need the customer's or supplier's consent. A shared system has to be copied, replaced or lent for a period. A person who does half a job for each side can only go to one of them." },
+        { "pull": "A person who does half a job for each side can only go to one of them." },
+        { "h2": "The plan has a wider audience than usual" },
+        { "p": "In an ordinary carve-out, the buyer and the seller agree a plan and live with its gaps. Here a third party has to be satisfied that the separated business will compete properly by itself. Vague wording about services continuing for a reasonable period is unlikely to be enough. The more one side leans on the other after the deal, the weaker the case that they have been separated at all." },
+        { "p": "That changes how temporary support should be designed. In most deals, a long agreement for shared services is a comfort to the buyer. In this one, a short list with firm end dates is the better answer, and somebody has to work out what is realistic before promising it." },
+        { "table": { "head": ["Who", "The question they face", "What would help"], "rows": [
+          ["Group chief executive", "Can both parts run normally from the first day?", "One separation plan with named owners"],
+          ["Finance director", "What does each part cost by itself?", "Stand-alone accounts and a view of costs left behind"],
+          ["The buyer", "What exactly is being bought now?", "A fresh look at the value plan for the smaller perimeter"],
+          ["The business kept apart", "Who runs it, and with which systems?", "Management, IT and support in place before the link is cut"]
+        ], "source": "Source: StrategyAI reading of the sequence. These are our assessment, not statements by the parties." } },
+        { "h2": "What could change" },
+        { "p": "The remedy is still a proposal. The regulator may ask for changes once comments are in, or decide that a longer review is needed. Much of the outline has probably been written already, since the proposal could not have been published without it. We have not seen a consulting firm named in connection with the work, which does not mean there is none." },
+        { "h2": "What it means for advisers" },
+        { "callout": { "title": "Where the work forms", "items": [
+          "<strong>First-day readiness.</strong> Payroll, invoicing, customer service and safety cover for both parts, tested before the switch.",
+          "<strong>Shared services.</strong> What is lent, for how long, at what price, and how each side leaves the arrangement.",
+          "<strong>IT and data.</strong> Dividing a shared system without either side losing records or seeing the other's.",
+          "<strong>The business kept apart.</strong> Leadership, cost base and a plan of its own, for whoever ends up owning it."
+        ] } },
+        { "p": "The chief executive and finance director of the group are the first people to speak to, followed by the investor's deal team. The useful offer is narrow: a short, independent check of the separation plan before the decision, focused on the shared items. If the answer in February is yes, the time for planning is over and the parties will be carrying it out." },
+        { "p": "There is a habit worth forming here too. Merger reviews publish their timetables, and a proposed remedy is one of the few places where a future separation is described in public before it happens. Few Partners outside competition law read them. The ones who do can see the work coming with weeks to spare." }
+      ],
+      "cta": "See the separations forming in your sectors."
+    }
+  ]
+}
