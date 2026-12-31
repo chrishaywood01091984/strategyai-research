@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-31T09:36:18.934Z",
+ "updated": "2026-12-31T10:30:57.465Z",
  "articles": [
+  {
+   "slug": "2026-12-31-insight-healthcare-separations",
+   "date": "2026-12-31",
+   "track": "insight",
+   "trackLabel": "Insight",
+   "title": "Healthcare groups are separating businesses they used to run. The hard work starts after the deal is signed.",
+   "dek": "A third of the healthcare signals we judged worth a Partner's time in the last 30 days are businesses leaving a parent. Each one has to learn to run without it, and that takes longer than the announcement suggests.",
+   "sectors": [
+    "Healthcare",
+    "Private Equity"
+   ],
+   "region": "Europe",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1777269749032-d8d458ae594d?w=1400&q=80&auto=format&fit=crop",
+    "credit": "Tasha Kostyuk",
+    "link": "https://unsplash.com/photos/empty-hospital-corridor-with-benches-and-doors-Pk-KuizxQv8"
+   },
+   "readMin": 5,
+   "url": "https://strategyai.co.uk/research/2026-12-31-insight-healthcare-separations",
+   "share": "https://research.strategyai.co.uk/daily/2026-12-31-insight-healthcare-separations/",
+   "cover": "https://research.strategyai.co.uk/daily/2026-12-31-insight-healthcare-separations/cover.png"
+  },
   {
    "slug": "2026-12-31-market-three-year-wait",
    "date": "2026-12-31",
