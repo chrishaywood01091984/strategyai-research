@@ -1,11 +1,12 @@
 # The daily desk
 
-Four articles a day, Sunday to Thursday, on research.strategyai.co.uk (insight, market, intel, signal), each with a branded cover
+Four articles a day, Monday to Friday, on research.strategyai.co.uk (insight, market, intel, signal), each with a branded cover
 for LinkedIn, plus a monthly report that gathers them. Started 9 Dec 2026 on Chris's instruction; insight added 25 Dec 2026.
 
 ## How it runs
-1. 09:30 Sunday to Thursday, laptop routine `research-daily-articles`: picks the four topics, writes the four articles in
-   `daily/specs/YYYY-MM-DD.json`, commits and pushes to main. (If the laptop is asleep it runs when it wakes.)
+1. 03:00 UK, Monday to Friday, cloud scheduled task `Research: 4 daily articles (cloud)`: picks the four topics, writes the
+   four articles in `daily/specs/YYYY-MM-DD.json`, commits and pushes to main. The laptop routine `research-daily-articles`
+   (09:30, Monday to Friday) is the backup: it writes only if today's spec is not on main.
 2. Before 07:00 UK, Monday to Friday, GitHub Actions in strategyai-pipeline (`research_morning_email.yml`): emails Chris the newest four from
    `feed.json`, ready to post. It does not need the laptop.
 3. GitHub Actions `build-daily.yml` (on push of a spec): checks the spec, builds the pages, covers, archive, feed and
