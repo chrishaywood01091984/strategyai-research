@@ -207,7 +207,7 @@ ${section ? `<meta property="article:section" content="${esc(section)}">\n` : ''
 <script type="application/ld+json">${JSON.stringify(ld).replace(/</g, '\\u003c')}</script>
 <script>if(new URLSearchParams(location.search).has('embed')||window.self!==window.top){document.documentElement.classList.add('embed')}</script>
 <script>/*linkedin-landing: LinkedIn readers land on the website article; search engines and their readers stay on this page, or Google indexes the website's home title instead*/(function(){try{var p=new URLSearchParams(location.search);if(window.self===window.top&&/linkedin|lnkd\\.in/i.test(document.referrer)&&!p.has("embed")&&!p.has("raw")){var s=location.pathname.replace(/\\/+$/,"").split("/").pop();location.replace("${APP}"+(s&&s!=="daily"?"/"+s:"/daily"));}}catch(e){}})();</script>
-<link rel="stylesheet" href="/assets/style.css?v=11">
+<link rel="stylesheet" href="/assets/style.css?v=12">
 <link rel="stylesheet" href="/daily/daily.css?v=3">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Gloock&family=Hanken+Grotesk:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
 </head>`;
@@ -216,7 +216,7 @@ ${section ? `<meta property="article:section" content="${esc(section)}">\n` : ''
 const foot = () => `<script>if(window.self!==window.top)document.querySelectorAll('a[data-r]').forEach(function(a){a.href='${APP}/'+a.dataset.r})</script>
 <script src="/assets/config.js?v=8"></script>
 <script src="/assets/charts.js?v=10"></script>
-<script src="/assets/app.js?v=13"></script>
+<script src="/assets/app.js?v=14"></script>
 </body>
 </html>
 `;

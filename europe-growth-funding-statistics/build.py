@@ -106,7 +106,7 @@ def page(f, review=False):
 <meta property="og:image" content="{URL}cover.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="627"><meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">{json.dumps(ld)}</script>
 <script>if(new URLSearchParams(location.search).has('embed')||window.self!==window.top){{document.documentElement.classList.add('embed')}}</script>
-<link rel="stylesheet" href="/assets/style.css?v=11">
+<link rel="stylesheet" href="/assets/style.css?v=12">
 <link rel="stylesheet" href="/daily/daily.css?v=3">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Gloock&family=Hanken+Grotesk:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
 <style>.chartcard .src a{{color:inherit;text-decoration:underline}}.cite{{user-select:all;overflow-wrap:anywhere}}.hb{{margin:18px 0 6px}}.hb div{{display:flex;align-items:center;gap:12px;margin:12px 0;font-size:14px;color:#DCE4EE}}.hb span{{width:36px}}.hb i{{height:24px;border-radius:3px;background:#4d7fa0}}.hb i.on{{background:#C9B6F2}}.article .hb b{{font-weight:600;color:#fff}}</style>
@@ -134,7 +134,8 @@ def page(f, review=False):
 <p class="dl-method">Funding covers rounds raised by technology and growth companies in Europe. Debt and grants are left out. Capital counts only rounds with a disclosed amount: {t['dn']:,} of the {t['n']:,} in {y}. Private equity buyouts are not included. Figures were {read}{f", so {y} is not quite complete, and comparisons are with the whole of {p}" if part else ''}. They are refreshed each month, because recent months fill in as late deals are reported.</p>
 <div class="cta-band" style="margin-top:40px"><div><h2 style="margin:0 0 8px">See which companies are likely to need advice next.</h2><p>StrategyAI ranks them by sector, with the evidence, the people and the route in.</p></div><a class="btn btn-solid" target="_top" href="https://strategyai.co.uk/client-access" style="white-space:nowrap">Request access</a></div>
 </article>
-<script src="/assets/app.js?v=13"></script>
+<script src="/assets/config.js?v=8"></script>
+<script src="/assets/app.js?v=14"></script>
 </body>
 </html>
 '''

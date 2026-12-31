@@ -431,3 +431,28 @@ html.embed .a-rail{top:84px}
 .sa-top .b{display:flex;align-items:center;gap:12px}.sa-top img{width:36px;height:36px;border-radius:8px}
 .sa-top .g{background:#fff;color:#0F1B2D;border-radius:8px;padding:9px 14px;font-size:12.5px}
 @media print{.sa-top{display:none}}
+
+/* ---------- share button and comments, on every article page (Dec 2026) ---------- */
+.li-share{display:inline-flex;align-items:center;gap:9px;font-family:var(--body);font-size:12.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#fff!important;background:#0F1B2D;border-radius:8px;padding:11px 16px;text-decoration:none}
+.li-share svg{width:15px;height:15px}
+.li-share:hover{background:#7A5CA8}
+.share a.ok{color:#1D9E75;border-color:#1D9E75}
+.comments{margin-top:24px;font-family:var(--body);color:#0F1B2D}
+.comments .c-h{font-size:18px;font-weight:700;margin-bottom:10px}
+.comments p{font-size:15px;line-height:1.55;margin:4px 0 0}
+.c-item{border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin-bottom:10px;box-shadow:0 1px 0 #fff inset,0 3px 0 rgba(15,27,45,.06)}
+.c-item b{font-size:14px}.c-item span{font-size:12.5px;color:#5B6678;margin-left:8px}
+.c-item p{white-space:pre-line;overflow-wrap:anywhere}
+.comments .c-none,.comments .c-note{font-size:13px;color:#5B6678}
+.comments summary{display:inline-block;list-style:none;cursor:pointer;margin-top:10px;font-size:14px;font-weight:600;border:1px solid var(--line);border-radius:10px;padding:10px 16px;background:#fff;box-shadow:0 3px 0 rgba(15,27,45,.1)}
+.comments summary::-webkit-details-marker{display:none}
+.comments form{display:grid;gap:12px;max-width:560px;margin-top:14px}
+.comments label{display:grid;gap:5px;font-size:13px;font-weight:600}
+.comments input,.comments textarea{font:400 16px/1.45 var(--body);color:#0F1B2D;border:1px solid #C9CED8;border-radius:10px;padding:10px 12px;background:#fff;width:100%;box-sizing:border-box}
+.comments .c-hp{position:absolute;left:-9999px}
+.comments form button{justify-self:start;font:700 14px var(--body);color:#fff;background:#0F1B2D;border:0;border-radius:10px;padding:12px 20px;cursor:pointer;box-shadow:0 3px 0 rgba(15,27,45,.35)}
+.comments form button:disabled{opacity:.5}
+.comments :focus-visible{outline:2px solid #7A5CA8;outline-offset:2px}
+.comments .c-msg:empty{display:none}
+@media print{.comments,.engage{display:none!important}}
+.article a.li-share,.article a.li-share span{border-bottom:0!important;text-decoration:none!important}

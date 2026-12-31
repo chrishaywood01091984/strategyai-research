@@ -109,7 +109,7 @@ function shell({ url, title, accent, seo, desc, lead, chips, checked, published,
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">${JSON.stringify(all).replace(/</g, '\\u003c')}</script>
 <script>if(new URLSearchParams(location.search).has('embed')||window.self!==window.top){document.documentElement.classList.add('embed')}</script>
-<link rel="stylesheet" href="/assets/style.css?v=11">
+<link rel="stylesheet" href="/assets/style.css?v=12">
 <link rel="stylesheet" href="/lists/lists.css?v=4">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Gloock&family=Hanken+Grotesk:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
 </head>
@@ -128,7 +128,7 @@ ${body}
 </article>
 
 <script src="/assets/config.js?v=8"></script>
-<script src="/assets/app.js?v=13"></script>
+<script src="/assets/app.js?v=14"></script>
 </body>
 </html>
 `;
@@ -290,4 +290,4 @@ const swap = (f, open, close, body, before) => {
   out(f, i >= 0 && j > i ? s.slice(0, i) + b + s.slice(j + close.length) : s.replace(before, () => `${b}\n${before}`));
 };
 swap('sitemap.xml', '<!-- lists:start -->', '<!-- lists:end -->', urls.map(([u, d, now]) => `  <url><loc>${u}</loc><lastmod>${d}</lastmod><priority>${now ? '0.9' : '0.5'}</priority></url>`).join('\n'), '<!-- daily:start -->');
-swap('llms.txt', '## Company list and comparison', '<!-- lists:end -->', `- [Companies likely to need consultants, UK and Europe](${SITE}/${HUB}/): named companies, dated events, original sources, updated monthly\n${TOPICS.map((t) => `- [${t.card}](${SITE}/${t.slug}/): ${t.cols.join(', ').toLowerCase()} and the original announcement`).join('\n')}\n- [AI search and StrategyAI compared](${SITE}/${COMPARE}/): what each shows a consultant, with dated cases`, '## Sectors');
+swap('llms.txt', '## Company list and comparison', '<!-- lists:end -->', `- [Companies likely to need consultants, UK and Europe](${SITE}/${HUB}/): named companies, dated events, original sources, updated weekly\n${TOPICS.map((t) => `- [${t.card}](${SITE}/${t.slug}/): ${t.cols.join(', ').toLowerCase()} and the original announcement`).join('\n')}\n- [AI search and StrategyAI compared](${SITE}/${COMPARE}/): what each shows a consultant, with dated cases`, '## Sectors');

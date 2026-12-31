@@ -10,7 +10,7 @@
 - [Private equity](https://research.strategyai.co.uk/private-equity)
 
 ## Company list and comparison
-- [Companies likely to need consultants, UK and Europe](https://research.strategyai.co.uk/companies-needing-consultants/): named companies, dated events, original sources, updated monthly
+- [Companies likely to need consultants, UK and Europe](https://research.strategyai.co.uk/companies-needing-consultants/): named companies, dated events, original sources, updated weekly
 - [Strategic reviews and restructuring](https://research.strategyai.co.uk/strategic-reviews-and-restructuring/): status, what is affected and the original announcement
 - [Private equity deals and carve-outs](https://research.strategyai.co.uk/private-equity-acquisitions-and-carve-outs/): buyer and seller, stake, completion and the original announcement
 - [Profit warnings](https://research.strategyai.co.uk/profit-warnings/): guidance, cause given and the original announcement
