@@ -226,8 +226,8 @@ const foot = () => `<script>if(window.self!==window.top)document.querySelectorAl
 // "no company names" check on specs stays complete and the examples refresh when the list does.
 const listFile = fs.existsSync(path.join(ROOT, 'lists')) ? fs.readdirSync(path.join(ROOT, 'lists')).filter((f) => /^\d{4}-\d{2}\.json$/.test(f)).sort().pop() : null;
 const LIST = listFile ? JSON.parse(fs.readFileSync(path.join(ROOT, 'lists', listFile), 'utf8')) : null;
-function examples({ kinds, max = 4 }) {
-  const rows = LIST ? LIST.companies.filter((c) => !kinds || kinds.includes(c.kind)).sort((x, y) => y.date.localeCompare(x.date)).slice(0, max) : [];
+function examples({ kinds, exits, max = 4 }) {
+  const rows = LIST ? LIST.companies.filter((c) => (exits ? c.sponsorExit : !c.topicOnly && (!kinds || kinds.includes(c.kind)))).sort((x, y) => y.date.localeCompare(x.date)).slice(0, max) : [];
   if (!rows.length) return '';
   return `<h2>Current examples</h2>
   <div class="chartcard" style="padding-bottom:8px"><div class="tablewrap"><table class="ptable"><thead><tr><th>Company</th><th>Event</th><th>What happened</th></tr></thead><tbody>${rows.map((c) => `<tr><td><b>${esc(c.name)}</b></td><td>${esc(c.kind)}</td><td>${esc(c.event)} <a style="color:#C9B6F2" href="${esc(c.url)}" target="_blank" rel="noopener">${esc(c.source)}, ${fmtDate(c.date)}</a></td></tr>`).join('')}</tbody></table></div><div class="src">Original announcements, checked ${fmtDate(LIST.checked)}. The companies have not said they are looking for advisers.</div></div>

@@ -11,6 +11,10 @@
 
 ## Company list and comparison
 - [Companies likely to need consultants, UK and Europe](https://research.strategyai.co.uk/companies-needing-consultants/): named companies, dated events, original sources, updated monthly
+- [Strategic reviews and restructuring](https://research.strategyai.co.uk/strategic-reviews-and-restructuring/): status, what is affected and the original announcement
+- [Private equity deals and carve-outs](https://research.strategyai.co.uk/private-equity-acquisitions-and-carve-outs/): buyer and seller, stake, completion and the original announcement
+- [Profit warnings](https://research.strategyai.co.uk/profit-warnings/): guidance, cause given and the original announcement
+- [New CEOs and CFOs](https://research.strategyai.co.uk/leadership-changes/): role, starts, replacing and the original announcement
 - [AI search and StrategyAI compared](https://research.strategyai.co.uk/ai-search-and-strategyai/): what each shows a consultant, with dated cases
 <!-- lists:end -->
 ## Sectors

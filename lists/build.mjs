@@ -1,8 +1,9 @@
 #!/usr/bin/env node
 /*
- * Two public pages (Chris, 29 Dec 2026).
+ * The public company list, its four topic pages and the comparison page (Chris, 29 and 31 Dec 2026).
  *   lists/YYYY-MM.json -> /companies-needing-consultants/ (newest month; older months at <page>/YYYY-MM/). Public facts only:
  *     company, event, date, source. This repo is public, so the likely work, buyer and timing never go in the data file.
+ *     The same file feeds the four topic pages (TOPICS below).
  *   lists/cases.json   -> /ai-search-and-strategyai/ (what AI search does, what we do, and dated cases from our intake log).
  * Also the lists block in sitemap.xml and llms.txt.
  * Usage: node lists/build.mjs [--check]
@@ -19,6 +20,21 @@ const ROOT = path.resolve(HERE, '..');
 const SITE = 'https://research.strategyai.co.uk';
 const HUB = 'companies-needing-consultants';
 const COMPARE = 'ai-search-and-strategyai';
+// One page per question buyers ask AI search. `cols` are the extra table columns; each company's `cols` fills them in order.
+const TOPICS = [
+  { slug: 'strategic-reviews-and-restructuring', kinds: ['Review', 'Restructuring'], title: 'UK and European companies in strategic review or restructuring', accent: 'strategic review or restructuring', seo: 'Strategic reviews and restructuring', chip: 'Reviews', card: 'Strategic reviews and restructuring', cols: ['Status', 'What is affected'],
+    lead: (n) => `${n} companies that have recently started or finished a strategic review, or are restructuring. Each entry shows where the process stands and links to the original announcement.`,
+    note: 'A review does not always end in a sale. Companies often end one with no deal, sell only a part, or change their plan instead. That is why the status matters as much as the announcement.' },
+  { slug: 'private-equity-acquisitions-and-carve-outs', kinds: ['New owner', 'Separation'], title: 'UK and European private equity acquisitions and carve-outs', accent: 'acquisitions and carve-outs', seo: 'Private equity acquisitions and carve-outs', chip: 'Deals', card: 'Private equity deals and carve-outs', cols: ['Buyer and seller', 'Stake', 'Completion'],
+    lead: (n) => `${n} companies or divisions that are changing hands. Each entry shows the buyer, the seller, the stake and when the deal should complete.`,
+    note: 'In a carve-out, a business leaves its parent company. It usually has to replace shared services such as finance, IT and payroll, so the completion date is the one to watch.' },
+  { slug: 'profit-warnings', kinds: ['Lower guidance'], title: 'UK and European profit warnings', accent: 'profit warnings', seo: 'Profit warnings', chip: 'Profit warnings', card: 'Profit warnings', cols: ['Guidance', 'Cause given'],
+    lead: (n) => `${n} companies that have recently told investors results will be lower than expected. Each entry shows the guidance, the cause the company gave and the original announcement.`,
+    note: 'A profit warning tells investors that results will miss what the company or the market expected. The cause matters more than the size: weak demand, one bad contract and rising costs lead to different decisions.' },
+  { slug: 'leadership-changes', kinds: ['New leader'], title: 'New CEOs and CFOs at UK and European companies', accent: 'CEOs and CFOs', seo: 'New CEOs and CFOs', chip: 'Leadership', card: 'New CEOs and CFOs', cols: ['Role', 'Starts', 'Replacing'],
+    lead: (n) => `${n} companies with a new or outgoing chief executive or finance chief. Each entry shows the role, the start date and the original announcement.`,
+    note: 'The start date matters more than the announcement date. A new leader usually spends the first months reviewing the business before changing it.' },
+];
 const KINDS = ['New owner', 'Separation', 'Review', 'Restructuring', 'Lower guidance', 'New leader'];
 const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
 const monthName = (ym) => `${MONTHS[+ym.slice(5) - 1]} ${ym.slice(0, 4)}`;
@@ -39,7 +55,9 @@ for (const it of issues) {
     if (!KINDS.includes(c.kind)) problems.push(`${w}: unknown kind ${c.kind}`);
     for (const k of ['name', 'country', 'sector', 'date', 'event', 'note', 'source', 'url']) if (!c[k]) problems.push(`${w}: missing ${k}`);
     if (!/^https:\/\//.test(c.url || '') || /news\.google|consultancy\.uk|bebeez|marketscreener/.test(c.url || '')) problems.push(`${w}: the source must be the original announcement`);
-    for (const k of Object.keys(c)) if (!['name', 'country', 'sector', 'kind', 'date', 'event', 'note', 'source', 'url'].includes(k)) problems.push(`${w}: ${k} is not a public field`);
+    // sponsorExit: a private equity owner is selling (the exits guide shows these). topicOnly: shown on its topic page but not on the main list, which stays at about 12.
+    if (it === issues.at(-1) && c.cols?.length !== TOPICS.find((t) => t.kinds.includes(c.kind))?.cols.length) problems.push(`${w}: cols must match its topic page`);
+    for (const k of Object.keys(c)) if (!['name', 'country', 'sector', 'kind', 'date', 'event', 'note', 'source', 'url', 'cols', 'topicOnly', 'sponsorExit'].includes(k)) problems.push(`${w}: ${k} is not a public field`);
     const age = (Date.parse(it.checked) - Date.parse(c.date)) / 864e5;
     if (!(age >= 0 && age <= 60)) problems.push(`${w}: event is ${Math.round(age)} days old on the check date, 60 at most`);
     if (names.has(c.name)) problems.push(`${w}: listed twice`); names.add(c.name);
@@ -122,9 +140,16 @@ ${rows.map((r) => `      <tr>${r.map((c, i) => (i ? `<td>${c}</td>` : `<th scope
     </tbody></table></div>
     <p class="ls-est">${foot}</p></div>`;
 
+const topicLinks = (not) => TOPICS.filter((t) => t !== not).map((t) => [t.slug, t.card]);
+const company = (c) => `  <section class="ls-co" id="${slugId(c.name)}">
+    <h3>${esc(c.name)}</h3>
+    <p><b>${esc(c.event)}</b> ${esc(c.note)}</p>
+    <p class="ls-src">Source: ${link(c.url, c.source)}, ${day(c.date)}</p>
+  </section>`;
+
 function listPage(it) {
   const m = monthName(it.month); const old = it !== latest;
-  const rows = [...it.companies].sort((a, b) => b.date.localeCompare(a.date) || a.name.localeCompare(b.name));
+  const rows = it.companies.filter((c) => !c.topicOnly).sort((a, b) => b.date.localeCompare(a.date) || a.name.localeCompare(b.name));
   const url = `${SITE}/${HUB}/${old ? `${it.month}/` : ''}`;
   const title = `Companies likely to need consultants: UK and Europe, ${m}`;
   const names = rows.slice(0, 3).map((c) => c.name);
@@ -144,11 +169,7 @@ ${table(title, ['Company', 'Event', 'What happened', 'Source'], rows.map((c) => 
 
   <h2>Company by company</h2>
 <div class="ls-cos">
-${rows.map((c) => `  <section class="ls-co" id="${slugId(c.name)}">
-    <h3>${esc(c.name)}</h3>
-    <p><b>${esc(c.event)}</b> ${esc(c.note)}</p>
-    <p class="ls-src">Source: ${link(c.url, c.source)}, ${day(c.date)}</p>
-  </section>`).join('\n')}
+${rows.map(company).join('\n')}
 </div>
 
   <h2>How we choose</h2>
@@ -156,7 +177,37 @@ ${rows.map((c) => `  <section class="ls-co" id="${slugId(c.name)}">
   <p>Being listed says nothing about how well a company is run. If something is wrong, <a href="https://strategyai.co.uk/contact">tell us</a> and we will correct it.</p>
 
   <h2>Read next</h2>
-  ${ul([...past, ...GUIDES])}
+  ${ul([...topicLinks(), ...past, ...GUIDES])}
+` });
+}
+
+function topicPage(t) {
+  const it = latest; const m = monthName(it.month); const url = `${SITE}/${t.slug}/`;
+  const rows = it.companies.filter((c) => t.kinds.includes(c.kind)).sort((a, b) => b.date.localeCompare(a.date) || a.name.localeCompare(b.name));
+  const title = `${t.title}, ${m}`;
+  return shell({
+    url, title, accent: t.accent, seo: `${t.seo}, ${m}`, checked: it.checked, published: it.topicsPublished || it.published, chips: [t.chip, m, 'UK and Europe'],
+    desc: `${rows.length} companies, including ${rows[0].name} and ${rows[1].name}. ${t.cols.join(', ')} and original announcements, checked ${day(it.checked)}.`,
+    lead: t.lead(rows.length),
+    ld: [{ '@context': 'https://schema.org', '@type': 'ItemList', name: title, numberOfItems: rows.length, itemListElement: rows.map((c, i) => ({ '@type': 'ListItem', position: i + 1, name: c.name, url: `${url}#${slugId(c.name)}` })) }],
+    body: `
+  <h2>The companies</h2>
+${table(title, ['Company', ...t.cols, 'Source'], rows.map((c) => [`<a href="#${slugId(c.name)}">${esc(c.name)}</a><span>${esc(c.country)} · ${esc(c.sector)}</span>`, ...c.cols.map(esc), `${link(c.url, c.source)}<span>${day(c.date)}</span>`]), 'A listing means a public event. The company has not said it is looking for advisers.')}
+
+  <h2>What to look for</h2>
+  <p>${esc(t.note)}</p>
+  <p>These are public facts. For the companies we cover in the product, members also see the work that is likely to follow, who usually buys it, when, and who can introduce them. <a href="/${COMPARE}/">See how AI search and StrategyAI compare</a>.</p>
+
+  <h2>Company by company</h2>
+<div class="ls-cos">
+${rows.map(company).join('\n')}
+</div>
+
+  <h2>How we choose</h2>
+  <p>We open the original announcement from the company, the buyer or the regulatory news service, and leave out anything we could only find in press reports. This is a selection, not every case. If something is wrong, <a href="https://strategyai.co.uk/contact">tell us</a> and we will correct it.</p>
+
+  <h2>Read next</h2>
+  ${ul([[HUB, `Companies likely to need consultants, ${m}`], ...topicLinks(t), ...GUIDES.slice(0, 2)])}
 ` });
 }
 
@@ -230,6 +281,7 @@ for (const it of issues) {
   out(`${dir}/index.html`, listPage(it));
   urls.push([`${SITE}/${dir}/`, it.checked, it === latest]);
 }
+for (const t of TOPICS) { out(`${t.slug}/index.html`, topicPage(t)); urls.push([`${SITE}/${t.slug}/`, latest.checked, true]); }
 out(`${COMPARE}/index.html`, comparePage());
 urls.push([`${SITE}/${COMPARE}/`, cases.checked, true]);
 const swap = (f, open, close, body, before) => {
@@ -238,4 +290,4 @@ const swap = (f, open, close, body, before) => {
   out(f, i >= 0 && j > i ? s.slice(0, i) + b + s.slice(j + close.length) : s.replace(before, () => `${b}\n${before}`));
 };
 swap('sitemap.xml', '<!-- lists:start -->', '<!-- lists:end -->', urls.map(([u, d, now]) => `  <url><loc>${u}</loc><lastmod>${d}</lastmod><priority>${now ? '0.9' : '0.5'}</priority></url>`).join('\n'), '<!-- daily:start -->');
-swap('llms.txt', '## Company list and comparison', '<!-- lists:end -->', `- [Companies likely to need consultants, UK and Europe](${SITE}/${HUB}/): named companies, dated events, original sources, updated monthly\n- [AI search and StrategyAI compared](${SITE}/${COMPARE}/): what each shows a consultant, with dated cases`, '## Sectors');
+swap('llms.txt', '## Company list and comparison', '<!-- lists:end -->', `- [Companies likely to need consultants, UK and Europe](${SITE}/${HUB}/): named companies, dated events, original sources, updated monthly\n${TOPICS.map((t) => `- [${t.card}](${SITE}/${t.slug}/): ${t.cols.join(', ').toLowerCase()} and the original announcement`).join('\n')}\n- [AI search and StrategyAI compared](${SITE}/${COMPARE}/): what each shows a consultant, with dated cases`, '## Sectors');

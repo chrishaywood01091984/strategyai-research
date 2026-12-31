@@ -1,7 +1,7 @@
 {
  "month": "2027-01",
  "published": "2026-12-29",
- "checked": "2026-12-29",
+ "checked": "2026-12-31",
  "companies": [
   {
    "name": "W1M",
@@ -12,7 +12,13 @@
    "event": "Aquiline agreed to make a majority investment.",
    "note": "Aquiline is buying a majority stake from Lovell Minnick Partners. W1M keeps its name, chief executive and leadership team. The deal needs regulatory approval and is expected to complete in 2027.",
    "source": "Aquiline announcement",
-   "url": "https://aquiline.com/news/aquiline-to-invest-in-w1m/"
+   "url": "https://aquiline.com/news/aquiline-to-invest-in-w1m/",
+   "cols": [
+    "Aquiline, from Lovell Minnick Partners",
+    "Majority",
+    "2027"
+   ],
+   "sponsorExit": true
   },
   {
    "name": "Damovo",
@@ -23,7 +29,12 @@
    "event": "Sullivan Street Partners announced it has acquired the company.",
    "note": "Sullivan Street bought Damovo alongside the management team. The deal completed on 25 November and was announced on 21 December. The new owner plans to invest in professional and managed services.",
    "source": "Damovo announcement",
-   "url": "https://www.damovo.com/newsroom/sullivan-street-acquires-damovo-to-advance-data-sovereign-mission-critical-communications/"
+   "url": "https://www.damovo.com/newsroom/sullivan-street-acquires-damovo-to-advance-data-sovereign-mission-critical-communications/",
+   "cols": [
+    "Sullivan Street Partners, with management; seller not stated",
+    "Not stated",
+    "Completed 25 November 2026"
+   ]
   },
   {
    "name": "HOMMEL ETAMIC",
@@ -34,7 +45,12 @@
    "event": "Jenoptik agreed to sell the business to Hypax.",
    "note": "Jenoptik is selling the HOMMEL ETAMIC group to Hypax and will report it as a discontinued operation. Customary conditions apply and completion is expected in mid-2027.",
    "source": "Jenoptik announcement",
-   "url": "https://www.jenoptik.com/investors/news-and-adhoc-releases/2026/12/23/agreement-to-sell-hommel-etamic"
+   "url": "https://www.jenoptik.com/investors/news-and-adhoc-releases/2026/12/23/agreement-to-sell-hommel-etamic",
+   "cols": [
+    "Hypax, from Jenoptik",
+    "Whole business",
+    "Mid-2027"
+   ]
   },
   {
    "name": "Advanced Polymer Technologies",
@@ -45,7 +61,12 @@
    "event": "Pacific Avenue Capital Partners agreed to buy the business from Ingevity.",
    "note": "The caprolactone business is based in Warrington. About 160 employees will transfer, and it will run as a standalone company. The buyer plans commercial investment and add-on acquisitions. Completion is expected in the first half of 2027.",
    "source": "Ingevity announcement (SEC filing)",
-   "url": "https://www.sec.gov/Archives/edgar/data/0001653477/000114036126048221/ef20087803_ex99-1.htm"
+   "url": "https://www.sec.gov/Archives/edgar/data/0001653477/000114036126048221/ef20087803_ex99-1.htm",
+   "cols": [
+    "Pacific Avenue Capital Partners, from Ingevity",
+    "Whole business",
+    "First half of 2027"
+   ]
   },
   {
    "name": "Stockmeier Chemicals Distribution",
@@ -56,7 +77,12 @@
    "event": "Triton agreed to buy the division from Stockmeier Group.",
    "note": "The family-owned group is selling its distribution division and keeping manufacturing. Triton plans to invest in the network and digital tools and to make further acquisitions. The deal needs regulatory approval and is expected to complete in the second quarter of 2027.",
    "source": "Triton announcement",
-   "url": "https://www.triton-partners.com/news/triton-partners-to-acquire-stockmeier-groups-chemical-distribution-business"
+   "url": "https://www.triton-partners.com/news/triton-partners-to-acquire-stockmeier-groups-chemical-distribution-business",
+   "cols": [
+    "Triton, from Stockmeier Group",
+    "Whole division",
+    "Second quarter of 2027"
+   ]
   },
   {
    "name": "Future",
@@ -67,7 +93,12 @@
    "event": "Agreed to sell its B2B division to Stagwell for $74.0m.",
    "note": "Future B2B had revenue of £52.5m, 7% of the group. The price is paid in stages over 12 months after completion, which is expected in January 2027.",
    "source": "Future announcement",
-   "url": "https://futureplc.com/wp-content/uploads/2026/12/2026.12.03-Sale-of-B2B-FINAL-.pdf"
+   "url": "https://futureplc.com/wp-content/uploads/2026/12/2026.12.03-Sale-of-B2B-FINAL-.pdf",
+   "cols": [
+    "Stagwell, from Future",
+    "B2B division only",
+    "January 2027"
+   ]
   },
   {
    "name": "Midsona",
@@ -78,7 +109,11 @@
    "event": "Started a strategic review of its North and South divisions.",
    "note": "The review covers all or parts of both divisions and may lead to a separation from the group. Midsona is also reviewing its financial targets. It expects to finish by the end of 2027.",
    "source": "Midsona announcement",
-   "url": "https://mfn.se/a/midsona/midsona-initiates-strategic-review-of-division-north-and-division-south-and-reviews-financial-targets"
+   "url": "https://mfn.se/a/midsona/midsona-initiates-strategic-review-of-division-north-and-division-south-and-reviews-financial-targets",
+   "cols": [
+    "Launched",
+    "Divisions North and South"
+   ]
   },
   {
    "name": "Nexity",
@@ -89,7 +124,11 @@
    "event": "Proposed to cut 475 posts and save up to €60m a year from 2028.",
    "note": "Consultation with employee representatives starts on 5 January 2027 and is due to last four months. The plan also needs approval from the French labour administration.",
    "source": "Nexity announcement",
-   "url": "https://pressroom.nexity.fr/actualites/nexity-engage-un-nouveau-plan-d-adaptation-a-un-marche-descendu-a-son-plus-bas-historique-f22a2-6731a.html"
+   "url": "https://pressroom.nexity.fr/actualites/nexity-engage-un-nouveau-plan-d-adaptation-a-un-marche-descendu-a-son-plus-bas-historique-f22a2-6731a.html",
+   "cols": [
+    "Consultation starts 5 January 2027",
+    "475 posts"
+   ]
   },
   {
    "name": "Wanzl",
@@ -100,7 +139,12 @@
    "event": "Its chief executive will step down at the end of January 2027.",
    "note": "Peter Allaart leaves at the end of January, and no successor has been named. Udo Zimmer joins as interim chief transformation officer on 1 January 2027. The company says it is carrying out a strategic realignment.",
    "source": "Wanzl announcement",
-   "url": "https://www.wanzl.com/en_DE/company/press-and-news/wanzl-announces-changes-to-its-executive-management~n8404"
+   "url": "https://www.wanzl.com/en_DE/company/press-and-news/wanzl-announces-changes-to-its-executive-management~n8404",
+   "cols": [
+    "Chief executive",
+    "Leaves end of January 2027",
+    "Successor not named"
+   ]
   },
   {
    "name": "DOUGLAS Group",
@@ -111,7 +155,12 @@
    "event": "Published its first full-year results under a new chief executive.",
    "note": "Jean-Marc Bellaiche took over on 1 November 2026. With the results, the group said it will present a strategy update in the second quarter of 2027.",
    "source": "DOUGLAS Group results",
-   "url": "https://douglas.group/en/newsroom/press-releases/q4-fy-2025-26"
+   "url": "https://douglas.group/en/newsroom/press-releases/q4-fy-2025-26",
+   "cols": [
+    "Chief executive",
+    "Started 1 November 2026",
+    "Not stated"
+   ]
   },
   {
    "name": "Warpaint London",
@@ -122,7 +171,11 @@
    "event": "Said 2026 sales and profit will be below its earlier expectations.",
    "note": "The improvement in the second half was smaller than the board expected. Warpaint now expects revenue of about £97m and adjusted EBITDA of about £18m. Full-year results are due in April 2027.",
    "source": "Warpaint announcement",
-   "url": "https://markets.ft.markitdigital.com/data/announce/detail?dockey=1323-6423762-1PD30KKCS0M5BLA7KNR3JN1F6B"
+   "url": "https://markets.ft.markitdigital.com/data/announce/detail?dockey=1323-6423762-1PD30KKCS0M5BLA7KNR3JN1F6B",
+   "cols": [
+    "Adjusted EBITDA about £18m, market expected £22.4m to £24.0m",
+    "Weaker second half than expected"
+   ]
   },
   {
    "name": "WashTec",
@@ -133,7 +186,492 @@
    "event": "Lowered its 2026 guidance and started an efficiency programme.",
    "note": "WashTec now expects low single-digit revenue growth and an operating margin of 7% to 8%, down from 8% to 9%. The programme starts in January 2027 and covers efficiency and fixed costs. WashTec says external restructuring specialists will support it.",
    "source": "WashTec announcement",
-   "url": "https://www.eqs-news.com/news/corporate/washtec-revises-its-2026-outlook-and-accelerates-its-operational-efficiency-program/481f1e9f-0e23-4dc2-928b-48ea217cb519_en"
+   "url": "https://www.eqs-news.com/news/corporate/washtec-revises-its-2026-outlook-and-accelerates-its-operational-efficiency-program/481f1e9f-0e23-4dc2-928b-48ea217cb519_en",
+   "cols": [
+    "Operating margin 7% to 8%, was 8% to 9%",
+    "Weaker consumer spending and drought limits"
+   ]
+  },
+  {
+   "name": "Mind Gym",
+   "country": "UK",
+   "sector": "Training and consultancy",
+   "kind": "Review",
+   "date": "2026-12-09",
+   "event": "Ended its strategic review without a sale.",
+   "note": "The board turned down the proposals it received. It is now looking at other options, including raising new equity.",
+   "source": "Mind Gym announcement",
+   "url": "https://www.investegate.co.uk/announcement/rns/mind-gym--mind/conclusion-of-strategic-review-/9915429",
+   "cols": [
+    "Concluded, no sale",
+    "Whole company"
+   ],
+   "topicOnly": true
+  },
+  {
+   "name": "Team Internet Group",
+   "country": "UK",
+   "sector": "Internet services",
+   "kind": "Review",
+   "date": "2026-12-15",
+   "event": "Agreed a conditional sale of its domains business for $200m after a strategic review.",
+   "note": "The buyer is owned by funds linked to General Atlantic Credit and Kestrel Partners. The group will keep its e-commerce discovery business.",
+   "source": "Team Internet announcement",
+   "url": "https://www.investegate.co.uk/announcement/rns/team-internet-group-plc--tig/proposed-sale-of-domains-business/9925291",
+   "cols": [
+    "Buyer named",
+    "Domains, identity and software"
+   ],
+   "topicOnly": true
+  },
+  {
+   "name": "Quadrise",
+   "country": "UK",
+   "sector": "Lower-emission fuels",
+   "kind": "Review",
+   "date": "2026-12-17",
+   "event": "Appointed a lead adviser for its strategic review.",
+   "note": "The review was announced on 26 October 2026 and looks at potential partners. The company is not inviting takeover offers. It expects to update shareholders in the first quarter of 2027.",
+   "source": "Quadrise announcement",
+   "url": "https://www.investegate.co.uk/announcement/rns/quadrise--qed/strategic-review-appointment-of-lead-advisor/9930247",
+   "cols": [
+    "Under way, adviser appointed",
+    "Partnerships for its fuels"
+   ],
+   "topicOnly": true
+  },
+  {
+   "name": "Stillfront",
+   "country": "Sweden",
+   "sector": "Mobile games",
+   "kind": "Review",
+   "date": "2026-12-09",
+   "event": "Agreed to sell its North American games for $30m and ended its strategic review.",
+   "note": "The buyer is DECA Games. Stillfront will close its operations in North America.",
+   "source": "Stillfront announcement",
+   "url": "https://www.stillfront.com/en/stillfront-divests-its-north-american-games-and-concludes-the-strategic-review/",
+   "cols": [
+    "Concluded, part sold",
+    "North American games"
+   ],
+   "topicOnly": true
+  },
+  {
+   "name": "Legal & General",
+   "country": "UK",
+   "sector": "Insurance and investments",
+   "kind": "Restructuring",
+   "date": "2026-11-16",
+   "event": "Said a staff redundancy exercise is under way.",
+   "note": "The exercise began in September. Wider changes to the organisation are expected to remove around 1,000 roles by the middle of 2027.",
+   "source": "Legal & General update",
+   "url": "https://group.legalandgeneral.com/asset/4ac34d/globalassets/group/reporting-hub/results/2026/q3-2026-trading-update/positive-q3-momentum-remain-on-track-to-meet-or-exceed-our-strategic-targets.pdf/",
+   "cols": [
+    "Under way",
+    "Around 1,000 roles"
+   ],
+   "topicOnly": true
+  },
+  {
+   "name": "Volkswagen Group",
+   "country": "Germany",
+   "sector": "Car manufacturing",
+   "kind": "Restructuring",
+   "date": "2026-12-08",
+   "event": "Said it will speed up job reductions through severance and partial retirement.",
+   "note": "The programmes are aimed at around 15,000 employees, mainly in indirect areas in Germany. The company expects restructuring costs of around €3.5bn.",
+   "source": "Volkswagen announcement",
+   "url": "https://www.volkswagen-group.com/en/press-releases/volkswagen-group-accelerates-implementation-of-future-plan-and-raises-forecast-for-2026-20906",
+   "cols": [
+    "Under way",
+    "Around 15,000 employees"
+   ],
+   "topicOnly": true
+  },
+  {
+   "name": "BayWa",
+   "country": "Germany",
+   "sector": "Agriculture and energy",
+   "kind": "Restructuring",
+   "date": "2026-12-22",
+   "event": "Said the restructuring plan for its subsidiary Kronos EKS was adopted in German court proceedings.",
+   "note": "Partners holding more than 97% of the affected liabilities had signed the amended restructuring agreement. BayWa expects to close by the end of January 2027.",
+   "source": "BayWa announcement",
+   "url": "https://www.eqs-news.com/news/ad-hoc/baywa-ag-restructuring-plan-adopted-in-starug-proceedings-of-kronos-eks-ag-approval-for-amended-restructuring-agreement-already-exceeds-97-closing-expected-by-the-end-of-january-2027/5a54d35e-c77d-4e04-9604-d679020e0c58_en",
+   "cols": [
+    "Under way, close due January 2027",
+    "Financial liabilities"
+   ],
+   "topicOnly": true
+  },
+  {
+   "name": "Vistry Group",
+   "country": "UK",
+   "sector": "Housebuilding",
+   "kind": "Lower guidance",
+   "date": "2026-11-30",
+   "event": "Said its 2026 loss will be larger than it had guided.",
+   "note": "Vistry said the housing market had weakened substantially. It plans to raise about £500m of new equity.",
+   "source": "Vistry announcement",
+   "url": "https://www.investegate.co.uk/announcement/rns/vistry-group--vty/capital-structure-funding-and-trading-update/9898536",
+   "cols": [
+    "Pre-tax loss above £345m, was £345m",
+    "Weaker housing market"
+   ],
+   "topicOnly": true
+  },
+  {
+   "name": "Berkeley Group",
+   "country": "UK",
+   "sector": "Housebuilding",
+   "kind": "Lower guidance",
+   "date": "2026-12-02",
+   "event": "Lowered its profit target for the 2027 financial year.",
+   "note": "Berkeley said conditions had weakened since the summer. Underlying sales reservations so far this financial year were about 15% lower than a year earlier.",
+   "source": "Berkeley announcement",
+   "url": "https://www.investegate.co.uk/announcement/rns/berkeley-group-holdings-the---bkg/trading-statement/9903747",
+   "cols": [
+    "Pre-tax profit about £265m, was about £450m",
+    "Weaker demand"
+   ],
+   "topicOnly": true
+  },
+  {
+   "name": "Johnson Service Group",
+   "country": "UK",
+   "sector": "Textile services",
+   "kind": "Lower guidance",
+   "date": "2026-12-02",
+   "event": "Said 2027 profit will be below market expectations.",
+   "note": "The company is consulting on the possible closure of two sites.",
+   "source": "Johnson Service announcement",
+   "url": "https://www.investegate.co.uk/announcement/rns/johnson-service-group--jsg/trading-update-and-fy27-outlook/9903759",
+   "cols": [
+    "2027 adjusted operating profit about 10% below market expectations",
+    "Lower volumes and rising costs"
+   ],
+   "topicOnly": true
+  },
+  {
+   "name": "Henry Boot",
+   "country": "UK",
+   "sector": "Property development",
+   "kind": "Lower guidance",
+   "date": "2026-11-25",
+   "event": "Said 2026 results will be significantly below market expectations.",
+   "note": "The board will not recommend a final dividend for 2026.",
+   "source": "Henry Boot announcement",
+   "url": "https://www.investegate.co.uk/announcement/rns/henry-boot--boot/trading-statement/9892152",
+   "cols": [
+    "Underlying pre-tax loss of up to £10m, market expected a £9.4m profit",
+    "Land and property sales moved to 2027"
+   ],
+   "topicOnly": true
+  },
+  {
+   "name": "Venture Life",
+   "country": "UK",
+   "sector": "Consumer healthcare",
+   "kind": "Lower guidance",
+   "date": "2026-12-21",
+   "event": "Cut its expectations for the year to May 2027.",
+   "note": "First-half adjusted EBITDA is expected to be about £1.9m, down from £2.4m. A US regulator's warning letter led to some products being taken off sale for a time.",
+   "source": "Venture Life announcement",
+   "url": "https://www.investegate.co.uk/announcement/rns/venture-life-group--vlg/replacement-trading-update-and-directorate-change/9936816",
+   "cols": [
+    "Adjusted EBITDA of at least £8.0m, earlier figure not given",
+    "Weaker sales and a US regulator's letter"
+   ],
+   "topicOnly": true
+  },
+  {
+   "name": "PVA TePla",
+   "country": "Germany",
+   "sector": "Industrial equipment",
+   "kind": "Lower guidance",
+   "date": "2026-12-21",
+   "event": "Said 2026 EBITDA will be below its guidance.",
+   "note": "Revenue is expected at the lower end of the €255m to €275m range.",
+   "source": "PVA TePla announcement",
+   "url": "https://www.pvatepla.com/corporate/investorrelations/financial-news/adhoc-pva-tepla-expects-ebitda-for-2026-to-fall-short-of-guidance-order-intake-significantly-above-market-expectations/",
+   "cols": [
+    "EBITDA €20m to €23m, was at least €26m",
+    "Delayed projects and higher overheads"
+   ],
+   "topicOnly": true
+  },
+  {
+   "name": "Dürr",
+   "country": "Germany",
+   "sector": "Industrial machinery",
+   "kind": "Lower guidance",
+   "date": "2026-12-08",
+   "event": "Lowered its 2026 margin and order forecasts.",
+   "note": "The sales forecast did not change. Orders are now expected at €3.4bn to €3.9bn, down from €3.8bn to €4.2bn.",
+   "source": "Dürr announcement",
+   "url": "https://www.durr-group.com/en/media/news/adhoc-detail/view/duerr-aktiengesellschaft-2026-ebit-margin-and-order-intake-forecast-lowered-mid-term-targets-for-2030-adjusted-144203",
+   "cols": [
+    "Operating margin 4.0% to 5.0%, was 5.0% to 6.5%",
+    "Extra costs in its automation business"
+   ],
+   "topicOnly": true
+  },
+  {
+   "name": "Melrose Industries",
+   "country": "UK",
+   "sector": "Aerospace",
+   "kind": "New owner",
+   "date": "2026-12-09",
+   "event": "Advent and Bain Capital confirmed a possible cash offer for the company.",
+   "note": "The board said it would be minded to recommend the proposal if a firm offer follows. The investors have until 6 January 2027 to make one or walk away.",
+   "source": "Advent and Bain Capital announcement",
+   "url": "https://www.adventinternational.com/wp-content/uploads/Melrose-Industries-plc-Possible-Offer-Response-Announcement.pdf",
+   "cols": [
+    "Advent and Bain Capital, from public shareholders",
+    "Whole company, possible offer",
+    "Firm offer due by 6 January 2027"
+   ],
+   "topicOnly": true
+  },
+  {
+   "name": "LCP",
+   "country": "UK",
+   "sector": "Actuarial and advisory",
+   "kind": "New owner",
+   "date": "2026-12-17",
+   "event": "Inflexion agreed to buy the minority stake held by Charterhouse.",
+   "note": "LCP's partners keep the majority. The deal values the firm at more than £1bn and needs regulatory approval.",
+   "source": "LCP announcement",
+   "url": "https://www.lcp.com/en/media-centre/press-releases/lcp-welcomes-back-inflexion-as-minority-investor-providing-successful-exit-for-charterhouse",
+   "cols": [
+    "Inflexion, from Charterhouse",
+    "Minority",
+    "2027"
+   ],
+   "topicOnly": true,
+   "sponsorExit": true
+  },
+  {
+   "name": "System C",
+   "country": "UK",
+   "sector": "Healthcare software",
+   "kind": "New owner",
+   "date": "2026-12-29",
+   "event": "Carlyle agreed to invest alongside CVC.",
+   "note": "CVC stays the majority shareholder. The deal needs regulatory clearance.",
+   "source": "CVC announcement",
+   "url": "https://www.cvc.com/media/news/2026/system-c-welcomes-carlyle-as-an-investor-to-support-its-next-phase-of-growth",
+   "cols": [
+    "Carlyle, joining CVC",
+    "Minority",
+    "Not stated"
+   ],
+   "topicOnly": true
+  },
+  {
+   "name": "Secomea",
+   "country": "Denmark",
+   "sector": "Industrial cybersecurity",
+   "kind": "New owner",
+   "date": "2026-12-22",
+   "event": "Eurazeo agreed to take a majority stake.",
+   "note": "Secomea provides secure remote access to industrial equipment.",
+   "source": "Eurazeo announcement",
+   "url": "https://www.eurazeo.com/en/news/eurazeo-invests-in-secomea-a-global-leader-of-secure-remote-access-solutions-for-industrial-equipment",
+   "cols": [
+    "Eurazeo, seller not stated",
+    "Majority",
+    "Not stated"
+   ],
+   "topicOnly": true
+  },
+  {
+   "name": "Efor",
+   "country": "France",
+   "sector": "Life sciences services",
+   "kind": "New owner",
+   "date": "2026-12-09",
+   "event": "PAI Partners agreed to invest alongside the founder and managers.",
+   "note": "The founder and management team keep a majority stake. Efor has about 3,200 employees.",
+   "source": "PAI Partners announcement",
+   "url": "https://www.paipartners.com/mediaitem/pai-partners-forms-strategic-partnership-with-efor-to-accelerate-its-global-growth/",
+   "cols": [
+    "PAI Partners, seller not stated",
+    "Minority",
+    "Not stated"
+   ],
+   "topicOnly": true
+  },
+  {
+   "name": "Founda Health",
+   "country": "Netherlands",
+   "sector": "Healthcare software",
+   "kind": "New owner",
+   "date": "2026-12-07",
+   "event": "EMH Partners bought a majority stake.",
+   "note": "Founda Health bought Firely, a healthcare data software business, at the same time.",
+   "source": "EMH Partners announcement",
+   "url": "https://emh.com/news/emh-partners-invests-in-founda-health-and-backs-the-acquisition-of-firely-to-build-a-european-leader-in-healthcare-interoperability/",
+   "cols": [
+    "EMH Partners, seller not stated",
+    "Majority",
+    "Not stated"
+   ],
+   "topicOnly": true
+  },
+  {
+   "name": "simpleclub",
+   "country": "Germany",
+   "sector": "Training software",
+   "kind": "New owner",
+   "date": "2026-12-17",
+   "event": "Mayfair Equity Partners became the majority shareholder.",
+   "note": "Mayfair is also putting in €10m to fund growth. The founders remain shareholders.",
+   "source": "Mayfair announcement",
+   "url": "https://www.mayfairequity.com/news/simpleclub-welcomes-growth-capital-from-mayfair-equity-partners-to-invest-in-ai-and-accelerate-in-germany-and-the-us/",
+   "cols": [
+    "Mayfair Equity Partners, seller not stated",
+    "Majority",
+    "Not stated"
+   ],
+   "topicOnly": true
+  },
+  {
+   "name": "CVS Group",
+   "country": "UK",
+   "sector": "Veterinary services",
+   "kind": "New leader",
+   "date": "2026-12-07",
+   "event": "Appointed a new chief executive.",
+   "note": "The new chief executive is expected to join in the second quarter of 2027.",
+   "source": "CVS Group announcement",
+   "url": "https://www.investegate.co.uk/announcement/rns/cvs-group--cvsg/ceo-succession-/9910931",
+   "cols": [
+    "Chief executive",
+    "Second quarter of 2027",
+    "Retiring chief executive"
+   ],
+   "topicOnly": true
+  },
+  {
+   "name": "Goodwin",
+   "country": "UK",
+   "sector": "Engineering",
+   "kind": "New leader",
+   "date": "2026-12-08",
+   "event": "Appointed a new chief executive.",
+   "note": "The appointment comes as the group proposes to sell a substantial part of its mechanical engineering division.",
+   "source": "Goodwin announcement",
+   "url": "https://www.investegate.co.uk/announcement/rns/goodwin-plc--gdwn/appointment-of-chief-executive-officer/9913242",
+   "cols": [
+    "Chief executive",
+    "4 January 2027",
+    "Not stated"
+   ],
+   "topicOnly": true
+  },
+  {
+   "name": "Princes Group",
+   "country": "UK",
+   "sector": "Food and drink",
+   "kind": "New leader",
+   "date": "2026-12-09",
+   "event": "Made its interim chief executive permanent.",
+   "note": "The new chief executive had held the role on an interim basis since 1 July 2026.",
+   "source": "Princes Group announcement",
+   "url": "https://www.investegate.co.uk/announcement/rns/princes-group-plc--prn/appointment-of-ceo/9915494",
+   "cols": [
+    "Chief executive",
+    "1 January 2027",
+    "Interim, now permanent"
+   ],
+   "topicOnly": true
+  },
+  {
+   "name": "Secure Trust Bank",
+   "country": "UK",
+   "sector": "Banking",
+   "kind": "New leader",
+   "date": "2026-12-11",
+   "event": "Appointed an internal candidate as finance chief.",
+   "note": "The appointment needs regulatory approval. The current finance chief retires on 31 May 2027.",
+   "source": "Secure Trust Bank announcement",
+   "url": "https://www.investegate.co.uk/announcement/rns/secure-trust-bank--stb/cfo-succession/9920481",
+   "cols": [
+    "Finance chief",
+    "After regulatory approval",
+    "Retiring finance chief"
+   ],
+   "topicOnly": true
+  },
+  {
+   "name": "WPP",
+   "country": "UK",
+   "sector": "Advertising",
+   "kind": "New leader",
+   "date": "2026-12-22",
+   "event": "Appointed a new finance chief.",
+   "note": "The current finance chief stays until the new one joins.",
+   "source": "WPP announcement",
+   "url": "https://www.investegate.co.uk/announcement/rns/wpp--wpp/chief-financial-officer-appointment-/9937582",
+   "cols": [
+    "Finance chief",
+    "First half of 2027",
+    "Finance chief leaving for another company"
+   ],
+   "topicOnly": true
+  },
+  {
+   "name": "Gerresheimer",
+   "country": "Germany",
+   "sector": "Pharma packaging",
+   "kind": "New leader",
+   "date": "2026-12-01",
+   "event": "Appointed a new chief executive.",
+   "note": "The company had been run under interim leadership.",
+   "source": "Gerresheimer announcement",
+   "url": "https://www.gerresheimer.com/en/customer/company/news/detail/gerresheimer-appoints-dr-michael-quirmbach-as-chief-executive-officer",
+   "cols": [
+    "Chief executive",
+    "1 January 2027",
+    "Interim leadership"
+   ],
+   "topicOnly": true
+  },
+  {
+   "name": "Vonovia",
+   "country": "Germany",
+   "sector": "Residential property",
+   "kind": "New leader",
+   "date": "2026-12-10",
+   "event": "Appointed a new finance chief.",
+   "note": "The new finance chief joins the board on 1 April 2027 and takes over finance on 3 June.",
+   "source": "Vonovia announcement",
+   "url": "https://www.vonovia.com/presse/pressemitteilungen/2026/aufsichtsrat-von-vonovia-ernennt-dr.-christian-leifeld-zum-finanzvorstand",
+   "cols": [
+    "Finance chief",
+    "3 June 2027",
+    "Finance chief leaving at the end of 2027"
+   ],
+   "topicOnly": true
+  },
+  {
+   "name": "Relais Group",
+   "country": "Finland",
+   "sector": "Vehicle aftermarket",
+   "kind": "New leader",
+   "date": "2026-12-29",
+   "event": "Appointed the head of one of its business areas as chief executive.",
+   "note": "The group employs about 1,700 people in eight countries.",
+   "source": "Relais Group announcement",
+   "url": "https://news.cision.com/relais-group-oyj/r/inside-information--jan-popov-appointed-as-the-ceo-of-relais-group,c4441591",
+   "cols": [
+    "Chief executive",
+    "30 December 2026",
+    "Chief executive who resigned"
+   ],
+   "topicOnly": true
   }
- ]
+ ],
+ "topicsPublished": "2026-12-31"
 }
