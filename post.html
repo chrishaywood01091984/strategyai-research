@@ -9,7 +9,7 @@
 <meta property="og:site_name" content="StrategyAI">
 <meta property="og:image" content="https://research.strategyai.co.uk/assets/og/og-home.png">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="/assets/style.css?v=10">
+<link rel="stylesheet" href="/assets/style.css?v=12">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Gloock&family=Hanken+Grotesk:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
 </head>
 <body>
@@ -19,7 +19,7 @@
 </article>
 
 <script src="/assets/config.js?v=8"></script>
-<script src="/assets/app.js?v=12"></script>
+<script src="/assets/app.js?v=14"></script>
 <script>
 // minimal, safe markdown -> html (headings, bold, italics, links, paragraphs)
 function md(src){
@@ -62,7 +62,7 @@ function md(src){
           <a data-share="copy" title="Copy link">↗</a>
         </div>
       </div>`;
-    initLikes(); initShare();
+    initEngage('post/'+p.slug,wrap); initShare();
   }catch(e){wrap.innerHTML='<p class="a-dek">Could not load this post.</p>';}
 })();
 </script>

@@ -56,23 +56,63 @@ function initFilters(){
   }));
 }
 
-/* ---------- likes (Supabase RPC + localStorage de-dupe) ---------- */
-async function initLikes(){
-  const btns=document.querySelectorAll('.like-btn,[data-like]'); if(!btns.length) return;
-  const liked=JSON.parse(localStorage.getItem('sa_liked')||'{}');
-  btns.forEach(btn=>{
-    const slug=btn.dataset.slug; if(!slug) return;
-    if(liked[slug]) btn.classList.add('liked');
-    btn.addEventListener('click',async()=>{
-      if(liked[slug]) return;
-      liked[slug]=1; localStorage.setItem('sa_liked',JSON.stringify(liked));
-      btn.classList.add('liked');
-      const c=btn.querySelector('.count'); if(c) c.textContent=(+c.textContent+1);
-      try{ if(SUPA.url) await fetch(`${SUPA.url}/rest/v1/rpc/increment_like`,{
-        method:'POST',headers:{'apikey':SUPA.anonKey,'Content-Type':'application/json'},
-        body:JSON.stringify({post_slug:slug})});}catch(e){}
-    });
+/* ---------- likes, share and comments, on every article page (migration 1046) ---------- */
+const HEART='<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 21s-7.5-4.6-10-9.2C.4 8.3 2 5 5.2 5c2 0 3.3 1.1 4.1 2.3C10.1 6.1 11.4 5 13.4 5 16.6 5 18.2 8.3 16.6 11.8 14.1 16.4 12 21 12 21z"/></svg>';
+const IN='<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3V9zm7 0h3.8v1.7h.05c.53-1 1.83-2.05 3.77-2.05C21.6 8.65 22 11.2 22 14.5V21h-4v-5.8c0-1.4-.03-3.2-1.95-3.2-1.95 0-2.25 1.5-2.25 3.1V21h-4V9z"/></svg>';
+const X='<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 3h3.3l-7.2 8.2L22 21h-6.6l-5.2-6.8L4.3 21H1l7.7-8.8L1.3 3H8l4.7 6.2L17.5 3zm-1.2 16h1.8L7 4.9H5L16.3 19z"/></svg>';
+const LINK='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M10 14a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-1 1M14 10a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l1-1"/></svg>';
+const LIKE=`<button class="like-btn" type="button">${HEART} <span class="count">0</span> Like this</button>`;
+async function rpc(fn,body){
+  if(!SUPA.url) throw new Error('not configured');
+  const r=await fetch(`${SUPA.url}/rest/v1/rpc/${fn}`,{method:'POST',headers:{apikey:SUPA.anonKey,'Content-Type':'application/json'},body:JSON.stringify(body)});
+  const j=await r.json(); if(!r.ok) throw new Error(j.message||'failed'); return j;
+}
+async function initEngage(page,host){
+  page=page||location.pathname.replace(/index\.html$/,'').replace(/^\/+|\/+$/g,'');
+  host=host||document.querySelector('.article .a-main')||document.querySelector('article.article')||document.querySelector('main.dr-wrap');
+  if(!page||!host||host.querySelector('.comments')) return;
+  let bar=host.querySelector('.engage');
+  if(!bar){
+    bar=document.createElement('div'); bar.className='engage';
+    bar.innerHTML=`${LIKE}<a class="li-share" data-share="linkedin" rel="noopener">${IN}<span>Share on LinkedIn</span></a><div class="share"><a data-share="linkedin" rel="noopener" title="Share on LinkedIn">${IN}</a><a data-share="x" rel="noopener" title="Share on X">${X}</a><a data-share="copy" href="#" title="Copy link">${LINK}</a></div>`;
+    const cta=host.querySelector('.cta-band'); if(cta) cta.before(bar); else host.appendChild(bar);
+  }
+  if(!bar.querySelector('.like-btn')) bar.insertAdjacentHTML('afterbegin',LIKE);
+  bar.insertAdjacentHTML('afterend',`<section class="comments" aria-label="Comments"><div class="c-h">Comments</div><div class="c-list"></div>
+    <details><summary>Add a comment</summary><form>
+      <label>Your name<input name="who" required minlength="2" maxlength="60" autocomplete="name"></label>
+      <label>Comment<textarea name="body" required minlength="2" maxlength="1000" rows="4"></textarea></label>
+      <label class="c-hp" aria-hidden="true">Website<input name="site" tabindex="-1" autocomplete="off"></label>
+      <button type="submit">Send comment</button>
+      <p class="c-note">Your name appears with your comment. We read each one before it goes up. <a href="https://strategyai.co.uk/privacy-policy" target="_top">Privacy</a></p>
+    </form></details><p class="c-msg" role="status"></p></section>`);
+  const box=bar.nextElementSibling, form=box.querySelector('form'), msg=box.querySelector('.c-msg'), like=bar.querySelector('.like-btn');
+  like.type='button';
+  const count=n=>{like.querySelector('.count').textContent=n;};
+  let liked={}; try{liked=JSON.parse(localStorage.getItem('sa_liked2')||'{}');}catch(e){}
+  const mark=()=>{like.classList.toggle('liked',!!liked[page]);like.setAttribute('aria-pressed',!!liked[page]);};
+  mark();
+  like.addEventListener('click',async()=>{
+    if(liked[page]) return;
+    liked[page]=1; mark();
+    try{ count(await rpc('research_like',{p_page:page})); try{localStorage.setItem('sa_liked2',JSON.stringify(liked));}catch(e){} }
+    catch(e){ delete liked[page]; mark(); }   // not saved, so it does not show as saved
   });
+  form.addEventListener('submit',async e=>{
+    e.preventDefault();
+    const b=form.querySelector('button'); b.disabled=true; msg.textContent='';
+    try{
+      if(!form.site.value) await rpc('research_comment_submit',{p_page:page,p_name:form.who.value.trim(),p_body:form.body.value.trim()});
+      form.reset(); box.querySelector('details').open=false; msg.textContent='Thank you. Your comment will appear once we have read it.';
+    }catch(err){ msg.textContent='Your comment was not sent. Please try again later.'; }
+    b.disabled=false;
+  });
+  try{
+    const d=await rpc('research_engagement',{p_page:page});
+    if(!liked[page]||d.likes) count(d.likes);
+    const day=s=>new Date(s+'T12:00:00Z').toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric'});
+    box.querySelector('.c-list').innerHTML=d.comments.map(c=>`<div class="c-item"><b>${esc(c.name)}</b><span>${day(c.date)}</span><p>${esc(c.body)}</p></div>`).join('')||'<p class="c-none">No comments yet.</p>';
+  }catch(e){}
 }
 
 /* ---------- share ---------- */
@@ -87,7 +127,7 @@ function initShare(){
     if(k==='x') a.href=`https://twitter.com/intent/tweet?url=${url}&text=${title}`;
     if(k!=='copy') a.target='_blank';
     if(k==='copy') a.addEventListener('click',e=>{e.preventDefault();
-      navigator.clipboard.writeText(canon);a.title='Link copied';});
+      navigator.clipboard.writeText(canon).then(()=>{a.title='Link copied';a.classList.add('ok');},()=>{});});
   });
 }
 
@@ -162,7 +202,7 @@ document.addEventListener('DOMContentLoaded',()=>{
   topBar();
   articleLayout();
   nodeField(document.getElementById('nodefield'));
-  navToggle(); initFilters(); initLikes(); initShare(); loadCommunity();
+  navToggle(); initFilters(); initEngage(); initShare(); loadCommunity();
 });
 
 /* ---------- report content height to Base44 parent (auto-resize embed) ---------- */
