@@ -6,7 +6,7 @@ for LinkedIn, plus a monthly report that gathers them. Started 9 Dec 2026 on Chr
 ## How it runs
 1. 09:30 Sunday to Thursday, laptop routine `research-daily-articles`: picks the four topics, writes the four articles in
    `daily/specs/YYYY-MM-DD.json`, commits and pushes to main. (If the laptop is asleep it runs when it wakes.)
-2. About 05:30 UK Monday to Friday, GitHub Actions in strategyai-pipeline (`research_morning_email.yml`): emails Chris the newest four from
+2. Before 07:00 UK, Monday to Friday, GitHub Actions in strategyai-pipeline (`research_morning_email.yml`): emails Chris the newest four from
    `feed.json`, ready to post. It does not need the laptop.
 3. GitHub Actions `build-daily.yml` (on push of a spec): checks the spec, builds the pages, covers, archive, feed and
    sitemap with `daily/build.mjs`, commits them and asks GitHub Pages to publish.
