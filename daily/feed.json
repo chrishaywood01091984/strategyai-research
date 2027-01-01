@@ -1,6 +1,94 @@
 {
- "updated": "2026-12-31T10:30:57.465Z",
+ "updated": "2027-01-01T03:06:08.817Z",
  "articles": [
+  {
+   "slug": "2027-01-01-insight-business-services-integration",
+   "date": "2027-01-01",
+   "track": "insight",
+   "trackLabel": "Insight",
+   "title": "Business services groups keep buying. The harder job is joining up what they bought.",
+   "dek": "Nine of the 23 business services signals we judged worth a Partner's time in the last 30 days are companies buying or merging. A second group is short of time and money. They need different help, and much of it will be decided in the next three months.",
+   "sectors": [
+    "Business Services",
+    "Private Equity"
+   ],
+   "region": "Europe",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1431540015161-0bf868a2d407?w=1400&q=80&auto=format&fit=crop",
+    "credit": "Benjamin Child",
+    "link": "https://unsplash.com/photos/oval-brown-wooden-conference-table-and-chairs-inside-conference-room-GWe0dlVD9e0"
+   },
+   "readMin": 6,
+   "url": "https://strategyai.co.uk/research/2027-01-01-insight-business-services-integration",
+   "share": "https://research.strategyai.co.uk/daily/2027-01-01-insight-business-services-integration/",
+   "cover": "https://research.strategyai.co.uk/daily/2027-01-01-insight-business-services-integration/cover.png"
+  },
+  {
+   "slug": "2027-01-01-market-first-time-raisers-fall",
+   "date": "2027-01-01",
+   "track": "market",
+   "trackLabel": "Market",
+   "title": "1,891 European companies raised money for the first time last year. In 2022 it was 3,446.",
+   "dek": "European growth funding is rising again, but the number of companies joining the market has fallen every year since 2022. Today's missing newcomers are the missing clients of 2029.",
+   "sectors": [
+    "TMT",
+    "Financial Services",
+    "Consumer & Retail"
+   ],
+   "region": "Europe",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1782094673136-5198a372980c?w=1400&q=80&auto=format&fit=crop",
+    "credit": "Winston Chen",
+    "link": "https://unsplash.com/photos/close-up-of-server-cooling-fans-in-a-vibrant-data-center-iZe21DzHnUg"
+   },
+   "readMin": 4,
+   "url": "https://strategyai.co.uk/research/2027-01-01-market-first-time-raisers-fall",
+   "share": "https://research.strategyai.co.uk/daily/2027-01-01-market-first-time-raisers-fall/",
+   "cover": "https://research.strategyai.co.uk/daily/2027-01-01-market-first-time-raisers-fall/cover.png"
+  },
+  {
+   "slug": "2027-01-01-intel-sold-after-one-round",
+   "date": "2027-01-01",
+   "track": "intel",
+   "trackLabel": "Intel",
+   "title": "Nearly half of the European growth companies sold last year had only ever raised once",
+   "dek": "The usual picture of a company sale is a business with four funding rounds and a famous list of investors. Our records show something quieter: one round, modest money, and a buyer who arrives more than three years later.",
+   "sectors": [
+    "Private Equity",
+    "TMT"
+   ],
+   "region": "Europe",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1712873068978-eb0cb20d1b62?w=1400&q=80&auto=format&fit=crop",
+    "credit": "Riccardo Ginevri",
+    "link": "https://unsplash.com/photos/the-city-of-london-is-lit-up-at-night--kwyjfudUbI"
+   },
+   "readMin": 4,
+   "url": "https://strategyai.co.uk/research/2027-01-01-intel-sold-after-one-round",
+   "share": "https://research.strategyai.co.uk/daily/2027-01-01-intel-sold-after-one-round/",
+   "cover": "https://research.strategyai.co.uk/daily/2027-01-01-intel-sold-after-one-round/cover.png"
+  },
+  {
+   "slug": "2027-01-01-signal-merged-but-still-two",
+   "date": "2027-01-01",
+   "track": "signal",
+   "trackLabel": "Signal",
+   "title": "The merger is done. Customers still deal with two organisations.",
+   "dek": "Two UK housing groups became one in the autumn. By December the regulator had named the planned savings as one of the main risks. At the end of the year, tenants still had two websites and two phone numbers.",
+   "sectors": [
+    "Real Estate"
+   ],
+   "region": "UK",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1497366811353-6870744d04b2?w=1400&q=80&auto=format&fit=crop",
+    "credit": "Nastuh Abootalebi",
+    "link": "https://unsplash.com/photos/photo-of-dining-table-and-chairs-inside-room-eHD8Y1Znfpk"
+   },
+   "readMin": 4,
+   "url": "https://strategyai.co.uk/research/2027-01-01-signal-merged-but-still-two",
+   "share": "https://research.strategyai.co.uk/daily/2027-01-01-signal-merged-but-still-two/",
+   "cover": "https://research.strategyai.co.uk/daily/2027-01-01-signal-merged-but-still-two/cover.png"
+  },
   {
    "slug": "2026-12-31-insight-healthcare-separations",
    "date": "2026-12-31",
