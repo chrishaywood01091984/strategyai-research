@@ -1,0 +1,803 @@
+{
+  "date": "2027-01-01",
+  "articles": [
+    {
+      "track": "insight",
+      "slug": "2027-01-01-insight-business-services-integration",
+      "title": "Business services groups keep buying. The harder job is joining up what they bought.",
+      "accent": "joining up what they bought",
+      "dek": "Nine of the 23 business services signals we judged worth a Partner's time in the last 30 days are companies buying or merging. A second group is short of time and money. They need different help, and much of it will be decided in the next three months.",
+      "seo_title": "Business services M&A: the integration work",
+      "description": "Nine of 23 business services signals in 30 days are purchases or mergers, and five companies are under strain. Where the integration work forms.",
+      "keywords": [
+        "business services M&A",
+        "post-merger integration",
+        "buy and build integration",
+        "business services restructuring",
+        "operating model advisory"
+      ],
+      "sectors": [
+        "Business Services",
+        "Private Equity"
+      ],
+      "region": "Europe",
+      "method": "Signal counts come from StrategyAI's judged feed: the 23 Business Services signals published in the 30 days to 1 January 2027 across Europe, the Middle East and Africa, sorted by hand. Two of the 23 concern the same company. They show what our research judged useful to an adviser, not the size of the market. Funding figures come from StrategyAI's market view of venture- and growth-backed companies across Europe, and compare the last two quarters with the two before. The two sets cover different companies. A company is <strong>overdue to raise</strong> when the time since its last round is longer than the usual gap for companies at the same stage. No company is named.",
+      "photo": {
+        "url": "https://images.unsplash.com/photo-1431540015161-0bf868a2d407",
+        "credit": "Benjamin Child",
+        "link": "https://unsplash.com/photos/oval-brown-wooden-conference-table-and-chairs-inside-conference-room-GWe0dlVD9e0"
+      },
+      "cover": {
+        "headline": "Bought, not yet joined",
+        "accent": "not yet joined",
+        "sub": "Business services groups are buying faster than they combine.",
+        "layout": "panel",
+        "alt": "Bar chart of 23 business services signals in 30 days: 9 buying or merging, 6 under strain, 3 separations, 3 new leaders, 2 new investors.",
+        "visual": {
+          "type": "bars",
+          "title": "Business services signals, 30 days",
+          "unit": "",
+          "rows": [
+            {
+              "label": "Buying",
+              "value": 9,
+              "hi": true
+            },
+            {
+              "label": "Under strain",
+              "value": 6
+            },
+            {
+              "label": "Separating",
+              "value": 3
+            },
+            {
+              "label": "New leaders",
+              "value": 3
+            },
+            {
+              "label": "New investors",
+              "value": 2
+            }
+          ]
+        }
+      },
+      "tldr": [
+        "Of <strong>23 business services signals</strong> in 30 days, <strong>nine</strong> are purchases or mergers. Four have completed and five are agreed, with no completion on our records.",
+        "<strong>Three</strong> of the nine buyers are repeat buyers. One has made four purchases in under three years.",
+        "<strong>Six</strong> signals, at five companies, show strain: profit warnings, lender talks or both.",
+        "Growth funding for the sector slipped to <strong>€5.30bn</strong> from €5.68bn, and <strong>39%</strong> of its companies are overdue to raise."
+      ],
+      "body": [
+        {
+          "p": "Business services M&A looks simple from the outside. The companies sell people's time, vans, inspections or advice. There are few factories to close and few patents to argue over. So buyers move quickly from one purchase to the next, and the joining up is left for later."
+        },
+        {
+          "p": "We looked at the 23 business services signals StrategyAI judged worth a Partner's time in the last 30 days. The largest group, nine, is companies buying or merging. The second, six, is companies under strain. Between them they account for about two in three of the signals."
+        },
+        {
+          "chart": {
+            "type": "bars",
+            "title": "What is happening in business services",
+            "sub": "PUBLISHED BUSINESS SERVICES SIGNALS BY KIND, 30 DAYS TO 1 JANUARY 2027",
+            "data": {
+              "unit": "",
+              "rows": [
+                {
+                  "label": "Buying or merging",
+                  "value": 9,
+                  "hi": true
+                },
+                {
+                  "label": "Under financial strain",
+                  "value": 6
+                },
+                {
+                  "label": "Separating a business",
+                  "value": 3
+                },
+                {
+                  "label": "New leader named",
+                  "value": 3
+                },
+                {
+                  "label": "New investor coming in",
+                  "value": 2
+                }
+              ]
+            },
+            "source": "Source: StrategyAI judged signals, EMEA. 23 signals, each counted once."
+          }
+        },
+        {
+          "h2": "Business services M&A: nine buyers, one shared problem"
+        },
+        {
+          "p": "The nine cover freight, vehicle hire, building maintenance, staffing, fire safety, testing, pensions advice and accounting. Four of the deals have completed. Five are agreed with no completion on our records, and at least two of those need approvals and are due to close during 2027."
+        },
+        {
+          "p": "Three of the buyers are regulars. One logistics group has made its fourth purchase since a private equity fund took it private less than three years ago, and says it will buy more. A maintenance group has made its sixth purchase of the year, by one press count. A third buyer has signed its second European fire and security deal in the same year."
+        },
+        {
+          "p": "This is the pattern known as buy and build: purchase several smaller firms and make them worth more as one. The second half is where the value is. Until customers see one network, one price list and one invoice, the group is a collection of companies with the same owner. The logistics group says its teams are working on a single network. The maintenance group had already appointed someone to lead operational change before its latest deal. Those are good signs, and they show that the buyers know where the gap is."
+        },
+        {
+          "p": "One buyer has a harder date. It closed its purchase in the summer, was told by the merger regulator to keep the two businesses apart, and was cleared only in December. The seller's temporary support ends this month. The systems have to move before then, so months of joining up have been squeezed into weeks."
+        },
+        {
+          "h2": "Three businesses learning to stand alone"
+        },
+        {
+          "p": "Three signals run the other way. An advisory group has moved two of its service lines into a separate company with outside backing, and kept a stake. A customer contact business, sold by its parent last summer, gets a new chief executive today who used to run the same unit inside that parent. And one owner has been ordered by a regulator to sell a company it had already bought."
+        },
+        {
+          "p": "In services, separation is mostly about people and contracts. Who employs the shared team? Which client agreements can move without consent? A services company that gets these wrong loses clients, and they are most of what it owns."
+        },
+        {
+          "h2": "Five companies short of time"
+        },
+        {
+          "p": "The six strain signals belong to five companies. Four of them have issued profit warnings. One has warned twice since September and withdrawn its forecast for the year. One is considering closing sites. At another, lenders are reported to be asking restructuring firms to pitch while doubts remain about its planned share issue. The fifth has just agreed new terms with its banks after going-concern doubts."
+        },
+        {
+          "p": "Most services businesses own little that can be sold or borrowed against. When revenue falls, the cost is people, and cutting them too fast damages the next year's sales. That makes the order of decisions unusually important: cash first, then which contracts make money, then the size of the organisation."
+        },
+        {
+          "table": {
+            "head": [
+              "What is happening",
+              "What has to be ready",
+              "Who usually owns it"
+            ],
+            "rows": [
+              [
+                "A repeat buyer closes again",
+                "One method for systems, pricing and contracts",
+                "The chief operating officer"
+              ],
+              [
+                "A deal is agreed but not closed",
+                "A plan for the first day and the first 100",
+                "The integration lead and the fund's operating partner"
+              ],
+              [
+                "A unit becomes its own company",
+                "Finance, IT and people functions of its own",
+                "The unit's new chief executive"
+              ],
+              [
+                "Profits fall short of forecast",
+                "A 13-week cash view and contract-level margins",
+                "The finance chief"
+              ]
+            ],
+            "source": "StrategyAI reading of the 23 signals"
+          }
+        },
+        {
+          "h2": "The top seats are changing too"
+        },
+        {
+          "p": "Seven of the 22 companies behind these signals have recently changed, or are about to change, their chief executive or finance chief. They include a separated unit, a company with a new investor and several under strain. Two of the departures were sudden. One finance chief will arrive part-way through a large savings plan designed by others."
+        },
+        {
+          "p": "New leaders ask for an outside view more readily than settled ones, and they ask early. The first quarter is when several of these seven will be deciding what to keep from the plan they inherited."
+        },
+        {
+          "h2": "Less new money, on fewer rounds"
+        },
+        {
+          "p": "The funding figures cover a different set, the sector's younger growth companies, but they point the same way. European business services companies raised <strong>€5.30bn</strong> in the last two quarters, 7% less than the €5.68bn in the two before. Rounds fell 9%, from 495 to 451. Of 3,469 active companies, 1,354 are overdue to raise, or 39%, almost exactly the European average of 40%."
+        },
+        {
+          "p": "So there is no crisis, and no rush of new capital either. For many of those 1,354, a sale to one of the repeat buyers is a realistic alternative to another round. The buyers need a steady supply of targets, and the targets need a way forward. A Partner who knows both sides can be useful to each."
+        },
+        {
+          "pull": "Until customers see one network and one invoice, the group is a collection of companies with the same owner."
+        },
+        {
+          "callout": {
+            "title": "Where the work forms",
+            "items": [
+              "<strong>For repeat buyers:</strong> one integration method, and a count of what earlier deals have delivered so far.",
+              "<strong>For deals not yet closed:</strong> first-day planning while approvals are pending, within the limits the law sets on sharing information.",
+              "<strong>For separated units:</strong> stand-alone functions, and a contract-by-contract plan for clients.",
+              "<strong>For companies under strain:</strong> cash control, margins by contract and a credible plan to show lenders.",
+              "<strong>For new leaders:</strong> a short review of the plan they have taken on."
+            ]
+          }
+        },
+        {
+          "h2": "What to ask first"
+        },
+        {
+          "p": "For a buyer, ask how many of the companies it owns still run their own finance system. The number tells you how much of the joining up is left, and most boards do not have it to hand. For a company under strain, ask which ten contracts make the most money and which ten lose it. If the answer takes more than a day, that is the first piece of work."
+        }
+      ],
+      "cta": "StrategyAI follows companies event by event across Europe, the Middle East and Africa, and shows the evidence beside every lead."
+    },
+    {
+      "track": "market",
+      "slug": "2027-01-01-market-first-time-raisers-fall",
+      "title": "1,891 European companies raised money for the first time last year. In 2022 it was 3,446.",
+      "accent": "for the first time",
+      "dek": "European growth funding is rising again, but the number of companies joining the market has fallen every year since 2022. Today's missing newcomers are the missing clients of 2029.",
+      "seo_title": "First-time fundraising in Europe is down 45%",
+      "description": "1,891 European companies raised for the first time in the year to September 2026, down 45% from 2022. Which sectors still add newcomers, and why.",
+      "keywords": [
+        "first-time fundraising Europe",
+        "European startup funding 2026",
+        "new growth companies",
+        "venture funding trends Europe",
+        "AI funding Europe"
+      ],
+      "sectors": [
+        "TMT",
+        "Financial Services",
+        "Consumer & Retail"
+      ],
+      "region": "Europe",
+      "method": "Figures come from StrategyAI's market view of venture- and growth-backed companies across Europe. Years run from October to September, and debt is excluded. A first-time raiser is a company whose first funding round on our records falls in that year; some are established businesses taking outside money for the first time, and some may have raised earlier without it being recorded. A company can carry more than one sector label. Small rounds are often recorded late, so the latest year will probably rise a little. No company is named.",
+      "photo": {
+        "url": "https://images.unsplash.com/photo-1782094673136-5198a372980c",
+        "credit": "Winston Chen",
+        "link": "https://unsplash.com/photos/close-up-of-server-cooling-fans-in-a-vibrant-data-center-iZe21DzHnUg"
+      },
+      "cover": {
+        "headline": "Fewer newcomers every year",
+        "accent": "Fewer newcomers",
+        "sub": "European companies raising money for the first time, year to September.",
+        "layout": "photo",
+        "alt": "Bar chart of European companies raising for the first time, by year to September: 3,446 in 2022, 2,854 in 2023, 2,269 in 2024, 2,167 in 2025 and 1,891 in 2026.",
+        "visual": {
+          "type": "bars",
+          "title": "First-time raisers, by year",
+          "unit": "",
+          "rows": [
+            {
+              "label": "2022",
+              "value": 3446
+            },
+            {
+              "label": "2023",
+              "value": 2854
+            },
+            {
+              "label": "2024",
+              "value": 2269
+            },
+            {
+              "label": "2025",
+              "value": 2167
+            },
+            {
+              "label": "2026",
+              "value": 1891,
+              "hi": true
+            }
+          ]
+        }
+      },
+      "tldr": [
+        "<strong>1,891</strong> European companies raised for the first time in the year to September 2026, <strong>45%</strong> fewer than in 2022.",
+        "Rounds by companies that had raised before fell much less: <strong>18%</strong> over the same period.",
+        "AI newcomers more than doubled, from <strong>97 to 232</strong>. Fintech newcomers fell from <strong>459 to 144</strong>.",
+        "<strong>50</strong> first rounds of €50m or more took <strong>57%</strong> of all the money raised by newcomers."
+      ],
+      "body": [
+        {
+          "p": "First-time fundraising in Europe has fallen for four years in a row. In the 12 months to September 2026, 1,891 companies closed the first round on our records. In the same months of 2021 to 2022 it was 3,446. That is a fall of 45%. In the last year alone the intake shrank by 13%."
+        },
+        {
+          "p": "It is easy to miss, because the headline is good. Total growth funding rose from €54.6bn to €71.1bn in the last year. Newcomers saw none of that increase. They raised €19.4bn, almost the same as the €19.5bn a year earlier, and their share of the total went from 36% to 27%."
+        },
+        {
+          "chart": {
+            "type": "bars",
+            "title": "Four years of smaller intakes",
+            "sub": "EUROPEAN COMPANIES RAISING FOR THE FIRST TIME, YEAR TO SEPTEMBER",
+            "data": {
+              "unit": "",
+              "rows": [
+                {
+                  "label": "2022",
+                  "value": 3446
+                },
+                {
+                  "label": "2023",
+                  "value": 2854
+                },
+                {
+                  "label": "2024",
+                  "value": 2269
+                },
+                {
+                  "label": "2025",
+                  "value": 2167
+                },
+                {
+                  "label": "2026",
+                  "value": 1891,
+                  "hi": true
+                }
+              ]
+            },
+            "source": "Source: StrategyAI market view. First round on record, debt excluded."
+          }
+        },
+        {
+          "h2": "Newcomers fell more than twice as fast as everyone else"
+        },
+        {
+          "p": "Funding rounds overall have become rarer since 2022, so some fall was to be expected. But companies that had raised before closed 1,319 rounds last year against 1,617 in 2022, a drop of 18%. Investors have cut back on meeting new companies far more than on supporting those they know. In 2022, newcomers were 68% of all rounds. Now they are 59%."
+        },
+        {
+          "p": "Nor is this only about small rounds. Count the first rounds below €5m, including those with no published amount, and they are down 45%. Between €5m and €50m, they are also down 45%. At €50m and above they are down 55%, from 110 to 50. There is no size at which the door has stayed as wide."
+        },
+        {
+          "pull": "Investors have cut back on meeting new companies far more than on supporting those they know."
+        },
+        {
+          "h2": "AI and defence are the exceptions"
+        },
+        {
+          "p": "The total hides a change in who the newcomers are. Companies labelled AI went from 97 first rounds in 2022 to 232 last year, and now make up 12% of the intake. Defence had none in 2022 and 46 last year. Deeptech, which covers companies built on new science or engineering, edged up from 106 to 111."
+        },
+        {
+          "p": "The sectors that led the 2022 boom have moved the other way. Fintech newcomers fell 69%. E-commerce fell 84%, from 152 companies to 24. Foodtech and transport fell by about four-fifths each, and healthtech by more than half."
+        },
+        {
+          "table": {
+            "head": [
+              "Sector label",
+              "First-timers, year to Sep 2022",
+              "First-timers, year to Sep 2026",
+              "Change"
+            ],
+            "rows": [
+              [
+                "AI",
+                "97",
+                "232",
+                "+139%"
+              ],
+              [
+                "Deeptech",
+                "106",
+                "111",
+                "+5%"
+              ],
+              [
+                "Software",
+                "777",
+                "487",
+                "-37%"
+              ],
+              [
+                "Healthtech",
+                "413",
+                "190",
+                "-54%"
+              ],
+              [
+                "Fintech",
+                "459",
+                "144",
+                "-69%"
+              ],
+              [
+                "Transport",
+                "179",
+                "37",
+                "-79%"
+              ],
+              [
+                "Foodtech",
+                "155",
+                "30",
+                "-81%"
+              ],
+              [
+                "E-commerce",
+                "152",
+                "24",
+                "-84%"
+              ]
+            ],
+            "source": "Source: StrategyAI market view. A company can carry more than one label."
+          }
+        },
+        {
+          "p": "By country, Germany fell 55% and France 54%. The UK fell 43%, Switzerland 33% and Sweden 30%. The Netherlands shows 65%, but its count more than halved in the last year alone, so late recording may explain part of it. Italy is the outlier, down only 8%, although from a small start: 98 companies in 2022 and 90 last year."
+        },
+        {
+          "h2": "A few very large first rounds hold up the total"
+        },
+        {
+          "p": "The money is even more concentrated than the count. Fifty first rounds of €50m or more took €11.1bn, or 57% of what newcomers raised. The largest four took 28%. One of them, a transport company that raised €2.8bn, accounts for 14% by itself. Some of these are not young companies at all. They are established businesses taking outside money for the first time."
+        },
+        {
+          "h2": "Being chosen has not made the next round easier"
+        },
+        {
+          "p": "If investors were picking fewer but better companies, more of them should go on to raise again. So far, they do not. Of the 2022 intake, 18% raised a second round within 24 months. Of the 2024 intake, which was a third smaller, it was also 18%. The bar at the entrance went up, and the odds afterwards stayed where they were."
+        },
+        {
+          "p": "The large 2022 group is still working through the system. Of its 3,446 companies, 1,000 have raised again and another 102 were sold or listed first. That leaves 2,344, or 68%, with neither on record four years or more later. Some will be profitable and content. Some will have closed. The rest need a plan."
+        },
+        {
+          "h2": "What it means for advisers"
+        },
+        {
+          "callout": {
+            "title": "Where the work forms",
+            "items": [
+              "<strong>Funds with fewer new deals</strong> put more effort into the companies they hold. Expect demand for pricing, sales and cost work across portfolios.",
+              "<strong>Corporate buyers</strong> who relied on young companies for new ideas will have fewer to choose from, and may need to build more themselves.",
+              "<strong>The 2022 intake</strong> needs options: a sale, a merger, a smaller round or a move to profit.",
+              "<strong>AI and defence newcomers</strong> need finance, hiring and governance put in place early, often before they know it."
+            ]
+          }
+        },
+        {
+          "p": "There is a longer effect as well. Many growth companies become advisory clients two or three rounds after their first. A 2026 intake that is 45% smaller than the 2022 one means a shorter list of those companies around 2029. Partners who cover growth businesses should do two things now: get to know the 232 AI newcomers while few others have called, and work the 2022 list by name while it still holds more than 2,000 companies."
+        }
+      ],
+      "cta": "See which companies in your sectors have just raised, and which are waiting."
+    },
+    {
+      "track": "intel",
+      "slug": "2027-01-01-intel-sold-after-one-round",
+      "title": "Nearly half of the European growth companies sold last year had only ever raised once",
+      "accent": "only ever raised once",
+      "dek": "The usual picture of a company sale is a business with four funding rounds and a famous list of investors. Our records show something quieter: one round, modest money, and a buyer who arrives more than three years later.",
+      "seo_title": "Who gets sold: growth company exits in Europe",
+      "description": "Of 176 European growth companies sold in a year, 48% had raised only once and 57% had not raised for over three years. What a typical sale looks like.",
+      "keywords": [
+        "growth company exits Europe",
+        "startup acquisitions Europe",
+        "sell-side advisory",
+        "exit planning",
+        "time from funding to exit"
+      ],
+      "sectors": [
+        "Private Equity",
+        "TMT"
+      ],
+      "region": "Europe",
+      "method": "Figures come from StrategyAI's market view of venture- and growth-backed companies across Europe. They cover 176 acquisitions and mergers between October 2025 and September 2026 where the company sold has an earlier funding round on record; debt is excluded. Amounts raised are disclosed amounts, and 15 of the 176 have none. Companies that never raised are not counted, and neither are sales we have not recorded. The comparison group is every company with a funding round on record, including many that have been quiet for years. No company is named.",
+      "photo": {
+        "url": "https://images.unsplash.com/photo-1712873068978-eb0cb20d1b62",
+        "credit": "Riccardo Ginevri",
+        "link": "https://unsplash.com/photos/the-city-of-london-is-lit-up-at-night--kwyjfudUbI"
+      },
+      "cover": {
+        "headline": "One round, then sold",
+        "accent": "One round",
+        "sub": "176 European growth companies sold in the year to September 2026.",
+        "layout": "split",
+        "alt": "Two panels: 48% of 176 European growth companies sold in a year had raised only once; 57% had not raised for more than three years.",
+        "visual": {
+          "type": "split",
+          "cells": [
+            {
+              "value": "48%",
+              "label": "of companies sold had raised only once"
+            },
+            {
+              "value": "57%",
+              "label": "had not raised for over three years"
+            }
+          ]
+        }
+      },
+      "tldr": [
+        "Of <strong>176 growth companies</strong> sold in the year to September 2026, <strong>84 (48%)</strong> had raised only one round.",
+        "The middle company had gone <strong>41 months</strong> without raising. Only <strong>12</strong> were sold within a year of a round.",
+        "Where the amount is known, just over half had raised <strong>less than €10m</strong> in total.",
+        "Companies with four or more rounds are <strong>6%</strong> of the market and <strong>18%</strong> of sales. They are likelier to sell, but they are the minority."
+      ],
+      "body": [
+        {
+          "p": "Ask a room of advisers to describe growth company exits in Europe and most will picture the same one. Several rounds, well-known investors, a banker, an auction. It happens. But it is a poor guide to who was actually sold last year."
+        },
+        {
+          "p": "StrategyAI's records show 176 European growth companies acquired or merged between October 2025 and September 2026. Of these, 84 had raised a single round in their lives. Another 43 had raised twice. Only 32 had raised four times or more."
+        },
+        {
+          "chart": {
+            "type": "bars",
+            "title": "Most companies that sold had raised once or twice",
+            "sub": "COMPANIES SOLD, BY NUMBER OF FUNDING ROUNDS, YEAR TO SEPTEMBER 2026",
+            "data": {
+              "unit": "",
+              "rows": [
+                {
+                  "label": "One round",
+                  "value": 84,
+                  "hi": true
+                },
+                {
+                  "label": "Two rounds",
+                  "value": 43
+                },
+                {
+                  "label": "Three rounds",
+                  "value": 17
+                },
+                {
+                  "label": "Four or more",
+                  "value": 32
+                }
+              ]
+            },
+            "source": "Source: StrategyAI market view. 176 acquisitions and mergers, debt excluded."
+          }
+        },
+        {
+          "h2": "The round was a long time ago"
+        },
+        {
+          "p": "Timing is the second surprise. A sale is often talked about as the next step after a raise, or the thing that happens when a raise fails. Last year the middle company, with as many above it as below, had gone 41 months since its last round. For 101 of the 176, or 57%, it was more than three years. Just 12 were sold within a year of raising."
+        },
+        {
+          "p": "The wait has lengthened. In the year to September 2025, 47% of the companies sold had gone more than three years without a round. The year before, it was 51%. One explanation is that the companies funded in the 2021 and 2022 boom are now reaching that age. Many could not raise again on terms they liked, and a buyer became the better answer."
+        },
+        {
+          "table": {
+            "head": [
+              "Time from last round to sale",
+              "Companies sold",
+              "Share"
+            ],
+            "rows": [
+              [
+                "Up to 1 year",
+                "12",
+                "7%"
+              ],
+              [
+                "1 to 2 years",
+                "30",
+                "17%"
+              ],
+              [
+                "2 to 3 years",
+                "33",
+                "19%"
+              ],
+              [
+                "3 to 5 years",
+                "64",
+                "36%"
+              ],
+              [
+                "More than 5 years",
+                "37",
+                "21%"
+              ]
+            ],
+            "source": "Source: StrategyAI market view, year to September 2026."
+          }
+        },
+        {
+          "h2": "Modest sums, and mostly buyers from abroad"
+        },
+        {
+          "p": "The amounts are smaller than most coverage lists assume. Of the 161 companies with a known total, 83 had raised less than €10m in their lifetime, which is 52%. The middle figure was €9.1m. At the other end, only 15 had raised €100m or more."
+        },
+        {
+          "p": "Buyers were rarely local. In 125 of the 176 cases, or 71%, the buyer was based in another country, and 52 were American. Even among companies that had raised under €10m, or whose total is not known, 60 of 98 went to a foreign buyer. A small company does not mean a small, nearby deal."
+        },
+        {
+          "p": "A price is on record for only 15 of the 176. That helps to explain why this part of the market is so little discussed."
+        },
+        {
+          "h2": "The fair objection"
+        },
+        {
+          "p": "There is a good argument against reading too much into this. Most companies raise only once, so of course many sellers did too. In fact, single-round companies are 68% of all those on our records, and 48% of those sold. Measured that way they are <em>less</em> likely to be sold than the rest."
+        },
+        {
+          "p": "The companies with four or more rounds are 6% of the total and 18% of sales, so they sell at about three times the rate their numbers would suggest. If you can only watch a hundred companies, watch those. The difficulty is that everyone else can see them too. A company with four rounds behind it has investors, bankers and advisers close by already."
+        },
+        {
+          "p": "Both facts hold together. The well-funded company is the better single bet. The once-funded company is the more common sale, and fewer people are likely to have called."
+        },
+        {
+          "pull": "The well-funded company is the better single bet. The once-funded company is the more common sale."
+        },
+        {
+          "h2": "How to find growth company exits that others miss"
+        },
+        {
+          "callout": {
+            "title": "Where the work forms",
+            "items": [
+              "<strong>Before a sale:</strong> clean accounts, a clear customer record and a short list of likely buyers. Companies that raised once have often never been through this.",
+              "<strong>For founders:</strong> an honest comparison of selling, raising or running for profit, before the choice is made for them.",
+              "<strong>For buyers:</strong> integrating a small team from another country, where losing five people can lose the value.",
+              "<strong>For funds:</strong> a review of holdings that have not raised for three years, with a decision against each name."
+            ]
+          }
+        },
+        {
+          "p": "The practical step is to add one more list to the one you have. Take the companies in your sector that raised one or two rounds, three to five years ago, and are still trading. Leave out the ones with no sign of customers. What remains will be longer than the usual target list and less familiar, and each name takes one call to test."
+        },
+        {
+          "p": "The opening question is not whether the company is for sale. Most founders will say no. Ask instead who has approached them in the last twelve months. A company that has gone three years without raising and has turned down two buyers already has a decision to make, even if nobody has written it down."
+        }
+      ],
+      "cta": "See which companies in your sectors look closest to a sale."
+    },
+    {
+      "track": "signal",
+      "slug": "2027-01-01-signal-merged-but-still-two",
+      "title": "The merger is done. Customers still deal with two organisations.",
+      "accent": "still deal with two organisations",
+      "dek": "Two UK housing groups became one in the autumn. By December the regulator had named the planned savings as one of the main risks. At the end of the year, tenants still had two websites and two phone numbers.",
+      "seo_title": "A UK housing merger: the savings come next",
+      "description": "Two UK housing groups merged in the autumn. The regulator has named the savings as a main risk, and customers still see two. Where the work forms.",
+      "keywords": [
+        "housing association merger integration",
+        "post-merger integration UK",
+        "merger savings tracking",
+        "social housing advisory",
+        "customer systems integration"
+      ],
+      "sectors": [
+        "Real Estate"
+      ],
+      "region": "UK",
+      "method": "This is one live signal from StrategyAI's judged feed, described by sector and region only. The sequence comes from official public documents and the organisations' own public pages, and dates are given to the season or part of the month. Several UK landlords have merged or agreed to merge in recent months. Comments on the work involved are StrategyAI's reading, not statements by the group or its regulator. StrategyAI does not name the group here; members see the full record, the people and the route in.",
+      "photo": {
+        "url": "https://images.unsplash.com/photo-1497366811353-6870744d04b2",
+        "credit": "Nastuh Abootalebi",
+        "link": "https://unsplash.com/photos/photo-of-dining-table-and-chairs-inside-room-eHD8Y1Znfpk"
+      },
+      "cover": {
+        "headline": "Merged, but still two",
+        "accent": "still two",
+        "sub": "A UK housing group whose planned savings are now on the regulator's list of risks.",
+        "layout": "photo",
+        "alt": "Timeline: autumn 2026, two UK housing groups become one; December, regulator names savings as a main risk; end of December, two websites and phone numbers remain.",
+        "visual": {
+          "type": "timeline",
+          "title": "The sequence",
+          "steps": [
+            {
+              "when": "Autumn 2026",
+              "what": "Two landlords become one"
+            },
+            {
+              "when": "December 2026",
+              "what": "Savings named as a main risk"
+            },
+            {
+              "when": "End of December",
+              "what": "Two sites, two phone lines"
+            }
+          ]
+        }
+      },
+      "tldr": [
+        "Two <strong>UK social landlords</strong> became one group in the <strong>autumn of 2026</strong>.",
+        "In <strong>December</strong> the regulator gave the group interim grades and named <strong>planned savings and integration benefits</strong> among its main risks.",
+        "At the <strong>end of the year</strong> the two still ran separate websites, phone numbers and online accounts.",
+        "The legal work is over. The work that pays for the merger has <strong>mostly still to show</strong>."
+      ],
+      "body": [
+        {
+          "p": "A housing association merger has two finishing lines. The first is legal: the boards approve, the papers are signed and a new name appears. The second is the day a tenant can ring one number, whichever landlord they used to have, and get a repair booked. This group has crossed the first. It is some way from the second."
+        },
+        {
+          "p": "The group is a UK social landlord, formed when two housing organisations joined in the autumn. Mergers like this are common in the sector at the moment, and they usually make a similar case: a bigger organisation can spread its costs, borrow on better terms and put more into homes. What makes this one worth a Partner's attention is the order of what came next."
+        },
+        {
+          "timeline": {
+            "title": "Three steps in a few weeks",
+            "sub": "IN ORDER",
+            "steps": [
+              {
+                "when": "Autumn 2026",
+                "what": "Two landlords become one group",
+                "note": "The legal merger completes and the new name is adopted."
+              },
+              {
+                "when": "December 2026",
+                "what": "The regulator sets out the risks",
+                "note": "It gives interim grades and lists the delivery of planned savings and integration benefits among the main risks."
+              },
+              {
+                "when": "End of December 2026",
+                "what": "Customers still see two landlords",
+                "note": "Separate websites, phone numbers and online accounts are all still running."
+              }
+            ],
+            "source": "Source: StrategyAI judged signal, built from official documents and public pages. The group is not named."
+          }
+        },
+        {
+          "h2": "Why the order matters"
+        },
+        {
+          "p": "None of the three is alarming by itself. Interim grades are not a verdict, and running two websites a few weeks after a merger is normal. It would be more worrying to see everything switched over in a rush."
+        },
+        {
+          "p": "Together they set up a question with a clock on it. The savings are part of the merger plan. The regulator has now said in writing that delivering them is a risk. And the most visible part of the organisation, the part customers touch, has not yet been combined. From here the board is likely to be asked regularly how much has been saved, and it will need an answer with evidence behind it."
+        },
+        {
+          "pull": "The savings were in the merger plan. Now they are on the list of risks."
+        },
+        {
+          "h2": "Two front doors cost more than they seem to"
+        },
+        {
+          "p": "A second website is cheap. What sits behind it is not. Two phone numbers usually mean two contact teams with their own scripts and opening hours. Two online accounts usually mean two housing systems, two sets of tenant records and two ways of ordering a repair. We have not seen inside this group, but that is the usual shape, and it is where much of the saving in a landlord merger has to come from."
+        },
+        {
+          "p": "It is also where the danger lies. Moving tenant records carelessly can lose a repair history, a payment plan or a note that someone in the home is vulnerable. Savings that come at the price of service would be a poor trade for any landlord, and its regulator would notice. The sequence has to be right: clean the records, agree one way of working, move the systems, and only then reduce the cost."
+        },
+        {
+          "table": {
+            "head": [
+              "Who",
+              "The question they face",
+              "What would help"
+            ],
+            "rows": [
+              [
+                "Chief executive",
+                "When will tenants notice one organisation?",
+                "One plan with dates customers can see"
+              ],
+              [
+                "Finance director",
+                "Which savings are real, and which are hopes?",
+                "A baseline and a monthly count, agreed with the board"
+              ],
+              [
+                "Head of customer services",
+                "Which system and which process survive?",
+                "A side-by-side test of both, using real cases"
+              ],
+              [
+                "Board and its risk committee",
+                "How will we know early if this slips?",
+                "Three or four measures, reported the same way each time"
+              ]
+            ],
+            "source": "Source: StrategyAI reading of the sequence. These are our assessment, not statements by the group."
+          }
+        },
+        {
+          "h2": "What we do not know"
+        },
+        {
+          "p": "The group may have a full programme under way that it has not described in public. It may have chosen to keep two front doors for a year, for good reasons. We have not seen a consulting firm named in connection with the work, which does not mean there is none. A first conversation should start by asking, not by assuming."
+        },
+        {
+          "h2": "What housing association merger integration needs next"
+        },
+        {
+          "callout": {
+            "title": "Where the work forms",
+            "items": [
+              "<strong>Savings tracking.</strong> A single list of planned benefits, each with an owner, a date and a starting figure.",
+              "<strong>One customer service.</strong> Shared contact teams, one repairs process and one online account, in a safe order.",
+              "<strong>Data and systems.</strong> Choosing the housing system, cleaning the records and moving them without losing history.",
+              "<strong>Board assurance.</strong> A short independent check of the integration plan that can also be shown to the regulator."
+            ]
+          }
+        },
+        {
+          "p": "The chief executive and finance director are the natural first calls, followed by whoever leads customer services. Keep the offer small. A three-week review that separates savings already secured from those still to be earned would give the board something it can use at its next meeting, and give the group a better answer when the regulator returns."
+        },
+        {
+          "p": "The wider habit is easy to copy. When two organisations merge, put a note in the diary for a couple of months later and look at them the way a customer would. Visit the website. Count the phone numbers. Try to log in. It takes ten minutes, costs nothing and tells you more about the state of the integration than the announcement did."
+        }
+      ],
+      "cta": "See the mergers in your sectors that still have work to do."
+    }
+  ]
+}
