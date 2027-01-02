@@ -1,0 +1,137 @@
+{
+  "month": "2026-12",
+  "title": "December 2026: more rounds were raised, and the largest ones still set the total",
+  "accent": "the largest ones still set the total",
+  "dek": "4.41bn euros raised from 266 rounds, both up on December 2025. It is a broader month than November, at the end of a year in which rounds of 100m euros or more supplied two thirds of the money and everyone else raised less.",
+  "summary": [
+    "Equity rounds raised <strong>4.41bn euros</strong> in December, <strong>up 24%</strong> on December 2025, from <strong>266 rounds</strong>, 10% more.",
+    "<strong>Nine rounds of 100m euros or more</strong> supplied <strong>47%</strong> of the month's capital, against six and 41% a year before.",
+    "Across 2026, companies raised <strong>77.90bn euros, up 40%</strong>, from 11% fewer rounds. Without the rounds of 100m euros or more, capital fell by <strong>8%</strong>.",
+    "The desk's signals point to separations, lender talks and new finance chiefs. Several carry <strong>dates between January and April 2027</strong>."
+  ],
+  "kpis": [
+    {
+      "value": "4.41bn",
+      "label": "euros of equity raised"
+    },
+    {
+      "value": "266",
+      "label": "rounds, against 241 a year before"
+    },
+    {
+      "value": "47%",
+      "label": "of capital in rounds of 100m euros or more"
+    },
+    {
+      "value": "48",
+      "label": "completed exits so far"
+    }
+  ],
+  "cover": {
+    "headline": "More rounds, same few giants",
+    "accent": "same few giants",
+    "sub": "European growth funding, December 2026.",
+    "visual": {
+      "type": "split",
+      "cells": [
+        {
+          "value": "266",
+          "label": "rounds, 10% more than a year before"
+        },
+        {
+          "value": "47%",
+          "label": "of the capital in nine of them"
+        }
+      ]
+    }
+  },
+  "intro": [
+    "European growth companies raised 4.41bn euros of equity in December 2026, 24% more than in December 2025. The number of rounds rose too, from 241 to 266. Our reports for April to November each recorded fewer rounds than the year before, so December is the first month in that run to go the other way. The middle round, with as many above it as below, was 4.00m euros, against 3.52m.",
+    "One month does not change the year. Across 2026 companies raised 77.90bn euros, up 40% on 2025, from 3,206 rounds, 11% fewer. Rounds of 100m euros or more brought in 51.14bn of that. Everything smaller came to 26.76bn, down from 29.10bn. That split runs through most of what the daily desk published in its first month, and it leads to one piece of advice: look underneath a total before acting on it."
+  ],
+  "sections": {
+    "market": {
+      "title": "Capital: a broader month in a narrow year",
+      "paras": [
+        "December was less concentrated than November. Nine rounds of 100m euros or more supplied 47% of the capital, where November's fourteen had supplied 83%. Below that size, companies raised 2.33bn euros from 257 rounds, against 2.10bn from 235 a year before. The ordinary part of the market grew, which it did not do over the year as a whole.",
+        "The UK raised 1.55bn euros from 52 rounds, 35% of the total and more than twice its December 2025 figure, on six fewer rounds. Three rounds of 100m euros or more made the difference. Germany shows the opposite: 40 rounds against 24, but less capital, because it had no round of that size. Belgium came fourth on six rounds, one of which supplied 0.34bn of its 0.38bn euros. The Netherlands raised 0.47bn from 21 rounds, against 0.05bn from nine.",
+        "The desk's market pieces explain why the total misleads. In the year to September 2026, rounds of 100m euros or more were 4% of all rounds and 62% of the money, and the number of rounds fell in every size band below that (29 December). Debt has not filled the gap: two companies building computing capacity took more than half of the 20.2bn euros that growth companies borrowed in the same 12 months (30 December). The queue is long as a result. On 30 December, 4,607 of 11,408 active companies, or 40%, had gone longer since their last round than is usual at their stage. Time does not help them. Of companies three to five years past their last round in October 2025, only 2.9% raised in the next 12 months (31 December)."
+      ],
+      "blocks": [
+        {
+          "table": {
+            "head": [
+              "Country",
+              "Capital",
+              "Rounds",
+              "Share of capital"
+            ],
+            "rows": [
+              [
+                "UK",
+                "1.55bn",
+                "52",
+                "35%"
+              ],
+              [
+                "France",
+                "0.54bn",
+                "20",
+                "12%"
+              ],
+              [
+                "Netherlands",
+                "0.47bn",
+                "21",
+                "11%"
+              ],
+              [
+                "Belgium",
+                "0.38bn",
+                "6",
+                "9%"
+              ],
+              [
+                "Germany",
+                "0.30bn",
+                "40",
+                "7%"
+              ],
+              [
+                "Switzerland",
+                "0.28bn",
+                "26",
+                "6%"
+              ]
+            ],
+            "source": "Source: StrategyAI analysis of Tech.eu Funding Explorer data (CC BY 4.0). December 2026, debt and grants left out."
+          }
+        }
+      ]
+    },
+    "intel": {
+      "title": "Coverage: the headline ranking is the wrong list",
+      "paras": [
+        "The intel pieces kept arriving at the same point from different directions: a country's total says little about where the work is. Turkey raised 1.75bn euros in 12 months, and one company took 83% of it (28 December). Belgium and Finland each raised more than Italy, until rounds of 50m euros or more are left out and the order reverses (25 December). France and Switzerland closed almost the same number of rounds in a year, yet France had 28 of 50m euros or more and Switzerland 10 (30 December).",
+        "Buyers deserve as much attention as sellers. Sweden and Switzerland had 73 and 71 companies that looked ready to sell, but over 12 months Switzerland recorded 32 exits and Sweden 12. Foreign buyers made up 18 of the 20 deals between them (28 December). Italian buyers acquired 14 growth companies while seven Italian companies were sold, and nine acquirers made all 14 purchases (29 December). In both cases the useful list is a short one of likely buyers.",
+        "December's own exit count is still early. We have recorded 48 so far, against 55 in December 2025, and the number is likely to rise as late deals are reported. Of the 22 European companies sold whose home country is recorded, 10 went to a foreign buyer. A further 25 have no home country on record yet, so that share may move. Price is a poor filter as well: of 976 company deals recorded in EMEA in the six months to late December, 74% had no published price (31 December)."
+      ]
+    },
+    "signal": {
+      "title": "Signals: the order of events, and then a date",
+      "paras": [
+        "The month's signals fall into three groups. The largest is companies taking themselves apart. A large energy group, a Nordic industrial group and a German automotive supplier are each selling or separating businesses, and a UK energy services group may have to be divided before its sale can go ahead. Healthcare showed the same thing at scale: of the 21 healthcare signals judged worth a Partner's time in 30 days, seven were businesses leaving a parent (31 December).",
+        "The second group is companies whose lenders or creditors now have a say. They include a business services group that amended its credit lines after seven weeks of bad news, a car-parts supplier that filed for insolvency and looked for investors within days, a retail logistics hub that followed its main customer into proceedings, and a retail chain in court-supervised restructuring. The third is changes at the top that follow trouble: a finance chief arriving after a profit warning and an acquisition, another after a covenant breach, and a chair leaving a board that had been under takeover pressure for years.",
+        "Read singly, most of these events are ordinary. What made them worth publishing was the sequence, and often a fixed date at the end of it. A date tells an adviser when decisions have to be made, and the choice of who helps is usually made before it. The practical habit is to keep a calendar of those dates next to the target list."
+      ]
+    }
+  },
+  "outlook": {
+    "title": "What to watch next month",
+    "paras": [
+      "The first question for January is whether December's rise in smaller rounds lasts. If the number of rounds is again above the year before, more of the 40% who are overdue have a real chance of raising. If it falls back, December was an exception, and the conversation with those companies stays on cash, cost, merger or sale. December's own figures, exits above all, will also fill in as late deals are reported.",
+      "The second is the calendar. Comments on the proposed split of the UK energy services group close in mid-January, with a decision due by early February. The consumer group's new finance chief starts in February, and creditors' claims at the restructuring retail chain are heard the same month. A Middle Eastern bank has until April to give up its payments business. In each case January is when plans can still be shaped."
+    ]
+  },
+  "method": "Written on 2 January 2027 from StrategyAI's records of growth funding and exits for December 2026, and from the pieces the daily desk published during the month. Capital and rounds count equity rounds only; debt facilities and grants are left out. The figures for December and for 2026 are as at 2 January 2027. Figures taken from a daily piece carry that piece's date, cover the period it states and may differ slightly from later counts. Year-on-year comparisons are with the same period of 2025. Exits are completed acquisitions and mergers of growth companies as recorded; the latest month fills in late, so its count is likely to rise. Foreign-buyer shares count European companies whose home country is recorded. Funding and exit records are from Tech.eu Funding Explorer (funding.tech.eu), used under the Creative Commons Attribution 4.0 licence; StrategyAI calculated the totals, shares and changes. The full set is at research.strategyai.co.uk/europe-growth-funding-statistics. No company, investor or adviser is named."
+}
