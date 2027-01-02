@@ -12,7 +12,7 @@
   <url><loc>https://research.strategyai.co.uk/industrials</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://research.strategyai.co.uk/materials-chemicals</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://research.strategyai.co.uk/private-equity</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://research.strategyai.co.uk/europe-growth-funding-statistics/</loc><lastmod>2026-12-29</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://research.strategyai.co.uk/europe-growth-funding-statistics/</loc><lastmod>2027-01-02</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
   <!-- lists:start -->
   <url><loc>https://research.strategyai.co.uk/companies-needing-consultants/</loc><lastmod>2026-12-31</lastmod><priority>0.9</priority></url>
   <url><loc>https://research.strategyai.co.uk/strategic-reviews-and-restructuring/</loc><lastmod>2026-12-31</lastmod><priority>0.9</priority></url>
@@ -33,6 +33,7 @@
   <url><loc>https://research.strategyai.co.uk/daily/quarterly-2026-q3/</loc><lastmod>2026-09-01</lastmod><priority>0.8</priority></url>
   <url><loc>https://research.strategyai.co.uk/daily/monthly-2026-10/</loc><lastmod>2026-10-01</lastmod><priority>0.8</priority></url>
   <url><loc>https://research.strategyai.co.uk/daily/monthly-2026-11/</loc><lastmod>2026-11-01</lastmod><priority>0.8</priority></url>
+  <url><loc>https://research.strategyai.co.uk/daily/monthly-2026-12/</loc><lastmod>2026-12-01</lastmod><priority>0.8</priority></url>
   <url><loc>https://research.strategyai.co.uk/daily/2027-01-01-insight-business-services-integration/</loc><lastmod>2027-01-01</lastmod><priority>0.6</priority></url>
   <url><loc>https://research.strategyai.co.uk/daily/2027-01-01-market-first-time-raisers-fall/</loc><lastmod>2027-01-01</lastmod><priority>0.6</priority></url>
   <url><loc>https://research.strategyai.co.uk/daily/2027-01-01-intel-sold-after-one-round/</loc><lastmod>2027-01-01</lastmod><priority>0.6</priority></url>

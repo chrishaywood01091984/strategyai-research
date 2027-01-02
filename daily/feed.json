@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T03:06:08.817Z",
+ "updated": "2027-01-02T03:03:29.604Z",
  "articles": [
   {
    "slug": "2027-01-01-insight-business-services-integration",
@@ -1141,6 +1141,18 @@
   }
  ],
  "monthly": [
+  {
+   "slug": "monthly-2026-12",
+   "month": "2026-12",
+   "kind": "monthly",
+   "label": "December 2026",
+   "title": "December 2026: more rounds were raised, and the largest ones still set the total",
+   "dek": "4.41bn euros raised from 266 rounds, both up on December 2025. It is a broader month than November, at the end of a year in which rounds of 100m euros or more supplied two thirds of the money and everyone else raised less.",
+   "url": "https://strategyai.co.uk/research/monthly-2026-12",
+   "share": "https://research.strategyai.co.uk/daily/monthly-2026-12/",
+   "cover": "https://research.strategyai.co.uk/daily/monthly-2026-12/cover.png",
+   "pdf": "https://research.strategyai.co.uk/daily/monthly-2026-12/report.pdf"
+  },
   {
    "slug": "monthly-2026-11",
    "month": "2026-11",
